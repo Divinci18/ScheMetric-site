@@ -1,0 +1,3256 @@
+{
+ "checked": "2026-12-19",
+ "trackers": [
+  {
+   "id": "uhc-sdg",
+   "title": "UN SDG 3.8: Universal Health Coverage by 2030",
+   "summary": "South Africa is one of the UN member states that adopted the 2030 Agenda, whose target 3.8 is universal health coverage: access to essential health services and protection from financial hardship when paying for care. Progress is measured by the UHC service coverage index (SDG 3.8.1) and the share of people facing hardship from out-of-pocket health spending (SDG 3.8.2). Government presents National Health Insurance as its main route to this target, which frames much of the policy debate on medical schemes.",
+   "owner": "National Department of Health (with Stats SA and the National Planning Commission for SDG reporting)",
+   "status": "in_progress",
+   "status_note": "South Africa's service coverage index was 74 out of 100 in 2023 (world 71, upper-middle-income countries 81); the target sets no numeric threshold, and the latest national financial-protection data are from 2014.",
+   "start": "2015-09-25",
+   "target": "2030",
+   "target_label": "SDG target 3.8: universal health coverage achieved",
+   "next": "Next UN High-Level Meeting on UHC and South Africa's next Voluntary National Review, both expected in 2027",
+   "milestones": [
+    {
+     "date": "2015-09-25",
+     "title": "2030 Agenda Adopted",
+     "detail": "The UN General Assembly adopted resolution 70/1, which includes SDG target 3.8 on universal health coverage by 2030. South Africa is a UN member state that adopted the Agenda.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "UN Digital Library: A/RES/70/1 Transforming our world: the 2030 Agenda for Sustainable Development (2015)",
+       "url": "https://digitallibrary.un.org/record/3923923"
+      }
+     ]
+    },
+    {
+     "date": "2019-07-17",
+     "title": "South Africa's First Voluntary National Review",
+     "detail": "South Africa presented its first Voluntary National Review on the SDGs at the UN High-Level Political Forum.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "UN: South Africa VNR presentation, HLPF (17 July 2019)",
+       "url": "https://sustainabledevelopment.un.org/content/documents/24474SA_VNR_Presentation__HLPF_17_July_2019._copy.pdf"
+      },
+      {
+       "label": "UN: RSA Voluntary National Review Report (9 July 2019)",
+       "url": "https://sustainabledevelopment.un.org/content/documents/23402RSA_Voluntary_National_Review_Report__9_July_2019.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2019-09-23",
+     "title": "First UN High-Level Meeting on UHC",
+     "detail": "World leaders met at the UN on universal health coverage; the political declaration was formally adopted by the General Assembly as resolution 74/2 on 10 October 2019.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "WHO: WHO welcomes landmark UN declaration on universal health coverage (23 Sep 2019)",
+       "url": "https://www.who.int/news/item/23-09-2019-who-welcomes-landmark-un-declaration-on-universal-health-coverage"
+      },
+      {
+       "label": "UN Digital Library: A/RES/74/2 Political Declaration of the High-Level Meeting on Universal Health Coverage",
+       "url": "https://digitallibrary.un.org/record/3833350"
+      }
+     ]
+    },
+    {
+     "date": "2023-09-21",
+     "title": "Second UN High-Level Meeting on UHC",
+     "detail": "A second political declaration was approved; South Africa's Health Minister told the meeting that NHI is the country's main UHC reform. The General Assembly adopted it as resolution 78/4 on 5 October 2023.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "PAHO: World leaders commit to redouble efforts towards universal health coverage by 2030 (21 Sep 2023)",
+       "url": "https://www.paho.org/en/news/21-9-2023-world-leaders-commit-redouble-efforts-towards-universal-health-coverage-2030"
+      },
+      {
+       "label": "UN Digital Library: A/RES/78/4 Political declaration of the High-Level Meeting on Universal Health Coverage",
+       "url": "https://digitallibrary.un.org/record/4025279"
+      },
+      {
+       "label": "National Department of Health: Minister's speaking notes at UN HLM on UHC (21 Sep 2023)",
+       "url": "https://www.health.gov.za/wp-content/uploads/2023/09/Minister-of-Health-speaking-Notes-at-UNHLM-UHC-South-Country-Statement-21-September-2023.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2023-12",
+     "title": "Stats SA SDG Country Report 2023",
+     "detail": "Stats SA published South Africa's Sustainable Development Goals Country Report 2023. Stats SA's online SDG tracker shows no national data for indicators 3.8.1 and 3.8.2.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "UCT Libraries: Sustainable Development Goals: Country Report 2023 South Africa (listing)",
+       "url": "https://lib.uct.ac.za/government-publications/articles/2023-12-20-sustainable-development-goals-country-report-2023-south-africa"
+      },
+      {
+       "label": "Stats SA: Overall stats about Goal 3 in South Africa",
+       "url": "https://iif.statssa.gov.za/goals/sdg/3"
+      }
+     ]
+    },
+    {
+     "date": "2025",
+     "title": "SDG 3.8.2 Indicator Revised",
+     "detail": "Through the 2025 comprehensive review of SDG indicators, 3.8.2 was redefined as financial hardship: out-of-pocket spending above 40% of the discretionary budget, with any spending counted for households below the societal poverty line. The refined indicator name was approved by the UN Statistical Commission in March 2026.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "UN Statistics: SDG metadata 3.8.2 (updated 27 Mar 2026)",
+       "url": "https://unstats.un.org/sdgs/metadata/files/Metadata-03-08-02.pdf"
+      },
+      {
+       "label": "WHO: UHC 2025 technical appendices and regional data tables",
+       "url": "https://www.who.int/data/uhc-2025-technical-appendices-and-regional-data-tables"
+      }
+     ]
+    },
+    {
+     "date": "2025-12-06",
+     "title": "2025 Global Monitoring Report",
+     "detail": "WHO and the World Bank reported a global service coverage index of 71 in 2023 and 26% of people facing financial hardship in 2022; South Africa's index in the same data is 74 for 2023.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "WHO: Most countries make progress towards universal health coverage, but major challenges remain, WHO-World Bank report finds (6 Dec 2025)",
+       "url": "https://www.who.int/news/item/06-12-2025-most-countries-make-progress-towards-universal-health-coverage-but-major-challenges-remain-who-world-bank-report-finds"
+      },
+      {
+       "label": "WHO GHO API: UHC_INDEX_REPORTED, South Africa",
+       "url": "https://ghoapi.azureedge.net/api/UHC_INDEX_REPORTED?$filter=SpatialDim%20eq%20'ZAF'"
+      }
+     ]
+    },
+    {
+     "date": "2026-07-14",
+     "title": "Next VNR Confirmed for 2027",
+     "detail": "At the 2026 High-Level Political Forum, the Deputy Minister said South Africa would present its next Voluntary National Review in 2027.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "SA Government: Deputy Minister Seiso Mohai reaffirms South Africa's commitment to sustainable development (14 Jul 2026)",
+       "url": "https://www.gov.za/news/media-statements/deputy-minister-seiso-mohai-reaffirms-south-africas-unwavering-commitment"
+      }
+     ]
+    },
+    {
+     "date": "2027",
+     "title": "Third UN High-Level Meeting on UHC",
+     "detail": "The 2023 declaration is to be taken forward at the next UN High-Level Meeting on UHC in 2027.",
+     "state": "pending",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "PAHO: World leaders commit to redouble efforts towards universal health coverage by 2030 (21 Sep 2023)",
+       "url": "https://www.paho.org/en/news/21-9-2023-world-leaders-commit-redouble-efforts-towards-universal-health-coverage-2030"
+      }
+     ]
+    },
+    {
+     "date": "2030",
+     "title": "SDG Target 3.8 Deadline",
+     "detail": "Target year for universal health coverage under the 2030 Agenda. WHO and the World Bank project the global service coverage index at 74 by 2030.",
+     "state": "pending",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "UN Digital Library: A/RES/70/1 Transforming our world: the 2030 Agenda for Sustainable Development (2015)",
+       "url": "https://digitallibrary.un.org/record/3923923"
+      },
+      {
+       "label": "WHO: Most countries make progress towards universal health coverage, but major challenges remain, WHO-World Bank report finds (6 Dec 2025)",
+       "url": "https://www.who.int/news/item/06-12-2025-most-countries-make-progress-towards-universal-health-coverage-but-major-challenges-remain-who-world-bank-report-finds"
+      }
+     ]
+    }
+   ],
+   "group": "uhc"
+  },
+  {
+   "id": "nhi",
+   "title": "National Health Insurance (NHI)",
+   "summary": "National Health Insurance is government's plan for a single public fund that buys health services for everyone, free at the point of care. Once NHI is fully implemented, section 33 of the Act limits medical schemes to complementary cover for services the NHI Fund does not reimburse, so its pace and form matter directly for schemes, members and providers.",
+   "owner": "National Department of Health (Minister of Health); commencement by Presidential proclamation",
+   "status": "delayed",
+   "status_note": "The Act was signed in May 2024, but as at 19 December 2026 no section has been proclaimed into force, although the Act's Phase 1 ran from 2023 to 2026; the Constitutional Court dismissed two procedural challenges on 27 November 2026 and several substantive challenges remain before the High Court.",
+   "start": "2011-08-12",
+   "target": "2028",
+   "target_label": "End of Phase 2 under section 57 of the Act (full implementation date to be set by regulation)",
+   "next": "A decision by the Minister and President on whether to proclaim sections of the Act, and directions from the High Court on the remaining challenges",
+   "milestones": [
+    {
+     "date": "2011-08-12",
+     "title": "NHI Green Paper Published",
+     "detail": "The policy paper 'National Health Insurance in South Africa' was published for comment in Government Gazette 34523.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Government Gazette 34523, Notice 657 (12 Aug 2011)",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/201409/34523gon657.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2015-12-10",
+     "title": "Draft White Paper Released",
+     "detail": "The Department of Health released the White Paper 'National Health Insurance for South Africa: Towards Universal Health Coverage' for comment.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "SA Government: National Health Insurance (10 Dec 2015)",
+       "url": "https://www.gov.za/documents/national-health-insurance-10-dec-2015-0000"
+      }
+     ]
+    },
+    {
+     "date": "2017-06-30",
+     "title": "Final White Paper Gazetted",
+     "detail": "The NHI White Paper became official policy after Cabinet approval and was published in Government Gazette 40955.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Government Gazette 40955, Notice 627 (2017)",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/201707/40955gon627.pdf"
+      },
+      {
+       "label": "Health-e News: NHI white paper gazetted today (30 Jun 2017)",
+       "url": "https://health-e.org.za/2017/06/30/nhi-white-paper-gazetted-today/"
+      }
+     ]
+    },
+    {
+     "date": "2018-06",
+     "title": "Draft Bill Published for Comment",
+     "detail": "The Department of Health invited public comment on a draft NHI Bill.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "PMG: NHI Timeline: Key dates and events",
+       "url": "https://pmg.org.za/blog/NHI%20Timeline:%20Key%20dates%20and%20events"
+      }
+     ]
+    },
+    {
+     "date": "2019-08-08",
+     "title": "NHI Bill Introduced to Parliament",
+     "detail": "After Cabinet endorsement in July 2019, the NHI Bill was introduced in Parliament and referred to the Portfolio Committee on Health.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "SAnews: NHI: One step closer to universal health coverage (8 Aug 2019)",
+       "url": "https://www.sanews.gov.za/node/44738"
+      }
+     ]
+    },
+    {
+     "date": "2023-06-13",
+     "title": "National Assembly Passes Bill",
+     "detail": "The National Assembly passed the NHI Bill and sent it to the NCOP. Parliament's release is datelined 'Tuesday, 12 June 2023'; Tuesday was 13 June, the date used by the Minister's debate speech and media reports.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Parliament: National Assembly passes National Health Insurance Bill and Land Court Bill (June 2023)",
+       "url": "https://www.parliament.gov.za/press-releases/press-release-national-assembly-passes-national-health-insurance-bill-and-land-court-bill"
+      },
+      {
+       "label": "SA Government: Minister Joe Phaahla: Debate on National Health Insurance Bill (13 Jun 2023)",
+       "url": "https://www.gov.za/news/speeches/minister-joe-phaahla-debate-national-health-insurance%C2%A0bill-13-jun-2023"
+      }
+     ]
+    },
+    {
+     "date": "2023-12-06",
+     "title": "NCOP Passes Bill",
+     "detail": "The National Council of Provinces passed the NHI Bill, sending it to the President for assent.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Parliament: NCOP passes National Health Insurance Bill and two other Bills (6 Dec 2023)",
+       "url": "https://www.parliament.gov.za/press-releases/ncop-passes-national-health-insurance-bill-and-two-other-bills"
+      }
+     ]
+    },
+    {
+     "date": "2024-05-15",
+     "title": "Signed Into Law",
+     "detail": "The President assented to the National Health Insurance Act 20 of 2023, published in Government Gazette 50664 on 16 May 2024. The Act comes into force only on dates the President sets by proclamation (section 59).",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Government Gazette 50664: National Health Insurance Act 20 of 2023 (16 May 2024), via PMG",
+       "url": "https://static.pmg.org.za/50664_16-5_NatHealthInsuranceAct20_2023.pdf"
+      },
+      {
+       "label": "Moonstone: What the NHI judgments leave unresolved (30 Nov 2026)",
+       "url": "https://www.moonstone.co.za/what-the-nhi-judgments-leave-unresolved/"
+      }
+     ]
+    },
+    {
+     "date": "2025-08",
+     "title": "Constitutional Court Challenges Filed",
+     "detail": "The Board of Healthcare Funders (August 2025) and the Western Cape Government (2 September 2025) asked the Constitutional Court to declare the Act invalid over Parliament's public participation process. Separate High Court challenges were brought by Solidarity, HASA, Sakeliga, SAMA, the Health Funders Association and SAPPF.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "TimesLIVE: BHF launches new legal action over Parliament's handling of NHI Act (25 Aug 2025)",
+       "url": "https://www.timeslive.co.za/sunday-times-daily/politics/2025-08-25-bhf-launches-new-legal-action-over-parliaments-handling-of-nhi-act/"
+      },
+      {
+       "label": "Western Cape Government: WCG launches challenge to NHI Act (Sep 2025)",
+       "url": "https://westerncape.gov.za/health-wellness/article/western-cape-government-launches-challenge-nhi-act-defend-constitutional-rights-residents"
+      },
+      {
+       "label": "Moonstone: What the NHI judgments leave unresolved (30 Nov 2026)",
+       "url": "https://www.moonstone.co.za/what-the-nhi-judgments-leave-unresolved/"
+      }
+     ]
+    },
+    {
+     "date": "2026",
+     "title": "Phase 1 Period Ends",
+     "detail": "Section 57(2) of the Act sets Phase 1 from 2023 to 2026 (health system strengthening, legislation, and purchasing services for vulnerable groups). No section of the Act had been proclaimed into force by the end of this period.",
+     "state": "overdue",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "SAFLII: National Health Insurance Act 20 of 2023 (consolidated text)",
+       "url": "https://www.saflii.org/za/legis/consol_act/nhia20o2023261.pdf"
+      },
+      {
+       "label": "Moonstone: What the NHI judgments leave unresolved (30 Nov 2026)",
+       "url": "https://www.moonstone.co.za/what-the-nhi-judgments-leave-unresolved/"
+      }
+     ]
+    },
+    {
+     "date": "2026-02-24",
+     "title": "Proclamation Paused by Court Order",
+     "detail": "In an agreed Pretoria High Court order, the President and Minister undertook not to proclaim or implement any part of the Act until the Constitutional Court ruled, and seven High Court challenges were stayed.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "SAnews: President delays proclamation of sections of NHI Act (24 Feb 2026)",
+       "url": "https://www.sanews.gov.za/south-africa/president-delays-proclamation-sections-nhi-act"
+      },
+      {
+       "label": "Sakeliga: Court Victory: State suspends NHI implementation (24 Feb 2026)",
+       "url": "https://www.sakeliga.org.za/insight/the-state-concedes-to-suspending-nhi-implementation"
+      }
+     ]
+    },
+    {
+     "date": "2026-05-05",
+     "title": "Constitutional Court Hearing",
+     "detail": "The Constitutional Court heard the BHF and Western Cape public participation challenges from 5 to 7 May 2026.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "SAnews: President delays proclamation of sections of NHI Act (24 Feb 2026)",
+       "url": "https://www.sanews.gov.za/south-africa/president-delays-proclamation-sections-nhi-act"
+      },
+      {
+       "label": "Daily Maverick: Public participation process in NHI scheme under scrutiny in ConCourt (5 May 2026)",
+       "url": "https://www.dailymaverick.co.za/article/2026-05-05-public-participation-process-in-frightfully-expensive-nhi-scheme-under-scrutiny-in-concourt-.md"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "title": "Constitutional Court Dismisses Procedural Challenges",
+     "detail": "The court dismissed the BHF challenge unanimously and the Western Cape challenge by 6 to 5, ruling only on public participation; the court-ordered undertakings and stay then ended. The Minister said a first phase would focus on pregnant women, with no start date given.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Daily Maverick: ConCourt dismisses NHI challenges, but fight over universal healthcare plan continues (27 Nov 2026)",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-27-concourt-dismisses-nhi-challenges-but-fight-over-universal-healthcare-plan-continues/"
+      },
+      {
+       "label": "Moonstone: What the NHI judgments leave unresolved (30 Nov 2026)",
+       "url": "https://www.moonstone.co.za/what-the-nhi-judgments-leave-unresolved/"
+      },
+      {
+       "label": "MedicalBrief: ConCourt rulings pave way for NHI phase one, but more delays likely (late Nov 2026, exact date not shown)",
+       "url": "https://www.medicalbrief.co.za/concourt-rulings-pave-way-for-nhi-phase-one-but-more-delays-likely/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12",
+     "title": "Proclamation and NHI Fund Board",
+     "detail": "As at 19 December 2026 no proclamation date had been announced and the NHI Fund board had not been established; the Minister has said he wants the remaining sections proclaimed, and the Presidency said it would study the judgment. Substantive High Court challenges, the BHF review of the President's assent and an AfriForum claim remain pending.",
+     "state": "pending",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Moonstone: What the NHI judgments leave unresolved (30 Nov 2026)",
+       "url": "https://www.moonstone.co.za/what-the-nhi-judgments-leave-unresolved/"
+      },
+      {
+       "label": "MedicalBrief: ConCourt rulings pave way for NHI phase one, but more delays likely (late Nov 2026, exact date not shown)",
+       "url": "https://www.medicalbrief.co.za/concourt-rulings-pave-way-for-nhi-phase-one-but-more-delays-likely/"
+      }
+     ]
+    },
+    {
+     "date": "2028",
+     "title": "Phase 2 Period Ends",
+     "detail": "Section 57(2) sets Phase 2 from 2026 to 2028, including mobilising additional resources and selective contracting of private providers. Full implementation, after which schemes may offer only complementary cover, is to be set by the Minister by regulation.",
+     "state": "pending",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "SAFLII: National Health Insurance Act 20 of 2023 (consolidated text)",
+       "url": "https://www.saflii.org/za/legis/consol_act/nhia20o2023261.pdf"
+      }
+     ]
+    }
+   ],
+   "group": "uhc"
+  },
+  {
+   "id": "hmi",
+   "title": "Health Market Inquiry (HMI) Recommendations",
+   "summary": "The Competition Commission's Health Market Inquiry examined competition in private healthcare from 2014 and published its final findings and recommendations on 30 September 2019. Its recommendations, meant as a package, cover a supply-side regulator, tariff negotiation, outcome reporting, a standardised base benefit option, risk adjustment and scheme governance, all of which bear on medical scheme costs and contributions. The recommendations are not binding, so implementation rests with the National Department of Health, the Council for Medical Schemes and other bodies.",
+   "owner": "National Department of Health, Council for Medical Schemes, Competition Commission",
+   "status": "delayed",
+   "status_note": "Seven years after the final report, a few recommendations are partly done or under consultation, while Parliament's Health Committee said in March 2026 that implementation is delayed and asked the CMS for timelines.",
+   "start": "2014-01-06",
+   "target": null,
+   "target_label": "No overall deadline set in the report",
+   "next": "CMS to provide Parliament with an implementation timeline and a dashboard showing the status of each HMI recommendation (promised March 2026).",
+   "milestones": [
+    {
+     "date": "2013-11-29",
+     "title": "Terms of Reference Gazetted",
+     "detail": "The Competition Commission gazetted the terms of reference for a market inquiry into the private healthcare sector.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Engineering News: Health inquiry terms of reference gazetted (29 Nov 2013)",
+       "url": "https://www.engineeringnews.co.za/article/health-inquiry-terms-of-reference-gazetted-2013-11-29"
+      }
+     ]
+    },
+    {
+     "date": "2014-01-06",
+     "title": "Inquiry Begins",
+     "detail": "The Health Market Inquiry formally began.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Health-e News: Fact sheet, Competition Commission market inquiry into the private health care sector (14 Apr 2014)",
+       "url": "https://health-e.org.za/2014/04/14/fact-sheet-competition-commissions-market-inquiry-private-health-care-sector/"
+      }
+     ]
+    },
+    {
+     "date": "2018-07-05",
+     "title": "Provisional Findings Published",
+     "detail": "The panel released its provisional report, including a proposed supply-side regulator, for comment.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "SAMA: Submission on the HMI Provisional Report of 5 July 2018 (1 Oct 2018)",
+       "url": "https://samedical.org/file/932"
+      },
+      {
+       "label": "Business Day: Healthcare inquiry says SA needs a supply-side regulator (5 Jul 2018)",
+       "url": "https://www.businessday.co.za/bd/national/health/2018-07-05-healthcare-inquiry-says-sa-needs-a-supply-side-regulator/"
+      }
+     ]
+    },
+    {
+     "date": "2019-09-30",
+     "title": "Final Report Released",
+     "detail": "The panel, chaired by former Chief Justice Sandile Ngcobo, released its final findings and recommendations, presented as a package of interrelated measures.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Competition Commission: Health Market Inquiry Final Findings and Recommendations Report (Sep 2019)",
+       "url": "https://www.compcom.co.za/wp-content/uploads/2020/01/Final-Findings-and-recommendations-report-Health-Market-Inquiry.pdf"
+      },
+      {
+       "label": "BusinessLive: No need to break up private hospital groups, says health market inquiry (30 Sep 2019)",
+       "url": "https://www.businesslive.co.za/bd/national/health/2019-09-30-no-need-to-break-up-private-hospital-groups-says-health-market-inquiry/"
+      }
+     ]
+    },
+    {
+     "date": "2019-10-02",
+     "title": "Minister of Health Responds",
+     "detail": "Health Minister Zweli Mkhize said he would study the findings.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "BusinessLive: Health minister Zweli Mkhize says he will study health inquiry findings (2 Oct 2019)",
+       "url": "https://www.businesslive.co.za/bd/national/health/2019-10-02-health-minister-zweli-mkhize-says-he-will-study-health-inquiry-findings/"
+      }
+     ]
+    },
+    {
+     "date": "2019-11-29",
+     "title": "Final Report Gazetted",
+     "detail": "The final report was published in Government Gazette 42861.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Government Gazette 42861, Notice 1533: HMI Final Findings and Recommendations Report (29 Nov 2019)",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/201911/42861gon1533.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2023-11-17",
+     "title": "HPCSA Ethical Rules Amended",
+     "detail": "HPCSA rule changes allowed multidisciplinary group practices; the BHF began issuing such practice numbers from 1 June 2024.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "BHF PCNS: Multidisciplinary Group Practice Code Numbers (effective 1 Jun 2024)",
+       "url": "https://pcns.co.za/documents/Multi-Discipline%20Group%20Practice%20Numbers.pdf"
+      },
+      {
+       "label": "Werksmans: Amendment of Rule 18 of the Ethical Rules (27 Jan 2026)",
+       "url": "https://werksmans.com/back-to-the-future-amendment-of-rule-18-of-the-ethical-rules-leaves-practitioners-in-uncertain-territory/"
+      }
+     ]
+    },
+    {
+     "date": "2024-05",
+     "title": "NDoH Says NHI Will Absorb HMI Measures",
+     "detail": "After the NHI Act was signed on 15 May 2024, the NDoH said the NHI would act as the supply-side regulator and cover outcomes monitoring, so a separate regulator and OMRO were not needed.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Medical Brief: NHI will cover Health Market Inquiry recommendations, Crisp (May 2024)",
+       "url": "https://www.medicalbrief.co.za/nhi-will-cover-health-market-inquiry-recommendations-crisp/"
+      }
+     ]
+    },
+    {
+     "date": "2024-09-18",
+     "title": "NDoH Briefs Parliament on HMI Response",
+     "detail": "The NDoH set out its response, preferring existing regulatory structures to a new regulator, and described work on tariffs, licensing, HTA and outcome measurement.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "PMG: Health Committee, Department of Health response to HMI report (18 Sep 2024)",
+       "url": "https://pmg.org.za/committee-meeting/39526/"
+      }
+     ]
+    },
+    {
+     "date": "2025-02-14",
+     "title": "Draft Tariff Block Exemption Published",
+     "detail": "The Minister of Trade, Industry & Competition published a draft interim block exemption for collective tariff determination for comment.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Government Gazette 52111: Draft interim block exemption for tariff determination in the healthcare sector (14 Feb 2025)",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/202502/52111gon58700.pdf"
+      },
+      {
+       "label": "Daily Maverick: Will new healthcare tariff framework finally tame rising medical costs? (4 Mar 2025)",
+       "url": "https://www.dailymaverick.co.za/article/2025-03-04-will-new-healthcare-tariff-framework-finally-tame-south-africas-rising-medical-costs/"
+      }
+     ]
+    },
+    {
+     "date": "2026",
+     "title": "CMS Implementation Dashboard",
+     "detail": "The CMS promised Parliament a dashboard and timeline for each HMI recommendation; publication had not been confirmed as at December 2026.",
+     "state": "pending",
+     "confirmed": false,
+     "sources": [
+      {
+       "label": "Parliament: Committee on Health disappointed with delays in implementing HMI recommendations (26 Mar 2026)",
+       "url": "https://www.parliament.gov.za/press-releases/media-statement-committee-health-disappointed-delays-implementing-health-market-inquiry-report-recommendations"
+      }
+     ]
+    },
+    {
+     "date": "2026-03-25",
+     "title": "Parliament Flags Delays",
+     "detail": "Parliament's Health Committee said implementation was delayed; the CMS undertook to provide timelines and a dashboard tracking each recommendation.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Parliament: Committee on Health disappointed with delays in implementing HMI recommendations (26 Mar 2026)",
+       "url": "https://www.parliament.gov.za/press-releases/media-statement-committee-health-disappointed-delays-implementing-health-market-inquiry-report-recommendations"
+      },
+      {
+       "label": "Moonstone: Parliament flags slow progress on Health Market Inquiry reforms (30 Mar 2026)",
+       "url": "https://www.moonstone.co.za/parliament-flags-slow-progress-on-health-market-inquiry-reforms/"
+      }
+     ]
+    },
+    {
+     "date": "2026-05-18",
+     "title": "Certificate of Need Struck Down",
+     "detail": "The Constitutional Court declared the National Health Act's certificate of need provisions unconstitutional, affecting the route for facility and practitioner licensing.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "GroundUp: Constitutional Court strikes down certificate of need provisions (18 May 2026)",
+       "url": "https://groundup.org.za/article/constitutional-court-strikes-down-law-requiring-private-hospitals-and-doctors-to-get-government-permission-to-operate/"
+      },
+      {
+       "label": "Constitutional Court: Solidarity Trade Union and Others v Minister of Health and Others, CCT 240/24",
+       "url": "https://www.concourt.org.za/index.php/judgement/642-solidarity-trade-union-and-others-v-minister-of-health-and-others-cct240-24"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-11",
+     "title": "Health Committee Reviews HMI Progress",
+     "detail": "Parliament's Health Committee met on medical scheme reforms and HMI implementation progress; the meeting report is not public.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "PMG: Health Committee, medical scheme reforms and HMI implementation progress (11 Nov 2026)",
+       "url": "https://pmg.org.za/committee-meeting/43995/"
+      }
+     ]
+    }
+   ],
+   "group": "market"
+  },
+  {
+   "id": "pmb-review",
+   "title": "Prescribed Minimum Benefits (PMB) Review",
+   "summary": "Prescribed Minimum Benefits are the conditions every medical scheme option must cover in full, about 270 diagnosis-treatment pairs plus the Chronic Disease List and emergencies. The regulations require the Department of Health, with the Council for Medical Schemes and stakeholders, to review them at least every two years. The package has not been substantially revised since 2003, and the CMS now reports PMBs at about 52% of benefits paid in 2024.",
+   "owner": "National Department of Health, with the Council for Medical Schemes",
+   "status": "delayed",
+   "status_note": "The current review began with Circular 83 of 2016 and has no published completion date; in 2026 the CMS is re-costing a proposed primary health care package and published a PMB reform discussion paper.",
+   "start": "2000-01-01",
+   "target": null,
+   "target_label": "Review at least every two years (rolling requirement; no fixed end date for the current review)",
+   "next": "CMS costing of the proposed PHC package using 2023-2025 scheme claims data requested in Circular 26 of 2026; no date set for revised PMB regulations.",
+   "milestones": [
+    {
+     "date": "1999-10-20",
+     "title": "Regulations Set Two-Year Review",
+     "detail": "GN R1262 published the PMB regulations and Annexure A, whose introduction states: 'A review shall be conducted at least every two years by the Department' involving the CMS, stakeholders, provincial health departments and consumer representatives. The wording sits in the Annexure A introduction rather than in Regulation 7, 8 or section 67 of the Act.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Acts Online: Medical Schemes Act Regulations, Annexure A introduction (GN R1262 of 1999)",
+       "url": "https://www.acts.co.za/medical/r1262_annexure_a_introduction.php"
+      },
+      {
+       "label": "Council for Medical Schemes: GN R1262 of 20 October 1999 (regulations)",
+       "url": "https://www.medicalschemes.com/files/Acts%20and%20Regulations/GNR1262%20of%2020%20October%201999.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2000-01-01",
+     "title": "PMBs Take Effect",
+     "detail": "Regulation 33 brings Chapters 3, 4 and 8 and Annexures A and B, which include the PMB package, into operation on 1 January 2000.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Acts Online: Regulation 33, commencement of the regulations (GN R1262 of 1999)",
+       "url": "https://www.acts.co.za/Medical/r1262_33__commencement_of_the_regulations"
+      }
+     ]
+    },
+    {
+     "date": "2003-10-06",
+     "title": "Chronic Disease List Added",
+     "detail": "GN R1397 amended Annexure A with a list of 25 chronic conditions (the Chronic Disease List). This is generally cited as the last substantial change to the package; the commencement date of the list was not confirmed in the notice itself.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Government Gazette 25537: GN R1397, amendment to the General Regulations (6 Oct 2003)",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/201409/25537a0.pdf"
+      },
+      {
+       "label": "AllAfrica (republished from Spotlight): Reforming PMBs is the first step to affordable medical cover (31 Jul 2026)",
+       "url": "https://allafrica.com/stories/202607310145.html"
+      }
+     ]
+    },
+    {
+     "date": "2016",
+     "title": "Current Review Launched",
+     "detail": "The CMS started the present PMB review through Circular 83 of 2016. Press reports at the time said consultation would run through much of 2017, with draft new PMB regulations aimed for March 2018.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Circular 79 of 2019, draft PHC services and request for data (27 Nov 2019)",
+       "url": "https://www.medicalschemes.com/files/Circulars/Circular79Of2019.pdf"
+      },
+      {
+       "label": "Fin24: Medical aid benefits in the firing line again (9 Dec 2016)",
+       "url": "https://www.fin24.com/Money/Health/medical-aid-benefits-in-the-firing-line-again-20161209"
+      }
+     ]
+    },
+    {
+     "date": "2017-07",
+     "title": "Advisory Committee Appointed",
+     "detail": "After stakeholder consultative meetings in July 2017 the CMS appointed a PMB Review Advisory Committee; a multi-stakeholder workshop followed in November 2017.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Circular 6 of 2018, Review of the PMBs, update and call for inputs (8 Feb 2018), copy on SAMA site",
+       "url": "https://samedical.org/file/659"
+      }
+     ]
+    },
+    {
+     "date": "2018-02-08",
+     "title": "Service-Based Framework Proposed",
+     "detail": "Circular 6 of 2018 proposed moving from a condition-based to a service-based minimum package covering eight service categories, with stakeholder inputs due by 2 March 2018.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Circular 6 of 2018, Review of the PMBs, update and call for inputs (8 Feb 2018), copy on SAMA site",
+       "url": "https://samedical.org/file/659"
+      }
+     ]
+    },
+    {
+     "date": "2018-03",
+     "title": "Draft Regulations Target",
+     "detail": "The reported aim of drafting new PMB regulations by March 2018 was not met; revised regulations have not been published as at December 2026.",
+     "state": "overdue",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Fin24: Medical aid benefits in the firing line again (9 Dec 2016)",
+       "url": "https://www.fin24.com/Money/Health/medical-aid-benefits-in-the-firing-line-again-20161209"
+      },
+      {
+       "label": "Council for Medical Schemes: Strategic Plan 2025-2030 (via PMG, tabled Mar 2025)",
+       "url": "https://static.pmg.org.za/1/CMS_Strategic_Plan_2025-2030.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2019-09",
+     "title": "Health Market Inquiry Recommendations",
+     "detail": "The Competition Commission's Health Market Inquiry final report (dated September 2019, gazetted 29 November 2019) includes a review of PMBs and a standardised base benefit option among its recommendations.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Government Gazette 42861: Health Market Inquiry final findings and recommendations report (gazetted 29 Nov 2019)",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/201911/42861gon1533.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2019-11-27",
+     "title": "Draft PHC Services and Data Request",
+     "detail": "Circular 79 of 2019 published draft primary health care services for comment (due 14 February 2020) and asked schemes for data to cost them; the PMB Review Advisory Committee and a Costing Committee were to prioritise and cost the services.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Circular 79 of 2019, draft PHC services and request for data (27 Nov 2019)",
+       "url": "https://www.medicalschemes.com/files/Circulars/Circular79Of2019.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2025",
+     "title": "PMB Definition Guideline Work",
+     "detail": "CMS Circulars 16 and 18 of 2025 covered PMB definition guideline development and invited experts to a Clinical Advisory Committee; exact circular dates were not confirmed.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Annual Performance Plan 2026/27 (via PMG)",
+       "url": "https://static.pmg.org.za/CMS_2026-27_APP.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2025-03",
+     "title": "No Completion Date in Strategic Plan",
+     "detail": "The CMS Strategic Plan 2025-2030 states the two-year review requirement 'has not been consistently followed', that no specific completion timeline can be given, and that the CMS intends to ask the Minister to amend the regulation to a more practical timeline.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Strategic Plan 2025-2030 (via PMG, tabled Mar 2025)",
+       "url": "https://static.pmg.org.za/1/CMS_Strategic_Plan_2025-2030.pdf"
+      },
+      {
+       "label": "Moonstone: Will cutting minimum medical benefits really make cover cheaper? (22 Oct 2026)",
+       "url": "https://www.moonstone.co.za/will-cutting-minimum-medical-benefits-really-make-cover-cheaper/"
+      }
+     ]
+    },
+    {
+     "date": "2026-07-31",
+     "title": "Funders Call for Reform",
+     "detail": "The Board of Healthcare Funders said the review has run for close to a decade without concluding and that PMBs take about 60% of scheme budgets, against about 40% in 2003 (industry estimates).",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Spotlight: Reforming prescribed minimum benefits is the first step to affordable medical cover, Katlego Mothudi, BHF (31 Jul 2026)",
+       "url": "https://www.spotlightnsp.co.za/2026/07/31/reforming-prescribed-minimum-benefits-is-the-first-step-to-affordable-medical-cover/"
+      },
+      {
+       "label": "AllAfrica (republished from Spotlight): Reforming PMBs is the first step to affordable medical cover (31 Jul 2026)",
+       "url": "https://allafrica.com/stories/202607310145.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-08",
+     "title": "CMS Sets 2026/27 Review Priorities",
+     "detail": "The CMS said it is moving toward a service-based PHC package and in 2026/27 will update its costing, draft a base benefits package combining primary care with prioritised PMB cover, and draft ten new PMB definition guidelines.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "BusinessTech: Big changes for medical aids in South Africa are coming (26 Aug 2026)",
+       "url": "https://businesstech.co.za/news/lifestyle/872140/big-changes-for-medical-aids-in-south-africa-are-coming/"
+      },
+      {
+       "label": "BusinessTech: R1,600 per member pain for medical aids in South Africa is changing (14 Sep 2026)",
+       "url": "https://businesstech.co.za/news/lifestyle/875315/r1600-per-member-pain-for-medical-aids-in-south-africa-is-changing/"
+      }
+     ]
+    },
+    {
+     "date": "2026-09",
+     "title": "Claims Data Requested",
+     "detail": "Circular 26 of 2026 asked schemes and administrators for membership and claims data for 1 January 2023 to 31 December 2025 to cost the proposed PHC package. The deadline was reported as 15 October 2026 (Moonstone) and end-October 2026 (BusinessTech); the circular itself could not be opened.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Circular 26 of 2026, request for membership and claims data for costing the proposed PHC service benefits package (2026)",
+       "url": "https://www.medicalschemes.co.za/latest-publication/circular-26-of-2026-request-for-membership-and-claims-data-for-the-costing-of-the-proposed-primary-healthcare-service-benefits-package/"
+      },
+      {
+       "label": "Moonstone: Will cutting minimum medical benefits really make cover cheaper? (22 Oct 2026)",
+       "url": "https://www.moonstone.co.za/will-cutting-minimum-medical-benefits-really-make-cover-cheaper/"
+      },
+      {
+       "label": "BusinessTech: R1,600 per member pain for medical aids in South Africa is changing (14 Sep 2026)",
+       "url": "https://businesstech.co.za/news/lifestyle/875315/r1600-per-member-pain-for-medical-aids-in-south-africa-is-changing/"
+      }
+     ]
+    },
+    {
+     "date": "2026-10-16",
+     "title": "PMB Reform Discussion Paper",
+     "detail": "The CMS released a discussion paper on PMB reform covering solidarity, equity and product affordability; the date comes from the file name and the paper itself could not be opened.",
+     "state": "done",
+     "confirmed": false,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: PMB Reform in South Africa, solidarity, equity and the limits of product affordability (file dated 16 Oct 2026)",
+       "url": "https://www.medicalschemes.co.za/download/3856/2026/31389/pmb_reform_solidarity_equity_final_2026-10-16.pdf"
+      },
+      {
+       "label": "Moonstone: Will cutting minimum medical benefits really make cover cheaper? (22 Oct 2026)",
+       "url": "https://www.moonstone.co.za/will-cutting-minimum-medical-benefits-really-make-cover-cheaper/"
+      }
+     ]
+    }
+   ],
+   "group": "benefits"
+  },
+  {
+   "id": "phc-package",
+   "title": "Primary Health Care (PHC) Benefit Package",
+   "summary": "The PMB package is largely hospital- and condition-based, so primary and preventive care is funded mainly from day-to-day benefits or savings. The CMS has been designing a service-based PHC package to sit within the PMBs and align with the NHI's PHC package. Its scope and cost will shape the minimum cover, and price, of every scheme option.",
+   "owner": "Council for Medical Schemes, with the National Department of Health",
+   "status": "in_progress",
+   "status_note": "A costed draft exists and is being aligned with the Department of Health's NHI PHC package; in 2026 the CMS requested 2023-2025 claims data to update the costing, with no implementation date published.",
+   "start": "2016",
+   "target": null,
+   "target_label": "No implementation date published",
+   "next": "PMB Review Costing Committee to cost the package on the 2023-2025 data, followed by a draft base benefits package (timing not published).",
+   "milestones": [
+    {
+     "date": "2016",
+     "title": "Proposed in PMB Review",
+     "detail": "Circular 83 of 2016, which launched the PMB review, contained the initial proposal later expanded into a service-based framework. The first proposal found came from the regulator; no earlier industry-body proposal for a PHC package was confirmed.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Circular 6 of 2018, Review of the PMBs, update and call for inputs (8 Feb 2018), copy on SAMA site",
+       "url": "https://samedical.org/file/659"
+      },
+      {
+       "label": "Council for Medical Schemes: Circular 79 of 2019, draft PHC services and request for data (27 Nov 2019)",
+       "url": "https://www.medicalschemes.com/files/Circulars/Circular79Of2019.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2018-02-08",
+     "title": "Service-Based Framework",
+     "detail": "Circular 6 of 2018 proposed a minimum package available in both primary care and hospital settings across eight service categories, including preventive services, mental health and rehabilitation.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Circular 6 of 2018, Review of the PMBs, update and call for inputs (8 Feb 2018), copy on SAMA site",
+       "url": "https://samedical.org/file/659"
+      }
+     ]
+    },
+    {
+     "date": "2019-09",
+     "title": "HMI Base Package Recommendation",
+     "detail": "The Health Market Inquiry final report recommended a standardised base benefit option and a PMB review.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Government Gazette 42861: Health Market Inquiry final findings and recommendations report (gazetted 29 Nov 2019)",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/201911/42861gon1533.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2019-11-27",
+     "title": "Draft PHC Services and Call for Data",
+     "detail": "Circular 79 of 2019 published draft PHC services for comment and requested scheme data (6 January to 6 February 2020) for the Costing Committee; the PMB Review Advisory Committee was to prioritise services.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Circular 79 of 2019, draft PHC services and request for data (27 Nov 2019)",
+       "url": "https://www.medicalschemes.com/files/Circulars/Circular79Of2019.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2019-12",
+     "title": "Preferred Over LCBOs",
+     "detail": "Circulars 80 and 82 of 2019 described a standardised primary health care package as the CMS's preferred route to affordable cover instead of LCBOs.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Circular 80 of 2019, Low Cost Benefit Option & Demarcation Products (4 Dec 2019), copy on Moonstone",
+       "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/Circular80of2019.pdf"
+      },
+      {
+       "label": "Council for Medical Schemes: Circular 82 of 2019, Low Cost Benefit Option & Demarcation Products (13 Dec 2019), copy on Moonstone",
+       "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/Circular82Of2019.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2020",
+     "title": "Package Submitted to Minister",
+     "detail": "The CMS reports submitting a service-based preventive and PHC package with a costing methodology to the Minister in its 2019/20 financial year (exact date not published). Reports say an earlier draft was not endorsed by the Minister because it lacked primary care services; that date is not published.",
+     "state": "done",
+     "confirmed": false,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Annual Performance Plan 2021/22 (via PMG)",
+       "url": "https://static.pmg.org.za/CMS_APP_-_2021-22.pdf"
+      },
+      {
+       "label": "BusinessTech: Big changes for medical aids in South Africa are coming (26 Aug 2026)",
+       "url": "https://businesstech.co.za/news/lifestyle/872140/big-changes-for-medical-aids-in-south-africa-are-coming/"
+      },
+      {
+       "label": "Moonstone: Will cutting minimum medical benefits really make cover cheaper? (22 Oct 2026)",
+       "url": "https://www.moonstone.co.za/will-cutting-minimum-medical-benefits-really-make-cover-cheaper/"
+      }
+     ]
+    },
+    {
+     "date": "2020",
+     "title": "COVID-19 Disruption",
+     "detail": "The CMS said the work was disrupted by COVID-19 between 2020 and 2022.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "BusinessTech: Big changes for medical aids in South Africa are coming (26 Aug 2026)",
+       "url": "https://businesstech.co.za/news/lifestyle/872140/big-changes-for-medical-aids-in-south-africa-are-coming/"
+      }
+     ]
+    },
+    {
+     "date": "2022-03",
+     "title": "Package Costed",
+     "detail": "The CMS 2022/23 Annual Performance Plan described the PMB PHC package as recently costed and noted a similar package developed by the Department of Health.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Annual Performance Plan 2022/23 (via PMG, tabled Mar 2022)",
+       "url": "https://static.pmg.org.za/CMS_APP_2022-23.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2024",
+     "title": "Alignment With NHI Package",
+     "detail": "The Minister directed the CMS and the Department of Health to align their PHC packages; this work continued through 2024 and 2025. The Health Funders Association said in 2024 it was unclear whether the package would be standalone or layered on the PMBs.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "BusinessTech: Big changes for medical aids in South Africa are coming (26 Aug 2026)",
+       "url": "https://businesstech.co.za/news/lifestyle/872140/big-changes-for-medical-aids-in-south-africa-are-coming/"
+      },
+      {
+       "label": "BusinessTech: R1,600 per member pain for medical aids in South Africa is changing (14 Sep 2026)",
+       "url": "https://businesstech.co.za/news/lifestyle/875315/r1600-per-member-pain-for-medical-aids-in-south-africa-is-changing/"
+      },
+      {
+       "label": "Council for Medical Schemes: Annual Performance Plan 2026/27 (via PMG)",
+       "url": "https://static.pmg.org.za/CMS_2026-27_APP.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2025",
+     "title": "Clinical Advisory Committee Experts Invited",
+     "detail": "CMS Circular 16 of 2025 invited expert participation in a Clinical Advisory Committee for PMB definition guideline development (Circular 18 of 2025 followed for a specific condition). This committee supports PMB guidelines; a committee dedicated only to the PHC package was not confirmed.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Annual Performance Plan 2026/27 (via PMG)",
+       "url": "https://static.pmg.org.za/CMS_2026-27_APP.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-07-31",
+     "title": "BHF Core Service Package",
+     "detail": "The Board of Healthcare Funders committed to explore a core service package focused on prevention, primary care, essential medicines and diagnostics.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Spotlight: Reforming prescribed minimum benefits is the first step to affordable medical cover, Katlego Mothudi, BHF (31 Jul 2026)",
+       "url": "https://www.spotlightnsp.co.za/2026/07/31/reforming-prescribed-minimum-benefits-is-the-first-step-to-affordable-medical-cover/"
+      },
+      {
+       "label": "AllAfrica (republished from Spotlight): Reforming PMBs is the first step to affordable medical cover (31 Jul 2026)",
+       "url": "https://allafrica.com/stories/202607310145.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-08",
+     "title": "Shift to Service-Based Package Announced",
+     "detail": "The CMS announced a move from condition-specific rules to a service-based PHC package; its 2025/26 annual report says the package is refined into nurse- and doctor-led services with a costed draft needing further work.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "BusinessTech: Big changes for medical aids in South Africa are coming (26 Aug 2026)",
+       "url": "https://businesstech.co.za/news/lifestyle/872140/big-changes-for-medical-aids-in-south-africa-are-coming/"
+      },
+      {
+       "label": "Moonstone: Will cutting minimum medical benefits really make cover cheaper? (22 Oct 2026)",
+       "url": "https://www.moonstone.co.za/will-cutting-minimum-medical-benefits-really-make-cover-cheaper/"
+      },
+      {
+       "label": "Council for Medical Schemes: Annual Report 2025/26 (via PMG)",
+       "url": "https://static.pmg.org.za/CMS_2025-26_AR.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-09",
+     "title": "Call for 2023-2025 Data",
+     "detail": "Circular 26 of 2026 requested membership and claims data for 2023 to 2025 for the PMB Review Costing Committee; submissions were due in October 2026 (15 October per Moonstone, end-October per BusinessTech).",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Circular 26 of 2026, request for membership and claims data for costing the proposed PHC service benefits package (2026)",
+       "url": "https://www.medicalschemes.co.za/latest-publication/circular-26-of-2026-request-for-membership-and-claims-data-for-the-costing-of-the-proposed-primary-healthcare-service-benefits-package/"
+      },
+      {
+       "label": "Moonstone: Will cutting minimum medical benefits really make cover cheaper? (22 Oct 2026)",
+       "url": "https://www.moonstone.co.za/will-cutting-minimum-medical-benefits-really-make-cover-cheaper/"
+      },
+      {
+       "label": "BusinessTech: R1,600 per member pain for medical aids in South Africa is changing (14 Sep 2026)",
+       "url": "https://businesstech.co.za/news/lifestyle/875315/r1600-per-member-pain-for-medical-aids-in-south-africa-is-changing/"
+      }
+     ]
+    },
+    {
+     "date": "2026-10-16",
+     "title": "PMB Reform Discussion Paper",
+     "detail": "A CMS discussion paper says the need to move beyond hospital-centric design has long been recognised; the date is from the file name and the paper could not be opened.",
+     "state": "done",
+     "confirmed": false,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: PMB Reform in South Africa, solidarity, equity and the limits of product affordability (file dated 16 Oct 2026)",
+       "url": "https://www.medicalschemes.co.za/download/3856/2026/31389/pmb_reform_solidarity_equity_final_2026-10-16.pdf"
+      },
+      {
+       "label": "Moonstone: Will cutting minimum medical benefits really make cover cheaper? (22 Oct 2026)",
+       "url": "https://www.moonstone.co.za/will-cutting-minimum-medical-benefits-really-make-cover-cheaper/"
+      }
+     ]
+    },
+    {
+     "date": "2027",
+     "title": "Updated Costing and Base Package",
+     "detail": "Updated costing and a draft base benefits package are CMS 2026/27 priorities (financial year ending March 2027); no publication date has been given.",
+     "state": "pending",
+     "confirmed": false,
+     "sources": [
+      {
+       "label": "BusinessTech: Big changes for medical aids in South Africa are coming (26 Aug 2026)",
+       "url": "https://businesstech.co.za/news/lifestyle/872140/big-changes-for-medical-aids-in-south-africa-are-coming/"
+      },
+      {
+       "label": "BusinessTech: R1,600 per member pain for medical aids in South Africa is changing (14 Sep 2026)",
+       "url": "https://businesstech.co.za/news/lifestyle/875315/r1600-per-member-pain-for-medical-aids-in-south-africa-is-changing/"
+      }
+     ]
+    }
+   ],
+   "group": "benefits"
+  },
+  {
+   "id": "lcbo",
+   "title": "Low-Cost Benefit Options (LCBO) Framework",
+   "summary": "Low-cost benefit options would let medical schemes offer cheaper, mainly primary care options that do not carry the full PMB package, aimed at lower-income workers. A framework was first mandated in 2015; meanwhile some insurers sell primary health insurance products under CMS exemptions while schemes cannot offer LCBOs. The outcome affects how many people can afford some form of regulated cover.",
+   "owner": "Council for Medical Schemes and National Department of Health",
+   "status": "stalled",
+   "status_note": "No LCBO framework has been adopted; the CMS awaits the Department of Health's review of its 2023 report, and the Board of Healthcare Funders' appeal against the April 2025 High Court ruling is before the Supreme Court of Appeal.",
+   "start": "2015",
+   "target": "2027-03-31",
+   "target_label": "Current insurer exemptions (primary health insurance products) end",
+   "next": "Supreme Court of Appeal hearing of the BHF appeal (date not confirmed) and a Department of Health decision on the CMS LCBO report; renewal decision on insurer exemptions before 31 March 2027.",
+   "milestones": [
+    {
+     "date": "2015-08",
+     "title": "Framework Mandated",
+     "detail": "The CMS resolved in 2015 to establish an LCBO regulatory framework. Court papers cited by Moonstone say the framework was withdrawn in October 2015; the month of the resolution is from Daily Maverick.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Daily Maverick: Board of Healthcare Funders to appeal against judgment in favour of Council for Medical Schemes (3 Apr 2025)",
+       "url": "https://www.dailymaverick.co.za/article/2025-04-03-prescription-for-victory-board-of-healthcare-funders-to-appeal-against-judgment-in-favour-of-council-for-medical-schemes"
+      },
+      {
+       "label": "Moonstone: Court hears case on low-cost benefit options for medical schemes (30 Jan 2025)",
+       "url": "https://www.moonstone.co.za/court-hears-case-on-low-cost-benefit-options-for-medical-schemes/"
+      }
+     ]
+    },
+    {
+     "date": "2017-04-01",
+     "title": "Demarcation Regulations and Exemptions",
+     "detail": "The Demarcation Regulations took effect on 1 April 2017; an Exemption Framework approved in March 2017 let insurers keep certain non-compliant health products for two years while a low-cost benefit package was developed.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Circular 18 of 2019, Demarcation Regulations and Low-Cost Benefit Package status update (7 Mar 2019), copy on Clyde & Co site",
+       "url": "https://cdn.clydeco.com/clyde/clyde/media/services/regulatory%20and%20investigations/sub-service%20pages/circular18of2019.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2019-03-07",
+     "title": "Two-Year Window Extended",
+     "detail": "Circular 18 of 2019 said the two-year period had proved insufficient and invited renewals of exemptions to 31 March 2021.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Circular 18 of 2019, Demarcation Regulations and Low-Cost Benefit Package status update (7 Mar 2019), copy on Clyde & Co site",
+       "url": "https://cdn.clydeco.com/clyde/clyde/media/services/regulatory%20and%20investigations/sub-service%20pages/circular18of2019.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2019-12-04",
+     "title": "CMS Ends LCBO Plans",
+     "detail": "Circular 80 of 2019 stated that no LCBOs would be allowed for low-income segments and that exempted products must be wound down by March 2021, favouring a primary health care package instead; Circular 82 of 2019 (13 December 2019) restated this.",
+     "state": "missed",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Circular 80 of 2019, Low Cost Benefit Option & Demarcation Products (4 Dec 2019), copy on Moonstone",
+       "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/Circular80of2019.pdf"
+      },
+      {
+       "label": "Council for Medical Schemes: Circular 82 of 2019, Low Cost Benefit Option & Demarcation Products (13 Dec 2019), copy on Moonstone",
+       "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/Circular82Of2019.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2020-08-14",
+     "title": "LCBO Guideline Revived",
+     "detail": "Circular 56 of 2020 said the CMS was developing an LCBO guideline and conversion framework with advisory committees, and extended insurer exemptions to 31 March 2022.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Circular 56 of 2020, update for insurers conducting the business of a medical scheme (14 Aug 2020), copy on Clyde & Co site",
+       "url": "https://cdn.clydeco.com/clyde/clyde/media/services/regulatory%20and%20investigations/sub-service%20pages/circular56of2020-1.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2022-03",
+     "title": "Framework Being Finalised",
+     "detail": "The CMS 2022/23 Annual Performance Plan said the CMS was finalising an LCBO framework and guidelines, subject to Department of Health approval.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Annual Performance Plan 2022/23 (via PMG, tabled Mar 2022)",
+       "url": "https://static.pmg.org.za/CMS_APP_2022-23.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2022-08",
+     "title": "BHF Court Application",
+     "detail": "The Board of Healthcare Funders applied to the High Court against the CMS, the Registrar and the Minister to allow schemes to offer LCBOs.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Moonstone: Court hears case on low-cost benefit options for medical schemes (30 Jan 2025)",
+       "url": "https://www.moonstone.co.za/court-hears-case-on-low-cost-benefit-options-for-medical-schemes/"
+      }
+     ]
+    },
+    {
+     "date": "2023-11-22",
+     "title": "LCBO Report to Minister",
+     "detail": "The CMS briefed the Minister and handed over its LCBO report and guidelines (report dated October 2023).",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Council for Medical Schemes: Annual Performance Plan 2026/27 (via PMG)",
+       "url": "https://static.pmg.org.za/CMS_2026-27_APP.pdf"
+      },
+      {
+       "label": "Moonstone: Health Minister signals opposition to low-cost benefit options for medical schemes (20 Feb 2025)",
+       "url": "https://www.moonstone.co.za/health-minister-signals-opposition-to-low-cost-benefit-options-for-medical-schemes/"
+      }
+     ]
+    },
+    {
+     "date": "2024-05-22",
+     "title": "Court Ruling on LCBO Records",
+     "detail": "The Supreme Court of Appeal dismissed the CMS's reconsideration application in a related dispute over releasing LCBO decision records to the BHF.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Moonstone: Another setback for CMS in legal battle over LCBO documents (30 May 2024)",
+       "url": "https://www.moonstone.co.za/another-setback-for-cms-in-legal-battle-over-lcbo-documents/"
+      }
+     ]
+    },
+    {
+     "date": "2025-02-17",
+     "title": "Report Released for Comment",
+     "detail": "The Minister of Health published the CMS LCBO report for public comment with observations critical of LCBOs; the report's options are to disallow LCBOs and phase out exempted products, or allow LCBOs under conditions. Comments were due 17 May 2025.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Moonstone: Health Minister signals opposition to low-cost benefit options for medical schemes (20 Feb 2025)",
+       "url": "https://www.moonstone.co.za/health-minister-signals-opposition-to-low-cost-benefit-options-for-medical-schemes/"
+      },
+      {
+       "label": "Business Day: Health minister pans low-cost benefit options for medical schemes (19 Feb 2025)",
+       "url": "https://www.businessday.co.za/bd/national/health/2025-02-19-health-minister-pans-low-cost-benefit-options-for-medical-schemes/"
+      },
+      {
+       "label": "Moonstone: CMS extends exemption for primary healthcare policies (3 Apr 2025)",
+       "url": "https://www.moonstone.co.za/cms-extends-exemption-for-primary-healthcare-policies/"
+      }
+     ]
+    },
+    {
+     "date": "2025-03-30",
+     "title": "Insurer Exemptions Extended",
+     "detail": "Circular 9 of 2025 extended exemptions for primary health insurance products by two years to 31 March 2027, pending finalisation of the LCBO framework.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Moonstone: CMS extends exemption for primary healthcare policies (3 Apr 2025)",
+       "url": "https://www.moonstone.co.za/cms-extends-exemption-for-primary-healthcare-policies/"
+      },
+      {
+       "label": "Council for Medical Schemes: Annual Report 2025/26 (via PMG)",
+       "url": "https://static.pmg.org.za/CMS_2025-26_AR.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2025-04-01",
+     "title": "High Court Dismisses BHF Case",
+     "detail": "The High Court in Pretoria dismissed the BHF's application on procedural grounds and the merits; the BHF said it would appeal.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Moonstone: Major setback for medical schemes in legal battle over low-cost options (3 Apr 2025)",
+       "url": "https://www.moonstone.co.za/major-setback-for-medical-schemes-in-legal-battle-over-low-cost-options/"
+      },
+      {
+       "label": "Daily Maverick: Board of Healthcare Funders to appeal against judgment in favour of Council for Medical Schemes (3 Apr 2025)",
+       "url": "https://www.dailymaverick.co.za/article/2025-04-03-prescription-for-victory-board-of-healthcare-funders-to-appeal-against-judgment-in-favour-of-council-for-medical-schemes"
+      }
+     ]
+    },
+    {
+     "date": "2025-09-25",
+     "title": "Appeal to Proceed at SCA",
+     "detail": "The Supreme Court of Appeal agreed to hear the BHF's application for leave to appeal and asked parties to be ready to argue the merits; no hearing date was found.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Moonstone: SCA to hear BHF's appeal on low-cost medical options (9 Oct 2025)",
+       "url": "https://www.moonstone.co.za/sca-to-hear-bhfs-appeal-on-low-cost-medical-options/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "title": "Framework Still Not Finalised",
+     "detail": "The BHF stated the LCBO framework is still not finalised and called for interim exemptions for schemes; the CMS 2025/26 annual report says it awaits the Department of Health's review outcome.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Business Day: Katlego Mothudi, the reforms that could bring SA closer to universal health coverage (11 Dec 2026)",
+       "url": "https://businessday.co.za/opinion/2026-12-11-katlego-mothudi-the-reforms-that-could-bring-sa-closer-to-universal-health-coverage"
+      },
+      {
+       "label": "Council for Medical Schemes: Annual Report 2025/26 (via PMG)",
+       "url": "https://static.pmg.org.za/CMS_2025-26_AR.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2027-03-31",
+     "title": "Insurer Exemptions End",
+     "detail": "Current exemptions for insurers' primary health insurance products expire unless renewed.",
+     "state": "pending",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Moonstone: CMS extends exemption for primary healthcare policies (3 Apr 2025)",
+       "url": "https://www.moonstone.co.za/cms-extends-exemption-for-primary-healthcare-policies/"
+      },
+      {
+       "label": "Council for Medical Schemes: Annual Report 2025/26 (via PMG)",
+       "url": "https://static.pmg.org.za/CMS_2025-26_AR.pdf"
+      }
+     ]
+    }
+   ],
+   "group": "benefits"
+  },
+  {
+   "id": "demarcation",
+   "title": "Demarcation & Primary Health Insurance Exemption",
+   "summary": "The Demarcation Regulations (effective 1 April 2017) set which health products insurers may sell outside the Medical Schemes Act: gap cover and hospital cash are allowed within capped limits, but primary health care insurance is not. Insurers already selling primary care products were given a CMS exemption under section 8(h) of the Act, meant as a temporary bridge to a Low-Cost Benefit Option (LCBO) framework that has not yet been finalised. The current exemption ends on 31 March 2027, so the decision on renewal or a replacement affects these policyholders and the competitive position of medical schemes.",
+   "owner": "Council for Medical Schemes, with National Treasury, the National Department of Health, the FSCA and the Prudential Authority",
+   "status": "in_progress",
+   "status_note": "As at 19 December 2026 the exemption runs to 31 March 2027 under CMS Circular 9 of 2025; no decision on a further renewal, an LCBO framework or a permanent alternative had been published.",
+   "start": "2016-12-23",
+   "target": "2027-03-31",
+   "target_label": "Exemption ends",
+   "next": "CMS decision on renewing or replacing the Exemption Renewal Framework before 31 March 2027 (not yet announced).",
+   "milestones": [
+    {
+     "date": "2016-12-23",
+     "title": "Final Demarcation Regulations Published",
+     "detail": "National Treasury published the final Demarcation Regulations (Gazette 40515) under the Long-term and Short-term Insurance Acts, effective 1 April 2017. Gap cover and hospital cash may continue under strict limits, but primary health care insurance policies may not; the Minister of Health asked the CMS to grant a two-year conditional exemption while an LCBO guideline was developed.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "National Treasury: Final Demarcation Regulations media statement (23 Dec 2016)",
+       "url": "https://archive.treasury.gov.za/Legislation/regulations/FinalDemarc2016/2016122301%20-%20Demarcation%20press%20statement.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2017-03-15",
+     "title": "CMS Exemption Guidelines Issued",
+     "detail": "The CMS published exemption process guidelines: basic applications were due before 31 March 2017, with exemptions running for two years to no later than 31 March 2019, subject to conditions such as protecting existing policyholders and paying a levy.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Norton Rose Fulbright: Demarcation exemption process guidelines (17 Mar 2017)",
+       "url": "https://www.nortonrosefulbright.com/en/knowledge/publications/3779af7d/demarcation-exemption-process-guidelines"
+      }
+     ]
+    },
+    {
+     "date": "2017-04-01",
+     "title": "Regulations & Exemption Take Effect",
+     "detail": "The regulations took effect, capping gap cover at R150,000 per insured person per year and hospital cash at R3,000 per day (R20,000 per year), both escalated annually by CPI. The first exemption for existing primary care insurance products ran from 1 April 2017 to 31 March 2019.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Business Day: Final demarcation regulations on medical cover published (9 Jan 2017)",
+       "url": "https://www.businessday.co.za/bd/national/health/2017-01-09-final-demarcation-regulations-on-medical-cover-published/"
+      },
+      {
+       "label": "National Treasury: Final Demarcation Regulations media statement (23 Dec 2016)",
+       "url": "https://archive.treasury.gov.za/Legislation/regulations/FinalDemarc2016/2016122301%20-%20Demarcation%20press%20statement.pdf"
+      },
+      {
+       "label": "CMS: Circular 80 of 2019, Low Cost Benefit Option & Demarcation Products (4 Dec 2019), copy on Moonstone",
+       "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/Circular80of2019.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2019-12-04",
+     "title": "Exemption Extended to March 2021",
+     "detail": "CMS Circular 80 of 2019 confirmed that, with no LCBO guideline by 31 March 2019, the exemption had been extended by two years to 31 March 2021. It said non-compliant products should be wound down by then, a position later revised.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Circular 80 of 2019, Low Cost Benefit Option & Demarcation Products (4 Dec 2019), copy on Moonstone",
+       "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/Circular80of2019.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2020-08-14",
+     "title": "Further Year to March 2022",
+     "detail": "CMS Circular 56 of 2020 extended the exemption by one more year to 31 March 2022, for products with active policyholders only and not for new products. Circular 22 of 2021 revised the conditions without changing that end date.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Circular 56 of 2020, Industry update for insurers conducting the business of a medical scheme (14 Aug 2020), copy on Clyde & Co",
+       "url": "https://cdn.clydeco.com/clyde/clyde/media/services/regulatory%20and%20investigations/sub-service%20pages/circular56of2020-1.pdf"
+      },
+      {
+       "label": "CMS: Circular 22 of 2021, Revised exemption conditions (9 Apr 2021), copy on Moonstone",
+       "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/Circular22of2021_CMS.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2022-01-25",
+     "title": "Exemption Renewal Framework to March 2024",
+     "detail": "CMS Circular 9 of 2022 set up the Demarcation Exemption Renewal Framework, extending the exemption by two years from 1 April 2022 to 31 March 2024, with renewal applications and fees.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Circular 9 of 2022, Demarcation Exemption Renewal Framework (25 Jan 2022), copy on Clyde & Co",
+       "url": "https://cdn.clydeco.com/clyde/clyde/media/services/regulatory%20and%20investigations/sub-service%20pages/circular9of2022.pdf"
+      },
+      {
+       "label": "CMS: Circular 9 of 2022 listing",
+       "url": "https://www.medicalschemes.co.za/latest-publication/circular-9-of-2022-demarcation-exemption-renewal-framework/"
+      }
+     ]
+    },
+    {
+     "date": "2023-11-22",
+     "title": "LCBO Guidelines Given to Minister",
+     "detail": "The CMS briefed the Minister of Health and handed over LCBO guidelines for consideration; the report had not been made public at the time.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Annual Performance Plan 2025/26 (PMG copy)",
+       "url": "https://static.pmg.org.za/1/CMS_APP_2025-26.pdf"
+      },
+      {
+       "label": "Moonstone: Primary health insurance policies can be sold for another year (4 Apr 2024)",
+       "url": "https://www.moonstone.co.za/primary-health-insurance-policies-can-be-sold-for-another-year/"
+      }
+     ]
+    },
+    {
+     "date": "2024-03-28",
+     "title": "One-Year Renewal to March 2025",
+     "detail": "CMS Circular 16 of 2024 renewed the exemption for one year to 31 March 2025, or earlier if the Minister or the CMS decided on the LCBO framework.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Circular 16 of 2024, Updated Demarcation Exemption Renewal Framework",
+       "url": "https://www.medicalschemes.co.za/latest-publication/circular-16-of-2024-updated-demarcation-exemption-renewal-framework/"
+      },
+      {
+       "label": "Moonstone: Primary health insurance policies can be sold for another year (4 Apr 2024)",
+       "url": "https://www.moonstone.co.za/primary-health-insurance-policies-can-be-sold-for-another-year/"
+      }
+     ]
+    },
+    {
+     "date": "2025-02",
+     "title": "LCBO Recommendations Out for Comment",
+     "detail": "The National Department of Health published the LCBO recommendations for public comment (General Notice 5872), with the Minister raising questions on how LCBOs fit with NHI. The CMS reported in March 2026 that it was analysing the submissions.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "FIA: Overview of the Updates in Healthcare Policy webinar (24 Jun 2025)",
+       "url": "https://fia.org.za/2025/06/24/an-overview-of-the-updates-in-healthcare-policy-webinar-held-exclusively-for-fia-members/"
+      },
+      {
+       "label": "FAnews: Broker advice rise up as existential threat looms (24 Jun 2026)",
+       "url": "https://www.fanews.co.za/article/healthcare/6/general/1124/broker-advice-rise-up-as-existential-threat-looms/44206"
+      },
+      {
+       "label": "CMS: Annual Performance Plan 2026/27, tabled March 2026 (PMG copy)",
+       "url": "https://static.pmg.org.za/CMS_2026-27_APP.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2025-03",
+     "title": "Two-Year Extension to March 2027",
+     "detail": "CMS Circular 9 of 2025 extended the Exemption Renewal Framework by two years to 31 March 2027, in consultation with the National Department of Health, National Treasury, the Prudential Authority and the FSCA. Reports date the circular 30 or 31 March 2025.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Circular 9 of 2025, Update on the Demarcation Exemption Renewal Framework",
+       "url": "https://www.medicalschemes.co.za/latest-publication/circular-9-of-2025-update-on-the-demarcation-exemption-renewal-framework/"
+      },
+      {
+       "label": "FAnews: Circular 9 of 2025, update on the Demarcation Exemption Renewal Framework (31 Mar 2025)",
+       "url": "https://www.fanews.co.za/article/healthcare/6/general/1124/circular-9-of-2025-update-on-the-demarcation-exemption-renewal-framework/41358"
+      },
+      {
+       "label": "Moonstone: CMS extends exemption for primary healthcare policies (3 Apr 2025)",
+       "url": "https://www.moonstone.co.za/cms-extends-exemption-for-primary-healthcare-policies/"
+      },
+      {
+       "label": "Business Day: Medical schemes regulator gives health insurers yet another reprieve (1 Apr 2025)",
+       "url": "https://www.businessday.co.za/bd/national/health/2025-04-01-medical-schemes-regulator-gives-health-insurers-yet-another-reprieve/"
+      }
+     ]
+    },
+    {
+     "date": "2025-04-01",
+     "title": "High Court Dismisses BHF LCBO Case",
+     "detail": "The High Court in Pretoria dismissed the Board of Healthcare Funders' application to compel the CMS to allow LCBOs, finding the insurer exemptions lawful. The BHF said it would appeal; the outcome of any appeal was not found.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Daily Maverick: BHF to appeal against judgment in favour of CMS (3 Apr 2025)",
+       "url": "https://www.dailymaverick.co.za/article/2025-04-03-prescription-for-victory-board-of-healthcare-funders-to-appeal-against-judgment-in-favour-of-council-for-medical-schemes"
+      },
+      {
+       "label": "Moonstone: Major setback for medical schemes in legal battle over low-cost options (3 Apr 2025)",
+       "url": "https://www.moonstone.co.za/major-setback-for-medical-schemes-in-legal-battle-over-low-cost-options/"
+      }
+     ]
+    },
+    {
+     "date": "2025-12-22",
+     "title": "CMS Warns Exempted Insurers",
+     "detail": "CMS Circular 48 of 2025 reported the Appeals Board's dismissal of Centriq Insurance's appeal over a white-label arrangement, and said non-compliance with exemption conditions may lead to penalties or withdrawal of exemptions.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Circular 48 of 2025, Appeals Board ruling in Centriq Insurance v CMS (22 Dec 2025), copy on FAnews",
+       "url": "https://www.fanews.co.za/assets/Marilyn_2026_1/21042026Circular48of2025.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-09-01",
+     "title": "2026 Gap Cover & Hospital Cash Limits",
+     "detail": "Treasury approved the 2026 escalation of demarcation benefit maximums by 3.2% CPI; the short-term table sets a Category 1 aggregate maximum of R226,881.03 and a Category 2 maximum of R4,537.61 per day from 1 April 2026. Reading these as the gap cover and hospital cash caps is inferred from the 2017 starting values.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "National Treasury: Demarcation Regulations 2026 escalation of policy benefits (1 Sep 2026)",
+       "url": "https://archive.treasury.gov.za/comm_media/press/2026/2026090101%20Media%20statement%20-%20Dermacation%20Regulations%202026.pdf"
+      },
+      {
+       "label": "National Treasury: Annexure C 2026 (STIA) Demarcation Regulations benefit maximums",
+       "url": "https://archive.treasury.gov.za/comm_media/press/2026/Annexure%20C_2026(STIA)%20Demarcation%20regulations%20%20STIA%20%20Annexure%20B%20Regulation%207.2(2)%20(STIA).pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "title": "Industry Calls for Certainty",
+     "detail": "GENRIC Insurance said the exemption should stay until a workable replacement is running, or be made permanent, estimating about two million people could otherwise lose cover; in June 2025 the Health Funders Association called LCBOs essential. Reports differ on how many insurers still use the exemption (about seven to eleven).",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "FAnews: Health Insurance State of the Market 2027 (7 Dec 2026)",
+       "url": "https://www.fanews.co.za/article/healthcare/6/general/1124/health-insurance-state-of-the-market-2027/45374"
+      },
+      {
+       "label": "FAnews: Healthcare advisers still in limbo (2 Oct 2026)",
+       "url": "https://www.fanews.co.za/article/healthcare/6/general/1124/healthcare-advisers-still-in-limbo/44870"
+      },
+      {
+       "label": "FIA: Overview of the Updates in Healthcare Policy webinar (24 Jun 2025)",
+       "url": "https://fia.org.za/2025/06/24/an-overview-of-the-updates-in-healthcare-policy-webinar-held-exclusively-for-fia-members/"
+      }
+     ]
+    },
+    {
+     "date": "2027-03-31",
+     "title": "Current Exemption Ends",
+     "detail": "The Exemption Renewal Framework under Circular 9 of 2025 ends on this date unless renewed or replaced; no renewal process or replacement had been announced as at 19 December 2026.",
+     "state": "pending",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Circular 9 of 2025, Update on the Demarcation Exemption Renewal Framework",
+       "url": "https://www.medicalschemes.co.za/latest-publication/circular-9-of-2025-update-on-the-demarcation-exemption-renewal-framework/"
+      },
+      {
+       "label": "Moonstone: CMS extends exemption for primary healthcare policies (3 Apr 2025)",
+       "url": "https://www.moonstone.co.za/cms-extends-exemption-for-primary-healthcare-policies/"
+      },
+      {
+       "label": "CMS: Annual Performance Plan 2026/27, tabled March 2026 (PMG copy)",
+       "url": "https://static.pmg.org.za/CMS_2026-27_APP.pdf"
+      }
+     ]
+    }
+   ],
+   "group": "market"
+  },
+  {
+   "id": "rbc",
+   "title": "Risk-Based Capital Solvency Framework",
+   "summary": "Medical schemes must hold accumulated funds of at least 25% of gross annual contributions under Regulation 29, regardless of size or risk profile. Since 2015 the CMS has consulted on a risk-based capital (RBC) model aligned to the insurers' SAM framework, which could raise requirements for some schemes and release reserves at others. In April 2024 the CMS proposed using RBC as an early warning tool, starting with a shadow period and phased approach, rather than replacing the 25% rule.",
+   "owner": "Council for Medical Schemes (with the Minister of Health for any change to Regulation 29)",
+   "status": "delayed",
+   "status_note": "The updated framework promised for September 2019 was not published; Circular 17 of 2024 proposed a shadow period but no start date, reporting requirement or go-live date had been announced as at 19 December 2026, and the 25% Regulation 29 minimum still applies.",
+   "start": "2015-11-25",
+   "target": null,
+   "target_label": "No go-live date announced",
+   "next": "CMS to publish the outcome of the Circular 17 of 2024 consultation and the shadow-period details (no date announced).",
+   "milestones": [
+    {
+     "date": "2015-11-25",
+     "title": "Solvency Framework Review Launched",
+     "detail": "CMS Circular 68 of 2015 proposed moving from the flat 25% requirement to a risk-based approach, with comments due by 29 February 2016. It said any implementation may be phased in, possibly using both frameworks during the phase-in period.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Circular 68 of 2015, The review of the Solvency Framework (25 Nov 2015)",
+       "url": "https://www.medicalschemes.com/files/Circulars/Circular68Of2015.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2016-11-25",
+     "title": "Indicative Multi-Year Plan",
+     "detail": "A CMS research presentation reported that the Council agreed in September 2016 that the model needed more work, and set out indicative phases of about two years each for refinement, testing and parallel implementation before regulatory change. On December 2015 data it estimated 12 schemes would fall short and about R17 billion of reserves would exceed the requirement.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS Research: Solvency Framework presentation (25 Nov 2016)",
+       "url": "https://www.medicalschemes.com/files/Research%20Briefs/rbc.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2018-06-21",
+     "title": "Draft Amendment Bill Silent on RBC",
+     "detail": "The draft Medical Schemes Amendment Bill, 2018 was published for comment; it strengthens the Registrar's financial-soundness powers but contains no risk-based capital or new solvency provisions.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Government Gazette 41726: Draft Medical Schemes Amendment Bill, 2018 (21 Jun 2018)",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/201806/41726gon636s.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2019-06-24",
+     "title": "Consultation Feedback Published",
+     "detail": "CMS Circular 44 of 2019 reported 19 submissions, all supporting a risk-based approach aligned to SAM. It said schemes may be asked to calculate and report RBC on selected bases, join an economic impact study and submit business plans, with adequate notice first.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Circular 44 of 2019, Review of the solvency framework: Update (24 Jun 2019)",
+       "url": "https://www.medicalschemes.com/files/Circulars/Circular44Of2019.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2019-09",
+     "title": "Updated Framework Due",
+     "detail": "Circular 44 of 2019 committed to an updated framework with technical details and an implementation strategy by September 2019. The next published update was Circular 17 of 2024, which took a different, early-warning approach.",
+     "state": "missed",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Circular 44 of 2019, Review of the solvency framework: Update (24 Jun 2019)",
+       "url": "https://www.medicalschemes.com/files/Circulars/Circular44Of2019.pdf"
+      },
+      {
+       "label": "CMS: Circular archive (Circular 17 of 2024 copy held by the user; direct link not confirmed)",
+       "url": "https://www.medicalschemes.co.za/category/circular/"
+      }
+     ]
+    },
+    {
+     "date": "2024",
+     "title": "External Actuarial Review",
+     "detail": "The CMS 2023/24 Annual Report records an external actuarial review of three models (CMS, ITAP and Scott & Lowe), which found that some schemes would need more reserves and others fewer, noted that RBC is not provided for in the Medical Schemes Act, and recommended using it as an early warning tool.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Annual Report 2023/24",
+       "url": "https://nationalgovernment.co.za/entity_annual/3839/2024-council-for-medical-schemes-(cms)-annual-report.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2024-04-02",
+     "title": "Circular 17 of 2024: Shadow Period Proposed",
+     "detail": "CMS Circular 17 of 2024 proposed using RBC as an early warning system alongside the Composite Risk Model rather than changing the status quo, with an initial shadow period and phased-in approach. Input was invited by 30 April 2024.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Circular archive (Circular 17 of 2024 copy held by the user; direct link not confirmed)",
+       "url": "https://www.medicalschemes.co.za/category/circular/"
+      }
+     ]
+    },
+    {
+     "date": "2024-05-06",
+     "title": "CMS Sets Condition for Implementation",
+     "detail": "Responding to the Board of Healthcare Funders, the CMS said RBC is not legislated, its study suggested the model could favour larger schemes, and it would only implement it once satisfied it would not cause industry instability.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Moonstone: CMS invites BHF to collaborate, criticises forum-shopping tactics (6 May 2024)",
+       "url": "https://www.moonstone.co.za/cms-invites-bhf-to-collaborate-criticises-forum-shopping-tactics/"
+      }
+     ]
+    },
+    {
+     "date": "2024-08-19",
+     "title": "BHF Backs RBC for Internal Use",
+     "detail": "The Board of Healthcare Funders described RBC as an internal risk-management and early-warning tool, with the 25% minimum still applying for regulatory purposes.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Bizcommunity: Risk-based capital models the key to healthcare scheme sustainability, BHF (19 Aug 2024)",
+       "url": "https://www.bizcommunity.com/article/risk-based-capital-models-the-key-to-healthcare-scheme-sustainability-694421a"
+      }
+     ]
+    },
+    {
+     "date": "2026-01-19",
+     "title": "CMS Holds to 25% Minimum",
+     "detail": "In the GEMS 2026 contribution matter, the CMS said lowering reserves below 25% would go against Regulation 29 and a scheme below that level is non-compliant.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Moonstone: CMS says GEMS cannot cut 25% reserve requirement (19 Jan 2026)",
+       "url": "https://www.moonstone.co.za/cms-says-gems-cannot-cut-25-reserve-requirement/"
+      }
+     ]
+    },
+    {
+     "date": "2026-03",
+     "title": "No RBC Target in 2026/27 Plan",
+     "detail": "The CMS 2026/27 Annual Performance Plan reports industry solvency of 40.87% for 2024 against the 25% Regulation 29 minimum; no RBC or shadow-period target appears in the sections read, and the 2024/25 Annual Report lists RBC only as an abbreviation. Parts of both documents could not be read, so this is not fully confirmed.",
+     "state": "done",
+     "confirmed": false,
+     "sources": [
+      {
+       "label": "CMS: Annual Performance Plan 2026/27, tabled March 2026 (PMG copy)",
+       "url": "https://static.pmg.org.za/CMS_2026-27_APP.pdf"
+      },
+      {
+       "label": "CMS: Annual Report 2024/25 (PMG copy)",
+       "url": "https://static.pmg.org.za/CMS_-_Council_for_Medical_Schemes_Annual_Report_2024-2025.pdf"
+      }
+     ]
+    }
+   ],
+   "group": "market"
+  },
+  {
+   "id": "ref",
+   "title": "Risk Equalisation Fund",
+   "summary": "A Risk Equalisation Fund (REF) would move money between medical schemes so that schemes with older, sicker members are not priced out of the market, letting schemes compete on efficiency rather than on member risk. It was planned from 2002 as part of social health insurance reform, run in shadow form by the Council for Medical Schemes from 2005, and set aside around 2011-2012 when policy moved to National Health Insurance. Without it, each scheme carries its own risk profile, which affects contribution levels and the viability of smaller or older schemes.",
+   "owner": "National Department of Health (policy), Council for Medical Schemes (shadow system and data)",
+   "status": "stalled",
+   "status_note": "The health department decided around 2011-2012 not to proceed with risk equalisation; the Health Market Inquiry (2019) and the Health Funders Association (2026) have since recommended a risk adjustment mechanism, but no legislation or implementation date exists as at 2026-12-19.",
+   "start": "2002-05",
+   "target": null,
+   "target_label": "No current target (original target: REF in place by 1 January 2005)",
+   "next": "No REF step is scheduled; the health department says it will announce next steps on NHI implementation after the 27 November 2026 Constitutional Court judgment, and substantive court challenges to the NHI Act may resume.",
+   "milestones": [
+    {
+     "date": "2002-05-14",
+     "title": "Social Security Inquiry Proposes REF",
+     "detail": "A Department of Health consultation document based on the Committee of Inquiry into a Comprehensive System of Social Security (Taylor Committee) evaluated risk equalisation between schemes and placed a risk-equalisation fund in the second phase of reform.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "PMG: Department of Health, Inquiry into the various Social Security Aspects of the South African Health System (2002-05-14)",
+       "url": "https://static.pmg.org.za/docs/2002/appendices/020625socials.htm"
+      }
+     ]
+    },
+    {
+     "date": "2003-07-10",
+     "title": "REF Task Group Teams Set Up",
+     "detail": "The Risk Equalisation Fund Task Group, a joint Department of Health and Council for Medical Schemes initiative, established its consultative task teams, including the Formula Consultative Task Team.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: The Determination of the Formula for the Risk Equalisation Fund in South Africa (Jan 2004)",
+       "url": "https://www.medicalschemes.com/files/Risk%20Equalisation%20Fund/REF_Task_Group_Jan_2004.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2004-01",
+     "title": "REF Formula Report; 2005 Target Set",
+     "detail": "The task team's formula report recorded the Department of Health's target of having the REF, a revised tax subsidy and a restricted scheme for state employees in place by 1 January 2005. The REF was not introduced by that date.",
+     "state": "missed",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: The Determination of the Formula for the Risk Equalisation Fund in South Africa (Jan 2004)",
+       "url": "https://www.medicalschemes.com/files/Risk%20Equalisation%20Fund/REF_Task_Group_Jan_2004.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2005",
+     "title": "Shadow REF Begins",
+     "detail": "At the Minister's request the Council for Medical Schemes began a shadow run of the REF formula and systems; 97% of schemes submitted returns on time in the first shadow run, funded by a Department of Health grant.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Annual Report 2005/06",
+       "url": "https://www.medicalschemes.com/files/Annual%20Reports/CMS_annual_report_2005-6.pdf"
+      },
+      {
+       "label": "CMS: Annual Report 2011/12",
+       "url": "https://www.medicalschemes.com/files/Annual%20Reports/CMSAR20112012.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2007-02",
+     "title": "Two Shadow Years Completed",
+     "detail": "An industry article noted the REF had run for two shadow years and was expected to be fully implemented within a few years, with the Medical Schemes Amendment Bill to provide the legal framework.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "FAnews: Towards Social Health Insurance for South Africa (2007-02-01)",
+       "url": "https://www.fanews.co.za/article/magazine-archives-fanews-fanuus/60/healthcare/1310/towards-social-health-insurance-for-south-africa/9653"
+      }
+     ]
+    },
+    {
+     "date": "2008-06-02",
+     "title": "Medical Schemes Amendment Bill Tabled",
+     "detail": "Bill B58-2008 proposed a new Chapter 3A creating a Risk Equalisation Fund managed by the Council, with transfers to start only once the Ministers of Health and Finance approved; its explanatory summary appeared in Gazette 31114.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "gov.za: Medical Schemes Amendment Bill B58-2008",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/201409/b58-2008-080623.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2009",
+     "title": "Amendment Bill Not Processed",
+     "detail": "The Council reported that Cabinet approved the Bill but Parliament did not process it during 2008/09; shadow REF data quality was improving and audits were planned.",
+     "state": "missed",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Annual Report 2008/09 (2009-09-02)",
+       "url": "https://www.medicalschemes.com/files/Annual%20Reports/CMS_A-R_2008-09_20090902.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2010-10-13",
+     "title": "CMS Asks Parliament for REF Support",
+     "detail": "The Council told the Portfolio Committee on Health that agreement on the REF had not been reached and asked for support, describing it as a useful interim tool.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "PMG: Council for Medical Schemes 2009/10 Annual Report briefing (2010-10-13)",
+       "url": "https://pmg.org.za/committee-meeting/12128/"
+      }
+     ]
+    },
+    {
+     "date": "2012",
+     "title": "Decision Not to Proceed",
+     "detail": "The Council's 2011/12 annual report recorded a policy decision to no longer implement a risk adjustment system; the REF advisory panel was replaced by a broader panel in January 2012 and scheme risk data continued to be collected for regulatory use.",
+     "state": "missed",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Annual Report 2011/12",
+       "url": "https://www.medicalschemes.com/files/Annual%20Reports/CMSAR20112012.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2019-09",
+     "title": "HMI Recommends Risk Adjustment",
+     "detail": "The Health Market Inquiry recommended a risk adjustment mechanism linked to a standardised base benefit option that all schemes must offer, to remove the incentive to compete on risk. It has not been implemented.",
+     "state": "pending",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Competition Commission: Health Market Inquiry Executive Summary (Sept 2019), via Moonstone",
+       "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2024-05-15",
+     "title": "NHI Act Signed",
+     "detail": "The National Health Insurance Act was assented to; it creates a single NHI Fund and, once NHI is fully implemented, limits schemes to complementary cover (section 33). It makes no provision for a REF between schemes and has not yet commenced.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "SAFLII: National Health Insurance Act 20 of 2023 (assented 2024-05-15)",
+       "url": "https://www.saflii.org/za/legis/consol_act/nhia20o2023261.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-09",
+     "title": "Industry Calls for Risk Equalisation",
+     "detail": "The Health Funders Association's State of Medical Schemes report argued for mandatory membership and risk equalisation; Insight's modelling estimated a mechanism could redistribute about R5.9bn a year to schemes with older, sicker members.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Business Day: Mandatory medical scheme membership could cut costs by 30%, says association (2026-09-03)",
+       "url": "https://www.businessday.co.za/news/health/2026-09-03-mandatory-medical-scheme-membership-could-cut-costs-by-30-says-association/"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "title": "Constitutional Court NHI Judgment",
+     "detail": "The Constitutional Court dismissed the BHF and Western Cape challenges to Parliament's public participation on the NHI Act; the Act is not yet in force and substantive challenges that were paused may now resume.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "TimesLIVE: Constitutional Court dismisses challenges to NHI Act (2026-11-27)",
+       "url": "https://www.timeslive.co.za/news/2026-11-27-breaking-constitutional-court-dismisses-challenges-to-nhi-act/"
+      }
+     ]
+    }
+   ],
+   "group": "funding"
+  },
+  {
+   "id": "high-cost-pools",
+   "title": "High-Cost Medicine Pools & Cell Captives",
+   "summary": "Very expensive treatments for rare conditions can cost a single scheme millions of rand a year per patient, which weighs most on small and medium schemes. Industry has proposed shared arrangements, such as a cell-captive fund and the Board of Healthcare Funders' EquiAxis risk pool, so participating schemes share these costs; scheme reinsurance is regulated by the Council for Medical Schemes.",
+   "owner": "Board of Healthcare Funders (industry proposal); Council for Medical Schemes (reinsurance and PMB rulings)",
+   "status": "in_progress",
+   "status_note": "The BHF proposed a voluntary risk pool (EquiAxis) in November 2026 after a 2023 cell-captive proposal; design work is ongoing, no launch date has been published, and no regulatory approval is reported as at 2026-12-19.",
+   "start": "2023-05",
+   "target": null,
+   "target_label": "No target date published",
+   "next": "BHF to finalise EquiAxis design and regulatory requirements (no timeline published); KeyHealth has said it intends to appeal the 29 October 2026 Appeals Committee ruling.",
+   "milestones": [
+    {
+     "date": "2009-09",
+     "title": "CMS Reinsurance Guideline",
+     "detail": "The Council issued guidance on submitting scheme reinsurance contracts under section 20 of the Medical Schemes Act, requiring genuine risk transfer, prior submission and full disclosure for cell-captive arrangements.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Guideline to trustees for the submission of reinsurance contracts (Sept 2009)",
+       "url": "https://www.medicalschemes.com/files/Guidelines%20and%20Manuals/GFPBP_ReinsuranceTheMedicalSchemesAct_20090916.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2017-08-04",
+     "title": "CMS Risk Pool Consolidation Circular",
+     "detail": "Circular 51 of 2017 set out the Council's process toward consolidating fragmented risk pools (276 options across 82 schemes) to deepen cross-subsidisation, with an advisory committee to review the pools.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS: Circular 51 of 2017, consolidation of healthcare risk pools (2017-08-04)",
+       "url": "https://www.medicalschemes.com/files/Circulars/Circular51Of2017.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2019-09",
+     "title": "HMI Proposes Reinsurance Facility",
+     "detail": "The Health Market Inquiry recommended a temporary reinsurance facility for regionally based schemes to limit their exposure to demographic and claims risk, alongside a risk adjustment mechanism.",
+     "state": "pending",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Competition Commission: Health Market Inquiry Executive Summary (Sept 2019), via Moonstone",
+       "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2023-05",
+     "title": "BHF Cell-Captive Proposal",
+     "detail": "At its 22nd annual conference the BHF proposed a cell-captive fund, owned by participating schemes, to cover 25 of the most expensive medicines (over R100,000 per patient per year) at an estimated cost as low as R13 per beneficiary per year.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Business Day: BHF proposes medical schemes share risk of funding expensive treatments (2023-05-15)",
+       "url": "https://www.businessday.co.za/bd/national/health/2023-05-15-bhf-proposes-medical-schemes-share-risk-of-funding-expensive-treatments/"
+      },
+      {
+       "label": "Medical Brief: Special medicines fund proposal as medical aids under pressure (date not shown on page)",
+       "url": "https://www.medicalbrief.co.za/?p=163831"
+      }
+     ]
+    },
+    {
+     "date": "2026",
+     "title": "CMS Plan Notes Oncology Coverage",
+     "detail": "The Council's 2026/27 Annual Performance Plan refers to its reinsurance guideline and to improved coverage of specialised oncology medicines, but sets no pooling target.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "PMG: Council for Medical Schemes Annual Performance Plan 2026/27",
+       "url": "https://static.pmg.org.za/CMS_2026-27_APP.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-10-29",
+     "title": "KeyHealth Ultomiris Ruling",
+     "detail": "The CMS Appeals Committee ordered KeyHealth to fund ravulizumab (Ultomiris) in full as a PMB for a child with PNH, stating that sustainability arguments cannot override the PMB guarantee; the ruling is case-specific.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "CMS Appeals Committee: K obo J v KeyHealth Medical Scheme (2026-10-29), via Moonstone",
+       "url": "https://www.moonstone.co.za/wp-content/uploads/library/newsletter/M_v_KEYHEALTH%20_Ruling.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-11",
+     "title": "KeyHealth Further Appeal Intended",
+     "detail": "KeyHealth told the Council it intends to appeal the Appeals Committee ruling; no hearing date was found.",
+     "state": "pending",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Business Day: Board of Healthcare Funders proposes risk-sharing fund for costly treatments (2026-11-04)",
+       "url": "https://www.businessday.co.za/news/health/2026-11-04-board-of-healthcare-funders-proposes-risk-sharing-fund-for-costly-treatments/"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-04",
+     "title": "BHF Proposes EquiAxis",
+     "detail": "The BHF proposed EquiAxis, a voluntary mechanism through which participating schemes would share the cost of qualifying high-cost treatments; Discovery Health commented that pooling redistributes risk but does not by itself make treatment more affordable.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Business Day: Board of Healthcare Funders proposes risk-sharing fund for costly treatments (2026-11-04)",
+       "url": "https://www.businessday.co.za/news/health/2026-11-04-board-of-healthcare-funders-proposes-risk-sharing-fund-for-costly-treatments/"
+      }
+     ]
+    }
+   ],
+   "group": "funding"
+  },
+  {
+   "id": "reference-pricing",
+   "title": "Therapeutic Reference Pricing for Medicines",
+   "summary": "Private-sector medicine prices are capped by the Single Exit Price (SEP), while schemes manage costs through their own formularies and the public sector uses the Essential Medicines List and tenders. A move to therapeutic reference pricing would set one reimbursement level for medicines in the same therapeutic group, informed by international benchmarking and health technology assessment (HTA). This affects how much schemes and members pay for medicines.",
+   "owner": "National Department of Health (Pricing Committee under section 22G of the Medicines and Related Substances Act; NHI Branch for HTA)",
+   "status": "not_started",
+   "status_note": "No therapeutic reference pricing regulation has been proposed or gazetted; international benchmarking drafts (2006-2014) have not been put into force, while groundwork such as pharmacoeconomic guidelines (2013), an HTA strategy (2023, updated 2025) and an HTA advisory committee (2026) is in place or under way.",
+   "start": "2004-05",
+   "target": null,
+   "target_label": "No target date published",
+   "next": "Comments on the 2027 draft dispensing fees close on 27 February 2027; the 2027 SEP annual adjustment is expected early in 2027 (BHF: as early as January 2027).",
+   "milestones": [
+    {
+     "date": "2004-05-02",
+     "title": "Single Exit Price Starts",
+     "detail": "Regulations on a transparent pricing system (GN R553, gazetted 30 April 2004) introduced the SEP from 2 May 2004, with a one-year price freeze and annual increases capped by the Minister thereafter.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "gov.za: Regulations Relating to a Transparent Pricing System for Medicines, GN R553, Gazette 26304 (2004-04-30)",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/201409/26304.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2005-09-30",
+     "title": "Constitutional Court Upholds SEP",
+     "detail": "In Minister of Health v New Clicks the Constitutional Court upheld the SEP regulatory scheme but set aside the dispensing fee regulations and remitted them for reconsideration.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "SAFLII: Minister of Health v New Clicks South Africa, CCT 59/04 (2005-09-30)",
+       "url": "https://www.saflii.org/za/cases/ZACC/2005/14.html"
+      }
+     ]
+    },
+    {
+     "date": "2006-12-01",
+     "title": "First Benchmarking Draft",
+     "detail": "A draft methodology proposed benchmarking SA medicine prices against Australia, Canada, New Zealand and Spain, described as a first step toward cost-effectiveness-based pricing; comments closed 19 February 2007. It was not put into force.",
+     "state": "missed",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "gov.za: Draft Methodology for International Benchmarking, Gazette 29443 (2006-12-01)",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/201409/29443b.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2008-08-29",
+     "title": "Benchmarking Call for Comment",
+     "detail": "A revised methodology for benchmarking originator medicine prices was published with an interim benchmark planned for about February 2009; it was not implemented.",
+     "state": "missed",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "gov.za: Call for Comment on International Benchmarking of Originator Medicine Prices, Gazette 31369 (2008-08-29)",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/201409/313691053.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2010-12-17",
+     "title": "Benchmarking Methodology Notice",
+     "detail": "A further notice proposed benchmarking originator prices, with reference pricing at ATC level 4 for products without a comparator; it estimated 10.0% and then 9.9% price reductions. It was not implemented.",
+     "state": "missed",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "gov.za: Methodology for International Benchmarking, GN R1211, Gazette 33878 (2010-12-17)",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/201409/338781211.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2013-02-01",
+     "title": "Pharmacoeconomic Guidelines Published",
+     "detail": "Guidelines for Pharmacoeconomic Submissions took effect on 1 April 2013 to assess value for money within a therapeutic class; submissions are voluntary and findings non-binding.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "gov.za: Guidelines for Pharmacoeconomic Submissions, GN R68, Gazette 36118 (2013-02-01)",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/201409/36118rg9901gon68.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2014-05-12",
+     "title": "Draft Benchmark Regulations",
+     "detail": "Draft benchmark methodology regulations proposed an interim basket-average price and a final lowest-basket price two years later for originator medicines. They had not been promulgated by April 2020, and a February 2026 review states no external reference pricing system is in place.",
+     "state": "pending",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "gov.za: Regulations (Benchmark Methodology), GN R354, Gazette 37625 (2014-05-12)",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/201409/37625rg10189gon354.pdf"
+      },
+      {
+       "label": "National Planning Commission: Medicine Pricing Policies Position Paper (April 2020)",
+       "url": "https://www.nationalplanningcommission.org.za/assets/Documents/Medicine%20Pricing%20Policy%20Position%20Paper%20_April%202020.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2019-09",
+     "title": "HMI Report: Pricing & HTA",
+     "detail": "The Health Market Inquiry excluded pharmaceuticals from its terms of reference, but recommended a supply-side regulator that would set reference prices for non-PMB services and conduct or commission HTAs.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Competition Commission: Health Market Inquiry Executive Summary (Sept 2019), via Moonstone",
+       "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+      },
+      {
+       "label": "National Planning Commission: Medicine Pricing Policies Position Paper (April 2020)",
+       "url": "https://www.nationalplanningcommission.org.za/assets/Documents/Medicine%20Pricing%20Policy%20Position%20Paper%20_April%202020.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2020-04",
+     "title": "NPC Medicine Pricing Paper",
+     "detail": "The National Planning Commission recommended issuing the external reference pricing regulations, building toward value-based pricing, and establishing HTA on an expedited basis; it did not recommend therapeutic reference pricing as such.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "National Planning Commission: Medicine Pricing Policies Position Paper (April 2020)",
+       "url": "https://www.nationalplanningcommission.org.za/assets/Documents/Medicine%20Pricing%20Policy%20Position%20Paper%20_April%202020.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2023",
+     "title": "National HTA Strategic Plan",
+     "detail": "The first National HTA Strategic Plan was issued in 2023 and updated in March 2025 to align with NHI plans; an October 2025 symposium endorsed moving toward an independent HTA agency.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "SAMRC: HTA Symposium Report (symposium 21-22 Oct 2025)",
+       "url": "https://www.samrc.ac.za/sites/default/files/attachments/2026-02/HTA-Symposium-Report.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2024-05-15",
+     "title": "NHI Act: Formulary & HTA",
+     "detail": "The NHI Act provides for a Formulary made up of the Essential Medicine List and Essential Equipment List, price negotiations by a Health Products Procurement Unit, and no funding where HTA finds no cost-effective intervention. The Act has not yet commenced.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "SAFLII: National Health Insurance Act 20 of 2023 (assented 2024-05-15)",
+       "url": "https://www.saflii.org/za/legis/consol_act/nhia20o2023261.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026",
+     "title": "SEP Adjustment 1.47%",
+     "detail": "The 2026 annual SEP adjustment was capped at 1.47%, down from 5.25% in 2025.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Financial Mail: Inside The Box with Dr Andy Gray, how medicines pricing works in South Africa (2026-02-23)",
+       "url": "https://fm.co.za/opinion/2026-02-23-inside-the-box-with-dr-andy-gray-how-medicines-pricing-works-in-south-africa/"
+      }
+     ]
+    },
+    {
+     "date": "2026",
+     "title": "HTA Advisory Committee Appointed",
+     "detail": "A ministerial advisory committee on HTA has been appointed and is starting to meet, as reported in November 2026; the exact appointment date was not found.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "Daily Maverick: SA's cancer story, navigating a tangled web of funding challenges (2026-11-18)",
+       "url": "https://www.dailymaverick.co.za/article/2026-11-18-sas-cancer-story-navigating-a-tangled-web-of-funding-challenges-in-the-private-and/"
+      }
+     ]
+    },
+    {
+     "date": "2026-10-01",
+     "title": "Extraordinary SEP Increase 2.88%",
+     "detail": "The health department announced on 30 September 2026 an extraordinary 2.88% SEP increase effective 1 October 2026, the second adjustment of 2026; schemes estimated about R1bn in extra medicine spending in 2027.",
+     "state": "done",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "SAnews: Health department sets increase for registered medicines (2026-09-30)",
+       "url": "https://www.sanews.gov.za/south-africa/health-department-sets-increase-registered-medicines"
+      },
+      {
+       "label": "Business Day: Medicine price hike hits medical schemes with R1bn bill (2026-10-16)",
+       "url": "https://www.businessday.co.za/news/health/2026-10-16-medicine-price-hike-hits-medical-schemes-with-r1bn-bill/"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-27",
+     "title": "2027 Dispensing Fee Comments Due",
+     "detail": "Draft 2027 maximum dispensing fees for pharmacists and other licensed dispensers were gazetted on 27 November 2026 on the Pricing Committee's recommendation; comments are due within three months.",
+     "state": "pending",
+     "confirmed": true,
+     "sources": [
+      {
+       "label": "gov.za: 2027 Draft Dispensing Fee for Pharmacists, Notice 8216, Gazette 55793 (2026-11-27)",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/202611/55793gon8216.pdf"
+      },
+      {
+       "label": "gov.za: 2027 Draft Dispensing Fee for s22C(1)(a) licensees, Notice 8217, Gazette 55793 (2026-11-27)",
+       "url": "https://www.gov.za/sites/default/files/gcis_document/202611/55793gon8217.pdf"
+      }
+     ]
+    }
+   ],
+   "group": "funding"
+  }
+ ],
+ "hmi": [
+  {
+   "id": "hmi-1",
+   "area": "Supply-side regulation",
+   "recommendation": "Establish an independent Supply-Side Regulator for Healthcare (SSRH) as a Schedule 3A public entity, with functions covering healthcare capacity planning and facility licensing, economic value assessments, health services monitoring and health services pricing.",
+   "addressed_to": "NDoH | Minister of Health | Parliament",
+   "status": "not_started",
+   "evidence": "No SSRH has been created. In May 2024 the NDoH said the NHI Fund would play the supply-side regulator role, and in September 2024 it told Parliament it preferred to use existing regulatory structures; the NHI Act (signed May 2024) was not yet in operation as at Nov 2026.",
+   "evidence_date": "2026-11",
+   "confirmed": true,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "Medical Brief: NHI will cover Health Market Inquiry recommendations, Crisp (May 2024)",
+     "url": "https://www.medicalbrief.co.za/nhi-will-cover-health-market-inquiry-recommendations-crisp/"
+    },
+    {
+     "label": "PMG: Health Committee, Department of Health response to HMI report (18 Sep 2024)",
+     "url": "https://pmg.org.za/committee-meeting/39526/"
+    },
+    {
+     "label": "The Citizen: NHI Act remains as ConCourt rejects legal challenges (27 Nov 2026)",
+     "url": "https://www.citizen.co.za/news/just-in-nhi-act-remains-as-concourt-rejects-legal-challenges/"
+    }
+   ]
+  },
+  {
+   "id": "hmi-2",
+   "area": "Supply-side regulation",
+   "recommendation": "Healthcare capacity planning and facility licensing: the SSRH to plan capacity and issue facility licences under national guidelines, with licences not evergreen, prior Office of Health Standards Compliance approval, consistent rules across provinces and published facility data (interim arrangements until the SSRH exists).",
+   "addressed_to": "NDoH | Provincial Departments of Health | OHSC",
+   "status": "in_progress",
+   "evidence": "In September 2024 the NDoH told Parliament it was standardising private facility licensing across provinces using existing law. In May 2026 the Constitutional Court struck down the never-implemented certificate of need provisions (sections 36 to 40) of the National Health Act, leaving the licensing approach to be reworked.",
+   "evidence_date": "2026-05",
+   "confirmed": true,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "PMG: Health Committee, Department of Health response to HMI report (18 Sep 2024)",
+     "url": "https://pmg.org.za/committee-meeting/39526/"
+    },
+    {
+     "label": "GroundUp: Constitutional Court strikes down certificate of need provisions (18 May 2026)",
+     "url": "https://groundup.org.za/article/constitutional-court-strikes-down-law-requiring-private-hospitals-and-doctors-to-get-government-permission-to-operate/"
+    },
+    {
+     "label": "Constitutional Court: Solidarity Trade Union and Others v Minister of Health and Others, CCT 240/24",
+     "url": "https://www.concourt.org.za/index.php/judgement/642-solidarity-trade-union-and-others-v-minister-of-health-and-others-cct240-24"
+    }
+   ]
+  },
+  {
+   "id": "hmi-3",
+   "area": "Supply-side regulation",
+   "recommendation": "Practice code numbering: adapt the existing practice code numbering system (run by the Board of Healthcare Funders) into an 'intelligent' system under the regulator, with annual reporting of practitioner address, specialty, full- or part-time status and, in phase two, outcomes as a condition of holding a practice number.",
+   "addressed_to": "NDoH | SSRH | BHF",
+   "status": "not_started",
+   "evidence": "The practice code numbering system is still administered by the Board of Healthcare Funders; no transfer to a regulator or outcome-reporting condition was found. No public action found as at Dec 2026.",
+   "evidence_date": "2026",
+   "confirmed": false,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "BHF PCNS: Multidisciplinary Group Practice Code Numbers (effective 1 Jun 2024)",
+     "url": "https://pcns.co.za/documents/Multi-Discipline%20Group%20Practice%20Numbers.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hmi-4",
+   "area": "Supply-side regulation",
+   "recommendation": "Economic value assessments: the regulator to conduct or commission health technology assessments (HTA) to guide cost-effective practice and benefit design.",
+   "addressed_to": "NDoH | SSRH",
+   "status": "in_progress",
+   "evidence": "The NDoH published a final HTA Methods Guide in September 2023 and told Parliament in September 2024 it was setting up an HTA function; the NHI Act provides for benefit assessment but was not in operation as at Nov 2026.",
+   "evidence_date": "2024-09",
+   "confirmed": true,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "National Department of Health: HTA Methods Guide, final (Sep 2023)",
+     "url": "https://knowledgehub.health.gov.za/system/files/elibdownloads/2023-11/HTA%20Methods%20Guide_FINAL_Sep%202023.pdf"
+    },
+    {
+     "label": "PMG: Health Committee, Department of Health response to HMI report (18 Sep 2024)",
+     "url": "https://pmg.org.za/committee-meeting/39526/"
+    },
+    {
+     "label": "The Citizen: NHI Act remains as ConCourt rejects legal challenges (27 Nov 2026)",
+     "url": "https://www.citizen.co.za/news/just-in-nhi-act-remains-as-concourt-rejects-legal-challenges/"
+    }
+   ]
+  },
+  {
+   "id": "hmi-5",
+   "area": "Data & reporting",
+   "recommendation": "National Health Information Dataset: create and maintain a national dataset of private-sector utilisation, cost and practitioner data to support regulation, pricing and outcome measurement.",
+   "addressed_to": "CMS | NDoH",
+   "status": "not_started",
+   "evidence": "No national private-sector dataset of the kind described was found; the CMS reports work on better data collection, without linking it to this recommendation. No public action found as at Dec 2026.",
+   "evidence_date": "2025",
+   "confirmed": false,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "CMS Annual Report 2024/25",
+     "url": "https://static.pmg.org.za/CMS_-_Council_for_Medical_Schemes_Annual_Report_2024-2025.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hmi-6",
+   "area": "Pricing",
+   "recommendation": "Health services pricing: set up a multilateral negotiating forum (MLNF) for practitioner tariffs, setting maximum prices for prescribed minimum benefits (PMBs) and reference prices for non-PMB services, with an arbitration mechanism for deadlocks.",
+   "addressed_to": "NDoH | Minister of Trade, Industry & Competition | SSRH",
+   "status": "in_progress",
+   "evidence": "On 14 Feb 2025 the Minister of Trade, Industry & Competition published a draft interim block exemption for collective tariff determination (a tariff body and multilateral forum) for comment. As at March 2026 the framework was still being developed after stakeholder objections, with no implementation date.",
+   "evidence_date": "2026-03",
+   "confirmed": true,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "Government Gazette 52111: Draft interim block exemption for tariff determination in the healthcare sector (14 Feb 2025)",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/202502/52111gon58700.pdf"
+    },
+    {
+     "label": "Daily Maverick: Will new healthcare tariff framework finally tame rising medical costs? (4 Mar 2025)",
+     "url": "https://www.dailymaverick.co.za/article/2025-03-04-will-new-healthcare-tariff-framework-finally-tame-south-africas-rising-medical-costs/"
+    },
+    {
+     "label": "Moonstone: Parliament flags slow progress on Health Market Inquiry reforms (30 Mar 2026)",
+     "url": "https://www.moonstone.co.za/parliament-flags-slow-progress-on-health-market-inquiry-reforms/"
+    }
+   ]
+  },
+  {
+   "id": "hmi-7",
+   "area": "Pricing",
+   "recommendation": "Bilateral negotiations: practitioners who choose not to bill fee-for-service may contract bilaterally with funders outside MLNF tariffs, provided contracts include a value component and risk transfer, comply with the Competition Act and are submitted for approval.",
+   "addressed_to": "CMS | Funders | Practitioners",
+   "status": "not_started",
+   "evidence": "Value-based and capitation contracts exist in the market, but no approval process for such contracts as described by the HMI was found. No public action found as at Dec 2026.",
+   "evidence_date": "2025",
+   "confirmed": false,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "CMS Annual Report 2024/25",
+     "url": "https://static.pmg.org.za/CMS_-_Council_for_Medical_Schemes_Annual_Report_2024-2025.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hmi-8",
+   "area": "Pricing",
+   "recommendation": "Funder and facility tariff negotiations: facilities stay outside the MLNF, and within three years bilateral facility-funder negotiations should focus on alternative reimbursement models (ARMs) that include risk transfer and a value component.",
+   "addressed_to": "Funders | Hospital groups | CMS",
+   "status": "in_progress",
+   "evidence": "ARMs have grown without a regulatory mandate: the CMS reported R5.19 billion in capitation fees in 2024/25, and Competition Commission exemptions for the Day Hospital Association (2022) and National Hospital Network (2024) allow global-fee negotiations. No requirement that facility contracting be ARM-based was found.",
+   "evidence_date": "2025",
+   "confirmed": true,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "CMS Annual Report 2024/25",
+     "url": "https://static.pmg.org.za/CMS_-_Council_for_Medical_Schemes_Annual_Report_2024-2025.pdf"
+    },
+    {
+     "label": "Government Gazette 46164: Day Hospital Association conditional exemption granted (1 Apr 2022)",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/202204/46164gon1977.pdf"
+    },
+    {
+     "label": "Government Gazette 50903: National Hospital Network conditional exemption granted (5 Jul 2024)",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/202407/50903gon5022.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hmi-9",
+   "area": "Pricing",
+   "recommendation": "Preferred provider networks: fee-for-service networks to be open to any willing provider and evergreen, with 3 to 6 months' notice and patient protection when a provider leaves; value-based closed networks allowed if transparent and limited to three years.",
+   "addressed_to": "CMS | Funders",
+   "status": "not_started",
+   "evidence": "No rules giving effect to these network conditions were found. In March 2026 Parliament's Health Committee called on the CMS to review evergreen contracts between schemes and hospital groups. No public action found as at Dec 2026.",
+   "evidence_date": "2026-03",
+   "confirmed": false,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "Parliament: Committee on Health disappointed with delays in implementing HMI recommendations (26 Mar 2026)",
+     "url": "https://www.parliament.gov.za/press-releases/media-statement-committee-health-disappointed-delays-implementing-health-market-inquiry-report-recommendations"
+    }
+   ]
+  },
+  {
+   "id": "hmi-10",
+   "area": "Pricing",
+   "recommendation": "Administrator collective negotiations: address administrators and funder bodies negotiating tariffs on behalf of several medical schemes, so that funder-side bargaining stays within competition law.",
+   "addressed_to": "Competition Commission | CMS | Administrators",
+   "status": "in_progress",
+   "evidence": "In January 2025 the Competition Commission refused the Board of Healthcare Funders' application to exempt members from competition rules for joint price lists and collective negotiation; any collective tariff setting now rests on the draft interim block exemption.",
+   "evidence_date": "2025-01",
+   "confirmed": false,
+   "sources": [
+    {
+     "label": "Competition Commission: Health Market Inquiry Final Findings and Recommendations Report (Sep 2019)",
+     "url": "https://www.compcom.co.za/wp-content/uploads/2020/01/Final-Findings-and-recommendations-report-Health-Market-Inquiry.pdf"
+    },
+    {
+     "label": "Government Gazette 51950, Notice 2940: Refusal to grant an exemption to the Board of Healthcare Funders (24 Jan 2025)",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/202501/51950gen2940.pdf"
+    },
+    {
+     "label": "Government Gazette 52111: Draft interim block exemption for tariff determination in the healthcare sector (14 Feb 2025)",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/202502/52111gon58700.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hmi-11",
+   "area": "Pricing",
+   "recommendation": "Provider payment models and coding systems: the regulator to run a committee that sets and regularly reviews clinical and billing codes, in consultation with practitioners and funders.",
+   "addressed_to": "SSRH | NDoH",
+   "status": "not_started",
+   "evidence": "No regulator-run coding committee was found. No public action found as at Dec 2026.",
+   "evidence_date": "2026",
+   "confirmed": false,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "SAMJ: The Competition Commission Health Market Inquiry Report, an overview and key imperatives (Feb 2020)",
+     "url": "https://core.ac.uk/download/287317138.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hmi-12",
+   "area": "Outcomes",
+   "recommendation": "Outcomes Measurement and Reporting Organisation (OMRO): set up an independent organisation where providers and patients produce standardised outcome data, voluntary at first and later a condition of holding a practice number.",
+   "addressed_to": "Industry | NDoH | SSRH",
+   "status": "not_started",
+   "evidence": "No OMRO has been set up. In May 2024 the NDoH said separate private-sector outcomes monitoring was not needed because the NHI would cover it, and in September 2024 it said it aims to formalise outcomes measurement through regulations.",
+   "evidence_date": "2024-09",
+   "confirmed": true,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "Medical Brief: NHI will cover Health Market Inquiry recommendations, Crisp (May 2024)",
+     "url": "https://www.medicalbrief.co.za/nhi-will-cover-health-market-inquiry-recommendations-crisp/"
+    },
+    {
+     "label": "PMG: Health Committee, Department of Health response to HMI report (18 Sep 2024)",
+     "url": "https://pmg.org.za/committee-meeting/39526/"
+    }
+   ]
+  },
+  {
+   "id": "hmi-13",
+   "area": "Providers",
+   "recommendation": "Over-servicing and supplier-induced demand: reduce over-servicing through HTA, evidence-based guidelines, outcome reporting and alternative payment models instead of fee-for-service.",
+   "addressed_to": "NDoH | HPCSA | Funders",
+   "status": "in_progress",
+   "evidence": "Parts are under way through the HTA guide and growth of capitation and ARMs; the HPCSA updated its guidance on over-servicing and perverse incentives (Booklet 11) in 2025/26.",
+   "evidence_date": "2026",
+   "confirmed": false,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "National Department of Health: HTA Methods Guide, final (Sep 2023)",
+     "url": "https://knowledgehub.health.gov.za/system/files/elibdownloads/2023-11/HTA%20Methods%20Guide_FINAL_Sep%202023.pdf"
+    },
+    {
+     "label": "CMS Annual Report 2024/25",
+     "url": "https://static.pmg.org.za/CMS_-_Council_for_Medical_Schemes_Annual_Report_2024-2025.pdf"
+    },
+    {
+     "label": "OTASA: HPCSA key 2026 ethical rule changes (20 Apr 2026)",
+     "url": "https://www.otasa.org.za/hpcsa-key-2026-ethical-rule-changes/"
+    }
+   ]
+  },
+  {
+   "id": "hmi-14",
+   "area": "Providers",
+   "recommendation": "Increase synergies between public and private facilities, for example through better use of public capacity and contracting between sectors.",
+   "addressed_to": "NDoH | Provincial Departments of Health",
+   "status": "not_started",
+   "evidence": "The NHI Act provides for contracting of private providers, but it was not in operation as at Nov 2026. No separate measure on public-private synergies was found. No public action found as at Dec 2026.",
+   "evidence_date": "2026-11",
+   "confirmed": false,
+   "sources": [
+    {
+     "label": "Competition Commission: Health Market Inquiry Final Findings and Recommendations Report (Sep 2019)",
+     "url": "https://www.compcom.co.za/wp-content/uploads/2020/01/Final-Findings-and-recommendations-report-Health-Market-Inquiry.pdf"
+    },
+    {
+     "label": "The Citizen: NHI Act remains as ConCourt rejects legal challenges (27 Nov 2026)",
+     "url": "https://www.citizen.co.za/news/just-in-nhi-act-remains-as-concourt-rejects-legal-challenges/"
+    }
+   ]
+  },
+  {
+   "id": "hmi-15",
+   "area": "Providers",
+   "recommendation": "Change HPCSA ethical rules to allow multidisciplinary group practices, so that teams of different professions can practise together.",
+   "addressed_to": "HPCSA | NDoH",
+   "status": "partly_done",
+   "evidence": "HPCSA ethical rule amendments published in November 2023 allow multidisciplinary group practices, and the BHF began issuing multidisciplinary group practice numbers from 1 June 2024.",
+   "evidence_date": "2024-06",
+   "confirmed": true,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "BHF PCNS: Multidisciplinary Group Practice Code Numbers (effective 1 Jun 2024)",
+     "url": "https://pcns.co.za/documents/Multi-Discipline%20Group%20Practice%20Numbers.pdf"
+    },
+    {
+     "label": "Werksmans: Amendment of Rule 18 of the Ethical Rules (27 Jan 2026)",
+     "url": "https://werksmans.com/back-to-the-future-amendment-of-rule-18-of-the-ethical-rules-leaves-practitioners-in-uncertain-territory/"
+    }
+   ]
+  },
+  {
+   "id": "hmi-16",
+   "area": "Providers",
+   "recommendation": "Change HPCSA ethical rules to allow alternative models of care, including employment of practitioners by entities, so that fee-for-service is no longer the dominant payment method.",
+   "addressed_to": "HPCSA | NDoH",
+   "status": "in_progress",
+   "evidence": "A November 2023 amendment removed the need for HPCSA approval before non-registered entities could employ practitioners, but Board Notice 856 of 21 Nov 2025 reinstated HPCSA pre-approval of such employers, with a compliance date reported as 31 May 2027.",
+   "evidence_date": "2025-11",
+   "confirmed": true,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "Werksmans: Amendment of Rule 18 of the Ethical Rules (27 Jan 2026)",
+     "url": "https://werksmans.com/back-to-the-future-amendment-of-rule-18-of-the-ethical-rules-leaves-practitioners-in-uncertain-territory/"
+    },
+    {
+     "label": "OTASA: HPCSA key 2026 ethical rule changes (20 Apr 2026)",
+     "url": "https://www.otasa.org.za/hpcsa-key-2026-ethical-rule-changes/"
+    }
+   ]
+  },
+  {
+   "id": "hmi-17",
+   "area": "Providers",
+   "recommendation": "Practitioner associations should separate their academic and business functions and be formalised as registered organisations or juristic persons.",
+   "addressed_to": "Practitioner associations | HPCSA",
+   "status": "not_started",
+   "evidence": "No public action found as at Dec 2026.",
+   "evidence_date": "2026",
+   "confirmed": false,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "SAMJ: The Competition Commission Health Market Inquiry Report, an overview and key imperatives (Feb 2020)",
+     "url": "https://core.ac.uk/download/287317138.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hmi-18",
+   "area": "Providers",
+   "recommendation": "Issue guidelines for practitioner associations so that they avoid potentially anti-competitive conduct, with a method to evaluate associations.",
+   "addressed_to": "Competition Commission",
+   "status": "not_started",
+   "evidence": "No public action found as at Dec 2026.",
+   "evidence_date": "2026",
+   "confirmed": false,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "SAMJ: The Competition Commission Health Market Inquiry Report, an overview and key imperatives (Feb 2020)",
+     "url": "https://core.ac.uk/download/287317138.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hmi-19",
+   "area": "Providers",
+   "recommendation": "Change undergraduate and postgraduate curricula for health practitioners to cover the cost implications of treatment decisions, HTA, best-practice guidelines, financing models and ethics.",
+   "addressed_to": "Universities | HPCSA | Professional boards",
+   "status": "not_started",
+   "evidence": "No public action found as at Dec 2026.",
+   "evidence_date": "2026",
+   "confirmed": false,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "SAMJ: The Competition Commission Health Market Inquiry Report, an overview and key imperatives (Feb 2020)",
+     "url": "https://core.ac.uk/download/287317138.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hmi-20",
+   "area": "Competition",
+   "recommendation": "The Competition Commission should review its approach to creeping mergers so that merger review addresses high concentration in hospital and funder markets.",
+   "addressed_to": "Competition Commission",
+   "status": "not_started",
+   "evidence": "No published change in the Commission's approach to creeping healthcare mergers was found. No public action found as at Dec 2026.",
+   "evidence_date": "2026",
+   "confirmed": false,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "SAMJ: The Competition Commission Health Market Inquiry Report, an overview and key imperatives (Feb 2020)",
+     "url": "https://core.ac.uk/download/287317138.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hmi-21",
+   "area": "Medical schemes",
+   "recommendation": "Introduce a single, comprehensive, standardised base benefit option, based on revised PMBs, that every medical scheme must offer so that consumers can compare products.",
+   "addressed_to": "NDoH | CMS | Parliament",
+   "status": "in_progress",
+   "evidence": "The CMS drafted a framework and, as at March 2026, it was under review after public consultation, alongside a benefits database, a choice architecture framework and the Benefits Bridge platform; the Minister has said a basic benefit package will need a Medical Schemes Act amendment.",
+   "evidence_date": "2026-03",
+   "confirmed": true,
+   "sources": [
+    {
+     "label": "SAMJ: The Competition Commission Health Market Inquiry Report, an overview and key imperatives (Feb 2020)",
+     "url": "https://core.ac.uk/download/287317138.pdf"
+    },
+    {
+     "label": "Moonstone: Parliament flags slow progress on Health Market Inquiry reforms (30 Mar 2026)",
+     "url": "https://www.moonstone.co.za/parliament-flags-slow-progress-on-health-market-inquiry-reforms/"
+    },
+    {
+     "label": "Medical Brief: Minister rejects LCBO report, but punts policy shift (2025)",
+     "url": "https://www.medicalbrief.co.za/minister-rejects-lcbo-report-but-punts-alternative-policy-shift/"
+    },
+    {
+     "label": "CMS Annual Report 2025/26",
+     "url": "https://static.pmg.org.za/CMS_2025-26_AR.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hmi-22",
+   "area": "Medical schemes",
+   "recommendation": "Conduct a comprehensive review of the Prescribed Minimum Benefits, with regular updates thereafter.",
+   "addressed_to": "CMS | NDoH",
+   "status": "in_progress",
+   "evidence": "The CMS reports the PMB review as ongoing, with a primary healthcare package developed and costed and being aligned with the NDoH's NHI package; CMS Circular 22 of 2026 gave a PMB review update and Circular 26 of 2026 asked schemes for data to cost the proposed primary healthcare package. Final implementation depends on policy direction and regulation changes.",
+   "evidence_date": "2026",
+   "confirmed": true,
+   "sources": [
+    {
+     "label": "SAMJ: The Competition Commission Health Market Inquiry Report, an overview and key imperatives (Feb 2020)",
+     "url": "https://core.ac.uk/download/287317138.pdf"
+    },
+    {
+     "label": "CMS Circular 22 of 2026: Prescribed Minimum Benefits (PMB) Review Update",
+     "url": "https://www.medicalschemes.co.za/latest-publication/circular-22-of-2026-prescribed-minimum-benefits-pmb-review-update/"
+    },
+    {
+     "label": "CMS Circular 26 of 2026: Request for membership and claims data for costing the proposed Primary Healthcare Service Benefits Package",
+     "url": "https://www.medicalschemes.co.za/latest-publication/circular-26-of-2026-request-for-membership-and-claims-data-for-the-costing-of-the-proposed-primary-healthcare-service-benefits-package/"
+    },
+    {
+     "label": "CMS Annual Report 2025/26",
+     "url": "https://static.pmg.org.za/CMS_2025-26_AR.pdf"
+    },
+    {
+     "label": "Moonstone: Parliament flags slow progress on Health Market Inquiry reforms (30 Mar 2026)",
+     "url": "https://www.moonstone.co.za/parliament-flags-slow-progress-on-health-market-inquiry-reforms/"
+    }
+   ]
+  },
+  {
+   "id": "hmi-23",
+   "area": "Medical schemes",
+   "recommendation": "Introduce a risk adjustment mechanism linked to the standardised base benefit option, with income cross-subsidisation, to remove incentives for schemes to compete on risk.",
+   "addressed_to": "NDoH | CMS | Parliament",
+   "status": "not_started",
+   "evidence": "The CMS supports the mechanism but told Parliament in March 2026 that it cannot be implemented without amending the Medical Schemes Act; no amendment had been tabled as at Dec 2026.",
+   "evidence_date": "2026-03",
+   "confirmed": true,
+   "sources": [
+    {
+     "label": "SAMJ: The Competition Commission Health Market Inquiry Report, an overview and key imperatives (Feb 2020)",
+     "url": "https://core.ac.uk/download/287317138.pdf"
+    },
+    {
+     "label": "Moonstone: Parliament flags slow progress on Health Market Inquiry reforms (30 Mar 2026)",
+     "url": "https://www.moonstone.co.za/parliament-flags-slow-progress-on-health-market-inquiry-reforms/"
+    },
+    {
+     "label": "Parliament: Committee on Health disappointed with delays in implementing HMI recommendations (26 Mar 2026)",
+     "url": "https://www.parliament.gov.za/press-releases/media-statement-committee-health-disappointed-delays-implementing-health-market-inquiry-report-recommendations"
+    }
+   ]
+  },
+  {
+   "id": "hmi-24",
+   "area": "Medical schemes",
+   "recommendation": "Allow regionally based schemes a temporary reinsurance facility to manage demographic and claims risk.",
+   "addressed_to": "CMS | NDoH",
+   "status": "not_started",
+   "evidence": "No public action found as at Dec 2026.",
+   "evidence_date": "2026",
+   "confirmed": false,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hmi-25",
+   "area": "Medical schemes",
+   "recommendation": "Medical scheme governance: train and incentivise boards of trustees and principal officers (including minimum education and training standards and performance-based pay), with stricter reporting and encouragement of member participation in trustee elections.",
+   "addressed_to": "CMS | Medical schemes",
+   "status": "partly_done",
+   "evidence": "The CMS runs trustee training, including an Advanced Trustee Leadership Programme (37 trustees completed in 2025/26), and reports circulars on AGM access and member participation; minimum training standards and performance-based pay rules were not found.",
+   "evidence_date": "2026-03",
+   "confirmed": true,
+   "sources": [
+    {
+     "label": "SAMJ: The Competition Commission Health Market Inquiry Report, an overview and key imperatives (Feb 2020)",
+     "url": "https://core.ac.uk/download/287317138.pdf"
+    },
+    {
+     "label": "CMS Annual Report 2025/26",
+     "url": "https://static.pmg.org.za/CMS_2025-26_AR.pdf"
+    },
+    {
+     "label": "Moonstone: Parliament flags slow progress on Health Market Inquiry reforms (30 Mar 2026)",
+     "url": "https://www.moonstone.co.za/parliament-flags-slow-progress-on-health-market-inquiry-reforms/"
+    }
+   ]
+  },
+  {
+   "id": "hmi-26",
+   "area": "Medical schemes",
+   "recommendation": "Brokers: introduce an active opt-in system, so that members choose to use and pay for a broker and broker interests align with members.",
+   "addressed_to": "CMS | NDoH",
+   "status": "not_started",
+   "evidence": "No opt-in system has been introduced. The CMS has disclosed broker fees separately since 2019, and in 2025 said it would revise its broker appointment circular after an Appeal Board ruling on members' right to choose their broker.",
+   "evidence_date": "2025-06",
+   "confirmed": false,
+   "sources": [
+    {
+     "label": "SAMJ: The Competition Commission Health Market Inquiry Report, an overview and key imperatives (Feb 2020)",
+     "url": "https://core.ac.uk/download/287317138.pdf"
+    },
+    {
+     "label": "Moonstone: Parliament flags slow progress on Health Market Inquiry reforms (30 Mar 2026)",
+     "url": "https://www.moonstone.co.za/parliament-flags-slow-progress-on-health-market-inquiry-reforms/"
+    },
+    {
+     "label": "Moonstone: CMS will issue a new circular on appointment of healthcare brokers (23 Jun 2025)",
+     "url": "https://www.moonstone.co.za/?p=56681"
+    }
+   ]
+  },
+  {
+   "id": "hmi-27",
+   "area": "Medical schemes",
+   "recommendation": "Council for Medical Schemes to approve and review funder-practitioner and funder-facility contracts to make sure they are value-based, keeping facility contract submissions confidential.",
+   "addressed_to": "CMS",
+   "status": "not_started",
+   "evidence": "No contract approval process was found. In March 2026 Parliament's Health Committee said the CMS has jurisdiction over evergreen hospital contracts and called for a review of all of them. No public action found as at Dec 2026.",
+   "evidence_date": "2026-03",
+   "confirmed": false,
+   "sources": [
+    {
+     "label": "HMI Final Report Executive Summary (Sep 2019), via Moonstone",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone%20Library/MS%20Industry%20News/HMI-Executive-Summary.pdf"
+    },
+    {
+     "label": "Parliament: Committee on Health disappointed with delays in implementing HMI recommendations (26 Mar 2026)",
+     "url": "https://www.parliament.gov.za/press-releases/media-statement-committee-health-disappointed-delays-implementing-health-market-inquiry-report-recommendations"
+    }
+   ]
+  },
+  {
+   "id": "hmi-28",
+   "area": "Medical schemes",
+   "recommendation": "Improve anti-selection measures (mandatory membership not recommended for now, but possibly later once the industry shows closer alignment with consumer interests and better cost containment).",
+   "addressed_to": "CMS | NDoH",
+   "status": "in_progress",
+   "evidence": "In March 2026 the CMS told Parliament it is reviewing waiting periods for members with continuous cover; no wider changes to anti-selection rules were found.",
+   "evidence_date": "2026-03",
+   "confirmed": true,
+   "sources": [
+    {
+     "label": "SAMJ: The Competition Commission Health Market Inquiry Report, an overview and key imperatives (Feb 2020)",
+     "url": "https://core.ac.uk/download/287317138.pdf"
+    },
+    {
+     "label": "Parliament: Committee on Health disappointed with delays in implementing HMI recommendations (26 Mar 2026)",
+     "url": "https://www.parliament.gov.za/press-releases/media-statement-committee-health-disappointed-delays-implementing-health-market-inquiry-report-recommendations"
+    }
+   ]
+  }
+ ],
+ "indicators": [
+  {
+   "code": "SDG 3.8.1",
+   "name": "UHC service coverage index",
+   "value": 74,
+   "unit": "index 0-100",
+   "year": 2023,
+   "comparison": "2023: World 71; upper-middle-income countries 81; sub-Saharan Africa (World Bank region) 50; WHO African Region 51. South Africa peaked at 75 in 2022.",
+   "series": [
+    {
+     "year": 2000,
+     "value": 54
+    },
+    {
+     "year": 2001,
+     "value": 54
+    },
+    {
+     "year": 2002,
+     "value": 55
+    },
+    {
+     "year": 2003,
+     "value": 56
+    },
+    {
+     "year": 2004,
+     "value": 57
+    },
+    {
+     "year": 2005,
+     "value": 58
+    },
+    {
+     "year": 2006,
+     "value": 59
+    },
+    {
+     "year": 2007,
+     "value": 60
+    },
+    {
+     "year": 2008,
+     "value": 61
+    },
+    {
+     "year": 2009,
+     "value": 62
+    },
+    {
+     "year": 2010,
+     "value": 63
+    },
+    {
+     "year": 2011,
+     "value": 64
+    },
+    {
+     "year": 2012,
+     "value": 65
+    },
+    {
+     "year": 2013,
+     "value": 65
+    },
+    {
+     "year": 2014,
+     "value": 67
+    },
+    {
+     "year": 2015,
+     "value": 68
+    },
+    {
+     "year": 2016,
+     "value": 68
+    },
+    {
+     "year": 2017,
+     "value": 68
+    },
+    {
+     "year": 2018,
+     "value": 67
+    },
+    {
+     "year": 2019,
+     "value": 67
+    },
+    {
+     "year": 2020,
+     "value": 68
+    },
+    {
+     "year": 2021,
+     "value": 72
+    },
+    {
+     "year": 2022,
+     "value": 75
+    },
+    {
+     "year": 2023,
+     "value": 74
+    }
+   ],
+   "source": {
+    "label": "WHO Global Health Observatory API: UHC_INDEX_REPORTED, South Africa (data dated 5 Dec 2025, 2025 Global Monitoring Report series)",
+    "url": "https://ghoapi.azureedge.net/api/UHC_INDEX_REPORTED?$filter=SpatialDim%20eq%20'ZAF'"
+   }
+  },
+  {
+   "code": "SDG 3.8.2",
+   "name": "Population with household health spending above 10% of household budget (pre-2025 definition)",
+   "value": 1.03,
+   "unit": "% of population",
+   "year": 2014,
+   "comparison": "2019 WHO estimates: World 13.46; upper-middle-income countries 15.28; sub-Saharan Africa (World Bank region) 8.80. South Africa has no reported value after 2014 in the WHO database.",
+   "series": [
+    {
+     "year": 1990,
+     "value": 1.44
+    },
+    {
+     "year": 2005,
+     "value": 1.75
+    },
+    {
+     "year": 2008,
+     "value": 2.93
+    },
+    {
+     "year": 2014,
+     "value": 1.03
+    }
+   ],
+   "source": {
+    "label": "WHO Global Health Observatory API: FINPROTECTION_CATA_TOT_10_POP (reported data), South Africa, national total (data dated 3 Apr 2023)",
+    "url": "https://ghoapi.azureedge.net/api/FINPROTECTION_CATA_TOT_10_POP?$filter=SpatialDim%20eq%20'ZAF'"
+   }
+  },
+  {
+   "code": "SDG 3.8.2",
+   "name": "Population with household health spending above 25% of household budget (pre-2025 definition)",
+   "value": 0.12,
+   "unit": "% of population",
+   "year": 2014,
+   "comparison": "2019 WHO estimates: World 3.77; upper-middle-income countries 3.87; sub-Saharan Africa (World Bank region) 2.57.",
+   "series": [
+    {
+     "year": 1990,
+     "value": 0.44
+    },
+    {
+     "year": 2005,
+     "value": 0.19
+    },
+    {
+     "year": 2008,
+     "value": 0.55
+    },
+    {
+     "year": 2014,
+     "value": 0.12
+    }
+   ],
+   "source": {
+    "label": "WHO Global Health Observatory API: FINPROTECTION_CATA_TOT_25_POP (reported data), South Africa, national total (data dated 3 Apr 2023)",
+    "url": "https://ghoapi.azureedge.net/api/FINPROTECTION_CATA_TOT_25_POP?$filter=SpatialDim%20eq%20'ZAF'"
+   }
+  },
+  {
+   "code": "SDG 3.8.2",
+   "name": "Financial hardship from out-of-pocket health spending (2025 definition: spending above 40% of discretionary budget, or any spending by households below the societal poverty line)",
+   "value": 21.14,
+   "unit": "% of population",
+   "year": 2014,
+   "comparison": "World 26% in 2022 (WHO and World Bank 2025 Global Monitoring Report). In South Africa's 2014 value, 20.56 points are people below the societal poverty line who had any out-of-pocket health spending and 0.57 points are people with large spending relative to their budget.",
+   "series": [
+    {
+     "year": 1990,
+     "value": 24.66
+    },
+    {
+     "year": 2000,
+     "value": 25.54
+    },
+    {
+     "year": 2005,
+     "value": 32.11
+    },
+    {
+     "year": 2008,
+     "value": 18.31
+    },
+    {
+     "year": 2014,
+     "value": 21.14
+    }
+   ],
+   "source": {
+    "label": "WHO Global Health Observatory API: FINANCIALHARDSHIP_PROPORTIONOFPOP (SDG 3.8.2, 2025 definition), South Africa (data dated 19 Nov 2025)",
+    "url": "https://ghoapi.azureedge.net/api/FINANCIALHARDSHIP_PROPORTIONOFPOP?$filter=SpatialDim%20eq%20'ZAF'"
+   }
+  }
+ ]
+}
