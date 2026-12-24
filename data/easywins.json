@@ -1,0 +1,923 @@
+{
+ "checked": "2026-12-22",
+ "items": [
+  {
+   "id": "broker-direct-pay",
+   "origin": "owner",
+   "title": "Members Pay Brokers Directly",
+   "status": "under_discussion",
+   "problem": "Schemes pay brokers out of contributions, up to the lower of 3% of contributions plus VAT or a gazetted monthly cap (R125.86 plus VAT per member from 1 January 2026). Contributions are the same whether or not a member uses a broker, so members without a broker share the cost through the pool. Schemes also have to hold broker agreements, pay every month, stop payment on notice and handle disputes over which broker is owed.",
+   "fix": "Take broker fees out of scheme contributions. Members, or employers for groups, contract with and pay their accredited broker directly, and contribution tables drop by the amount now set aside for broker fees. The Act already allows a member or employer to pay a broker (section 65(6)), so the change is to stop schemes paying, or to make scheme payment an opt-in pass-through. CMS keeps accreditation and can keep a maximum fee.",
+   "who": [
+    "NDoH",
+    "CMS",
+    "Schemes",
+    "Brokers",
+    "Administrators"
+   ],
+   "instrument": "Regulation 28 amendment by the Minister of Health; scheme rules and contribution tables",
+   "case_for": [
+    "Members who don't use a broker stop funding broker costs. The Health Market Inquiry found most members get little value from brokers and recommended an active opt-in.",
+    "Schemes and administrators no longer run broker agreements, monthly payments, stop orders and entitlement disputes.",
+    "Members see the price of advice, which ties the fee more closely to the service given.",
+    "The Act already allows member- or employer-paid broker fees, so the idea exists in law."
+   ],
+   "case_against": [
+    "Broker bodies have opposed similar CMS proposals since 2008: collection and bad-debt risk moves to brokers, and employers and employees may not pay a separate fee.",
+    "Some members may drop advice, which could lead to poorer option choices. Brokers serve about 93% of open-scheme beneficiaries.",
+    "A fee paid straight to a broker may not qualify for the section 6A medical tax credit, which applies to fees paid to a registered scheme (not confirmed by SARS).",
+    "Smaller open schemes may lose a sales channel that larger schemes can replace with their own staff."
+   ],
+   "status_note": "No draft rule had been published by December 2026. The inquiry’s 2019 opt-in recommendation is still open, and Parliament said in March 2026 that its implementation was slow.",
+   "impact": {
+    "sized": true,
+    "low": 2.97,
+    "high": 2.97,
+    "unit": "R bn a year",
+    "label": "Broker Fees Paid by Schemes, 2024",
+    "basis": "Industry broker fees in 2024 (CMS Industry Report 2024, as reported by Moonstone), about 1.2% of gross contributions. This is the amount that would leave scheme accounts, not a net saving: members who keep a broker would pay roughly the same directly. The average was R106.95 per member per month."
+   },
+   "confirmed": false,
+   "unconfirmed": [
+    "The 2024 total is as reported by Moonstone from the CMS Industry Report; 2018 to 2022 figures were checked against the CMS annexure workbooks.",
+    "Loss of the section 6A tax credit on a fee paid directly to a broker is an inference; SARS does not address it.",
+    "No current CMS or Treasury proposal to move broker pay off schemes was found."
+   ],
+   "sources": [
+    {
+     "label": "Medical Schemes Act s65 (Acts Online)",
+     "url": "https://www.acts.co.za/medical/65__broker_services_and_commission.php",
+     "date": "1998"
+    },
+    {
+     "label": "Regulation 28, compensation of brokers (Acts Online)",
+     "url": "https://www.acts.co.za/Medical/r1262_28__compensation_of_brokers",
+     "date": "1999"
+    },
+    {
+     "label": "Notice 5826 of 2025, broker fee maximum",
+     "url": "https://www.acts.co.za/medical/n5826_notice_no__5826_of_2025",
+     "date": "2025-02-03"
+    },
+    {
+     "label": "Notice 7028 of 2026, broker fee maximum",
+     "url": "https://www.acts.co.za/medical/n7028_notice_no__7028_of_2026",
+     "date": "2026-01-27"
+    },
+    {
+     "label": "Moonstone: cap on healthcare broker fees up 4%",
+     "url": "https://www.moonstone.co.za/cap-on-healthcare-broker-fees-increases-by-4-percent/",
+     "date": "2025-02-10"
+    },
+    {
+     "label": "FAnews: Broker advice rise up as existential threat looms",
+     "url": "https://www.fanews.co.za/article/healthcare/6/general/1124/broker-advice-rise-up-as-existential-threat-looms/44206",
+     "date": "2026-06-24"
+    },
+    {
+     "label": "CMS Annual Report 2025/26 (PMG copy)",
+     "url": "https://static.pmg.org.za/CMS_2025-26_AR.pdf",
+     "date": "2026"
+    },
+    {
+     "label": "Moonstone: Eleven schemes account for nearly 90% of broker fees",
+     "url": "https://www.moonstone.co.za/eleven-schemes-account-for-nearly-90-of-broker-fees/",
+     "date": "2025-12-08"
+    },
+    {
+     "label": "Moonstone: What medical schemes paid brokers in 2022",
+     "url": "https://www.moonstone.co.za/what-medical-schemes-paid-brokers-in-2022/",
+     "date": "2023-12-11"
+    },
+    {
+     "label": "Moonstone: What schemes paid in broker commissions in 2021",
+     "url": "https://www.moonstone.co.za/?p=34878",
+     "date": "2022-10-27"
+    },
+    {
+     "label": "Moonstone: Five schemes pay brokers above average",
+     "url": "https://www.moonstone.co.za/the-five-medical-schemes-that-pay-brokers-above-the-industry-average/",
+     "date": "2021-10-14"
+    },
+    {
+     "label": "Business Day Q&A: broker commission and contributions",
+     "url": "https://www.businessday.co.za/bd/life/2020-07-06-qa-how-does-broker-commission-affect-my-medical-aid-contributions/",
+     "date": "2020-07-06"
+    },
+    {
+     "label": "InsuranceBiz: role of accredited brokers in medical schemes",
+     "url": "https://insurancebiz.co.za/news/life-insurance/the-role-of-accredited-brokers-in-the-medical-schemes-environment.html",
+     "date": "2025-11-12"
+    },
+    {
+     "label": "HMI Final Report executive summary (Moonstone copy)",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone Library/MS Industry News/HMI-Executive-Summary.pdf",
+     "date": "2019-09"
+    },
+    {
+     "label": "Moonstone: HMI findings released",
+     "url": "https://moonstone.co.za/?p=25860",
+     "date": "2019-10-03"
+    },
+    {
+     "label": "The Citizen: Implementing HMI recommendations",
+     "url": "https://www.citizen.co.za/business/implementing-recommendations-of-health-market-inquiry-good-idea-experts",
+     "date": "2025-01-15"
+    },
+    {
+     "label": "Moonstone: Parliament flags slow HMI progress",
+     "url": "https://www.moonstone.co.za/parliament-flags-slow-progress-on-health-market-inquiry-reforms/",
+     "date": "2026-03-30"
+    },
+    {
+     "label": "Medical Schemes Amendment Bill 2018 (GG 41726)",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/201806/41726gon636s.pdf",
+     "date": "2018-06-21"
+    },
+    {
+     "label": "ENSAfrica memo on broker aspects of 2018 Bill",
+     "url": "https://www.discovery.co.za:443/assets/template-resources/faz/ens-memo-broker-commission-aspects-of-msa-bill.pdf",
+     "date": "2018-07-02"
+    },
+    {
+     "label": "FIA notice on broker provisions",
+     "url": "https://fia.org.za/2018/09/10/member-notices-broker-provisions/",
+     "date": "2018-09-10"
+    },
+    {
+     "label": "FAnews/Moonstone Monitor: broker commission under review",
+     "url": "https://www.fanews.co.za/article/intermediaries-brokers/7/general/1227/moonstone-monitor-healthcare-broker-commision-under-review/5207",
+     "date": "2008-10-03"
+    },
+    {
+     "label": "FAnews: Forum counters CMS broker remuneration proposal",
+     "url": "https://www.fanews.co.za/article/talked-about-features/25/straight-talk/1146/forum-counters-cms-health-broker-remuneration-proposal/5832",
+     "date": "2009-02-13"
+    },
+    {
+     "label": "Moonstone: court rejects territorial limit on broker commission",
+     "url": "https://www.moonstone.co.za/court-rejects-territorial-limit-on-broker-commission-absent-from-written-agreement/",
+     "date": "2026-12-18"
+    },
+    {
+     "label": "SARS Guide IT07 on medical tax credits (Issue 18)",
+     "url": "https://www.sars.gov.za/wp-content/uploads/Ops/Guides/Legal-Pub-Guide-IT07-Guide-on-the-Determination-of-Medical-Tax-Credits.pdf",
+     "date": "2026-06-15"
+    },
+    {
+     "label": "SAIT Tax Faculty FAQ: VAT on broker commission",
+     "url": "https://taxfaculty.ac.za/news/read/faq-the-vat-treatment-of-commission-earned-in-the-hands-of-a-long-term-insurance-broker",
+     "date": "2020-11-18"
+    }
+   ]
+  },
+  {
+   "id": "vat-exclusive-tariffs",
+   "origin": "owner",
+   "title": "VAT-Exclusive Tariffs",
+   "status": "proposed",
+   "problem": "Medical services carry 15% VAT, but only providers registered as VAT vendors charge it. Registration is compulsory above R2.3 million of taxable supplies a year from 1 April 2026 (R1 million before). Scheme and administrator rates are quoted VAT-inclusive, and no rate file found pays non-vendors differently, so a provider who is not a vendor receives the VAT part of the rate and owes no VAT on it. Schemes are VAT-exempt and can't claim VAT back, so that part, 15/115 or 13.04% of the rate, is a benefit cost with no tax behind it.",
+   "fix": "Set all negotiated tariffs, network rates and other reimbursement amounts VAT-exclusive, and add 15% only when the claim carries a valid VAT number for the practice. The Compensation Fund already does this for injury-on-duty (COIDA) tariffs. Administrators hold VAT status per practice number and check it against SARS records.",
+   "who": [
+    "Schemes",
+    "Administrators",
+    "CMS",
+    "BHF",
+    "Providers"
+   ],
+   "instrument": "Scheme rules and provider agreements (each scheme can act alone); a CMS circular for one industry norm; a VAT number field in practice records",
+   "case_for": [
+    "VAT is a tax, not a payment for care, so paying it only where SARS receives it keeps benefit spend tied to services.",
+    "A working local example exists: COIDA tariffs are published VAT-exclusive, with VAT added only when the account shows a VAT number.",
+    "Schemes cannot claim VAT back, so every rand of VAT paid without a tax liability comes from contributions or members’ savings.",
+    "The higher registration threshold from April 2026 lets more practices deregister, so the amount is likely to grow."
+   ],
+   "case_against": [
+    "Practices below the threshold, often solo, part-time, newly qualified and allied practitioners, would earn about 13% less for the same work; provider bodies would likely object and some may charge above scheme rate.",
+    "Non-vendors cannot claim back VAT on their own costs, so a fully neutral rate sits a little above the VAT-exclusive rate. For personal-service practices this offset is usually small.",
+    "Administrators would need to keep VAT status current per practice, including mid-year registrations and group practices.",
+    "If funders agreed it together, competition law could apply (the 2004 tariff cases); each scheme acting through its own rules, or a CMS-led rule, avoids that."
+   ],
+   "status_note": "No CMS, BHF, SARS or scheme proposal was found as at 22 December 2026. Tariff regulations from the Department of Health are expected in early 2027 and are not reported to cover VAT.",
+   "impact": {
+    "sized": true,
+    "low": 0.28,
+    "high": 1.15,
+    "unit": "R bn a year",
+    "label": "VAT Paid to Non-Vendors",
+    "basis": "Illustrative range: GP plus supplementary and allied benefits in 2024 (5.13% and 8.47% of R259.3bn, CMS Industry Report 2024), times an assumed 10% to 25% paid to non-vendors, times 15/115. The low end also allows for VAT non-vendors pay on their own costs. No published figure shows how many providers are not VAT vendors; administrators could measure it by matching practice numbers to VAT numbers. Part of this spend comes from members’ savings accounts."
+   },
+   "confirmed": false,
+   "unconfirmed": [
+    "Only Discovery Health network agreements and Medscheme tariff files were checked; other schemes’ rate files were not.",
+    "No figure exists for the share of benefits paid to non-vendors; the 10% to 25% range is an assumption you can change in the Excel.",
+    "SARS applies the R2.3 million threshold from 1 April 2026; the amending law was not read directly."
+   ],
+   "sources": [
+    {
+     "label": "SARS FAQ: new VAT registration threshold",
+     "url": "https://www.sars.gov.za/faq/what-is-the-new-threshold-for-vat-registration/",
+     "date": "2026"
+    },
+    {
+     "label": "SARS Budget 2026 FAQs",
+     "url": "https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/",
+     "date": "2026"
+    },
+    {
+     "label": "SARS VAT Connect Issue 21",
+     "url": "https://www.sars.gov.za/businesses-and-employers/my-business-and-tax/vat-connect-issue-21-september-2026/",
+     "date": "2026-09"
+    },
+    {
+     "label": "CDH Budget 2026 VAT summary",
+     "url": "https://www.cliffedekkerhofmeyr.com/en/news/publications/2026/South-Africa/Tax-Exchange-Control/Tax-and-Exchange-Control-25-February-2026-Budget-summary-VAT",
+     "date": "2026-02-25"
+    },
+    {
+     "label": "CDH: should SMEs remain registered",
+     "url": "https://www.cliffedekkerhofmeyr.com/en/news/publications/2026/South-Africa/Tax-Exchange-Control/tax-and-exchange-control-alert-19-march-VAT-threshold-increased-Should-SMEs-remain-registered",
+     "date": "2026-03-19"
+    },
+    {
+     "label": "Accounting Weekly: medical doctors and VAT",
+     "url": "https://www.accountingweekly.com/member-queries/medical-doctors-and-vat",
+     "date": "unknown"
+    },
+    {
+     "label": "SARS VAT 404 guide",
+     "url": "https://www.sars.gov.za/legal-pub-guide-vat404-vat-404-guide-for-vendors",
+     "date": "current"
+    },
+    {
+     "label": "CMS Circular 21 of 2018",
+     "url": "https://www.medicalschemes.com/files/Circulars/Circular21of2018.pdf",
+     "date": "2018"
+    },
+    {
+     "label": "Discovery Health DSP network agreement 2026",
+     "url": "https://www.discovery.co.za/assets/discoverycoza/health-professionals/propbm-communiques/solus-dh-dsp-network-agreement-2026.pdf",
+     "date": "2026"
+    },
+    {
+     "label": "Discovery Health letter on 2018 VAT increase (via SAMA)",
+     "url": "https://samedical.org/file/700",
+     "date": "2018-03-02"
+    },
+    {
+     "label": "Medscheme letter on 2018 VAT increase (via SAMA)",
+     "url": "https://samedical.org/file/701",
+     "date": "2018-03-23"
+    },
+    {
+     "label": "EZMed: VAT threshold and solus practices",
+     "url": "https://ezmed.solutions/what-the-new-vat-threshold-means-for-solus-healthcare-practices/",
+     "date": "2026"
+    },
+    {
+     "label": "COIDA medical tariffs 2021 (GN 147)",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/202103/44345gen147.pdf",
+     "date": "2021-03-29"
+    },
+    {
+     "label": "COIDA medical tariffs 2019 (GN 188)",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/201904/42354gen188.pdf",
+     "date": "2019-03-29"
+    },
+    {
+     "label": "COIDA medical tariffs 2012 (GN 352)",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/201409/35320gon352.pdf",
+     "date": "2012-05-09"
+    },
+    {
+     "label": "Road Accident Fund tariff 2023",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/202311/49614gon4036.pdf",
+     "date": "2023-11-07"
+    },
+    {
+     "label": "BHF PCNS 2023 renewal notice",
+     "url": "https://www.pcns.co.za/documents/PCN_2023_ANNUAL_RENEWAL_REGISTRATION.pdf",
+     "date": "2023"
+    },
+    {
+     "label": "CMS Industry Report 2024",
+     "url": "https://www.medicalschemes.co.za/download/3817/industry-report-2024/30561/cms-industry-report-2024_4-dec.pdf",
+     "date": "2025-12"
+    },
+    {
+     "label": "Moonstone summary of CMS Industry Report 2024",
+     "url": "https://www.moonstone.co.za/medical-schemes-face-structural-strain-as-claims-growth-outpaces-contributions/",
+     "date": "2025-12"
+    },
+    {
+     "label": "CMS Annual Report 2025/26",
+     "url": "https://static.pmg.org.za/CMS_2025-26_AR.pdf",
+     "date": "2026"
+    },
+    {
+     "label": "Business Day: tariff negotiation proposals 2027",
+     "url": "https://businessday.co.za/news/health/2026-12-11-medical-schemes-regulator-expects-new-tariff-negotiating-proposals-to-be-flighted-in-2027",
+     "date": "2026-12-11"
+    },
+    {
+     "label": "Competition Commission v SAMA (2004)",
+     "url": "https://www.globalhealthrights.org/competition-commission-v-south-african-medical-association/",
+     "date": "2004"
+    }
+   ]
+  },
+  {
+   "id": "data-collaboration",
+   "origin": "owner",
+   "title": "Standing Industry Data Sharing",
+   "status": "in_progress",
+   "problem": "Industry-wide data is gathered one request at a time. CMS Circular 26 of 2026 asked schemes for beneficiary-level membership and claims data for 2023 to 2025 to cost the proposed primary health care package, due at the end of October 2026. It is a good example of the industry pooling data for a shared purpose. The Health Funders Association supported the work but raised scope and data protection questions. The 2019 Health Market Inquiry found no shared measures of quality and outcomes and no reliable practitioner database.",
+   "fix": "Make requests like Circular 26 routine: common data definitions, regular de-identified claims and membership extracts to CMS or an independent body under a published protocol, and open release of aggregated, historical results. It builds on returns schemes already file and on the diagnosis and tariff codes already on every claim.",
+   "who": [
+    "CMS",
+    "Schemes",
+    "Administrators",
+    "NDoH",
+    "Information Regulator"
+   ],
+   "instrument": "CMS circular and data protocol under existing powers to call for returns; Information Regulator and Competition Commission guidance",
+   "case_for": [
+    "Costing the PMBs and the primary health care package, NHI planning and the inquiry’s outcome reporting all need industry-wide claims data.",
+    "One standard, regular submission may cost schemes less than repeated one-off requests in different formats.",
+    "Published aggregated data supports comparison and independent research.",
+    "Competition Commission guidance (2023) allows a regulator or independent party to collect firm-level data if only aggregated, historical results are shared."
+   ],
+   "case_against": [
+    "Claims data is special personal information under POPIA, so de-identification, purpose limits and security must be strong; funders raised this on Circular 26.",
+    "Competition law rules out sharing current or firm-level data between competing schemes, so releases must be aggregated and historical.",
+    "Schemes and administrators would bear system costs to map data to common definitions.",
+    "Some administrators see detailed utilisation and tariff data as commercially sensitive."
+   ],
+   "status_note": "Circular 26 of 2026 is a one-off request for 2023 to 2025 data, due end October 2026. No standing programme had been announced by December 2026.",
+   "impact": {
+    "sized": false,
+    "reason": "The benefit is better pricing and policy decisions, which public data cannot size. One measure would be the cost of one-off returns that a standard feed replaces, which would need a survey of administrators."
+   },
+   "confirmed": false,
+   "unconfirmed": [
+    "Circular 26 of 2026: the CMS page could not be opened, so the period, deadline and scope come from BusinessTech and the Health Funders Association.",
+    "Whether schemes submitted in full, or the deadline moved, was not found."
+   ],
+   "sources": [
+    {
+     "label": "CMS Circular 26 of 2026 (title via search result; page not reachable)",
+     "url": "https://www.medicalschemes.co.za/latest-publication/circular-26-of-2026-request-for-membership-and-claims-data-for-the-costing-of-the-proposed-primary-healthcare-service-benefits-package/",
+     "date": "2026"
+    },
+    {
+     "label": "BusinessTech: R1,600 per member pain is changing",
+     "url": "https://businesstech.co.za/news/lifestyle/875315/r1600-per-member-pain-for-medical-aids-in-south-africa-is-changing/",
+     "date": "2026-09-14"
+    },
+    {
+     "label": "BusinessTech: Big changes for medical aids are coming",
+     "url": "https://businesstech.co.za/news/lifestyle/872140/big-changes-for-medical-aids-in-south-africa-are-coming/",
+     "date": "2026-08-26"
+    },
+    {
+     "label": "HFA Matters newsletter, September 2026",
+     "url": "https://www.hfassociation.co.za/images/Newsletters/2026/20260930%20HFA%20Matters%20September%202026%20v3.pdf",
+     "date": "2026-09-30"
+    },
+    {
+     "label": "Moonstone: Mandatory membership could ease PMB costs",
+     "url": "https://www.moonstone.co.za/mandatory-membership-could-ease-pmb-costs-but-affordability-comes-first/",
+     "date": "2026-11-30"
+    },
+    {
+     "label": "CMS Circular 11 of 2026 (title via search result; page not reachable)",
+     "url": "https://www.medicalschemes.co.za/latest-publication/circular-11-of-2026-healthcare-utilisation-annual-statutory-return-2024-2025/",
+     "date": "2026"
+    },
+    {
+     "label": "CMS Annual Report 2025/26 (PMG copy)",
+     "url": "https://static.pmg.org.za/CMS_2025-26_AR.pdf",
+     "date": "2026"
+    },
+    {
+     "label": "Moonstone: Parliament flags slow HMI progress",
+     "url": "https://www.moonstone.co.za/parliament-flags-slow-progress-on-health-market-inquiry-reforms/",
+     "date": "2026-03-30"
+    },
+    {
+     "label": "HMI Final Report executive summary (Moonstone copy)",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone Library/MS Industry News/HMI-Executive-Summary.pdf",
+     "date": "2019-09"
+    },
+    {
+     "label": "HMI Final Report (Government Gazette 42861)",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/201911/42861gon1533.pdf",
+     "date": "2019-11"
+    },
+    {
+     "label": "Health-e News: HMI proposes OMRO",
+     "url": "https://health-e.org.za/?p=26849",
+     "date": "2017-08-31"
+    },
+    {
+     "label": "Engineering News: Commission publishes CSI sharing guidelines",
+     "url": "https://engineeringnews.co.za/print-version/commission-publishes-competitively-sensitive-information-sharing-guidelines-2023-02-28",
+     "date": "2023-02-28"
+    },
+    {
+     "label": "National Health Insurance Act 20 of 2023 (LawLibrary)",
+     "url": "https://lawlibrary.org.za/akn/za/act/2023/20/eng@2024-05-16/source",
+     "date": "2024-05-16"
+    },
+    {
+     "label": "Regulation 5, accounts by suppliers of services (Acts Online)",
+     "url": "https://www.acts.co.za/medical-/r1262_5__accounts_by_suppliers_of_services.php",
+     "date": "1999"
+    },
+    {
+     "label": "CMS: ICD-10 codes page",
+     "url": "https://www.medicalschemes.com/medical_schemes_pmb/ICD-10_codes.htm",
+     "date": "n.d."
+    },
+    {
+     "label": "CMS annual report annexures (medicalschemes.com)",
+     "url": "https://www.medicalschemes.com/files/Annual%20Reports/Annexures_interact.pdf",
+     "date": "n.d."
+    }
+   ]
+  },
+  {
+   "id": "standard-option-summary",
+   "origin": "proposed",
+   "title": "Standard Option Summary Sheet",
+   "status": "under_discussion",
+   "problem": "Each scheme publishes its own brochure layout and terms for every option, so options can't be lined up side by side. The Health Market Inquiry found benefit options were generally not comparable, which makes members unlikely to switch to better value. Its 2018 provisional report counted about 270 plans.",
+   "fix": "CMS sets a one-page, fixed-format summary that every option publishes each year beside its brochure: contributions, savings share, hospital cover and network, day-to-day limits, main co-payments, chronic cover and waiting periods, in the same order and terms. CMS could host them in one place, as Australia does with its required statement for every health policy.",
+   "who": [
+    "CMS",
+    "Schemes",
+    "Administrators"
+   ],
+   "instrument": "CMS circular tied to the annual rule and benefit submission; no change to the Act",
+   "case_for": [
+    "Uses information schemes already submit to CMS each year, so the extra cost is mostly layout.",
+    "Answers the inquiry’s finding on comparability without waiting for the larger standard base package.",
+    "Australia has run a standard statement for every policy for years.",
+    "Saves members, employers and brokers time spent reading brochures."
+   ],
+   "case_against": [
+    "Schemes may say one page cannot show a differentiated design fairly and could mislead if read alone.",
+    "Open schemes that compete on new benefit designs may see a fixed template as limiting.",
+    "CMS would have to check a few hundred sheets at the busiest point of the rules cycle.",
+    "Comparison sites and brokers may see a free official comparison as competition."
+   ],
+   "status_note": "CMS reported in its 2025/26 annual report and 2026/27 plan that it is working with the Department of Health on a standardised benefit package; no summary template had been announced by December 2026.",
+   "impact": {
+    "sized": false,
+    "reason": "The gain is easier switching and less time spent comparing options. No public data measures either."
+   },
+   "confirmed": false,
+   "unconfirmed": [
+    "The current number of registered benefit options was not found in the sources opened."
+   ],
+   "sources": [
+    {
+     "label": "HMI final report (Government Gazette 42861)",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/201911/42861gon1533.pdf",
+     "date": "2019-11"
+    },
+    {
+     "label": "Business Day on HMI provisional report",
+     "url": "https://www.businessday.co.za/bd/national/health/2018-07-05-easier-comparisons-will-boost-medical-scheme-competition-inquiry-finds/",
+     "date": "2018-07-05"
+    },
+    {
+     "label": "Moonstone on HMI final recommendations",
+     "url": "https://moonstone.co.za/?p=25860",
+     "date": "2019-10-03"
+    },
+    {
+     "label": "CMS Annual Report 2025/26",
+     "url": "https://static.pmg.org.za/CMS_2025-26_AR.pdf",
+     "date": "2026"
+    },
+    {
+     "label": "CMS Annual Performance Plan 2026/27",
+     "url": "https://static.pmg.org.za/CMS_2026-27_APP.pdf",
+     "date": "2026"
+    },
+    {
+     "label": "Australia: Private Health Information Statements",
+     "url": "https://privatehealth.gov.au/health_insurance/howitworks/phis_guide.htm",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "id": "electronic-cover-history",
+   "origin": "proposed",
+   "title": "Electronic Cover History",
+   "status": "proposed",
+   "problem": "Late joiner penalties (Regulation 13) and waiting periods (section 29A) depend on how long, and how recently, an applicant had cover. The applicant has to prove it with old membership certificates, or a sworn statement where the scheme no longer exists. Schemes fell from about 131 in 2005 to 70 in 2024, so many old certificates come from schemes that have closed or merged.",
+   "fix": "Each scheme issues a standard electronic certificate of cover, with start and end dates per beneficiary, when cover ends and on request. CMS adds cover dates to its beneficiary registry so a new scheme can confirm prior cover directly, with the member’s consent.",
+   "who": [
+    "CMS",
+    "Schemes",
+    "Administrators"
+   ],
+   "instrument": "CMS circular setting a certificate format; extra fields in the CMS beneficiary registry; no change to the Act",
+   "case_for": [
+    "The rules stay the same; only the proof step changes.",
+    "Regulation 13 already requires a scheme to recalculate a penalty once proof is produced, and a record would make that immediate.",
+    "CMS piloted a beneficiary registry in 2019, and schemes already report late joiners by penalty band each year.",
+    "Fewer penalties set too high for want of paperwork."
+   ],
+   "case_against": [
+    "Privacy: some schemes and a political party opposed the registry in 2017; POPIA consent and security need settling.",
+    "Penalty income may fall when more prior cover is proven.",
+    "Administrators would bear system changes to issue and accept one format.",
+    "Very old records may not exist electronically, so some sworn statements would still be needed."
+   ],
+   "status_note": "No standard electronic certificate had been announced by December 2026; the current scope of the CMS beneficiary registry is unclear.",
+   "impact": {
+    "sized": false,
+    "reason": "CMS holds late joiner counts by penalty band but does not publish them. With those counts, the effect is late joiners whose band would fall, times the band difference, times average contributions."
+   },
+   "confirmed": false,
+   "unconfirmed": [
+    "Where the CMS beneficiary registry stands after its 2019 rollout."
+   ],
+   "sources": [
+    {
+     "label": "Regulation 13 (late joiner penalties)",
+     "url": "https://www.acts.co.za/medical-schemes-act-1998/r1262_13__premium_penalties_for_persons_joining_late_in_life",
+     "date": "1999 (as amended)"
+    },
+    {
+     "label": "Section 29A (waiting periods)",
+     "url": "https://acts.co.za/medical/29a_waiting_periods",
+     "date": "1998 (as amended)"
+    },
+    {
+     "label": "The Citizen: inflated late-joiner fees",
+     "url": "https://www.citizen.co.za/business/medical-schemes-beware-inflated-late-joiner-fees",
+     "date": "2017-04-18"
+    },
+    {
+     "label": "Discovery underwriting protocols 2025",
+     "url": "https://discovery.co.za/wcm/discoverycoza/assets/faz/medical-aid/2025/benefit-information/underwriting-policies-and-protocols-discovery-health-medical-scheme.pdf",
+     "date": "2025"
+    },
+    {
+     "label": "Business Day: CMS revives central member database",
+     "url": "https://www.businessday.co.za/bd/national/health/2019-07-17-medical-schemes-regulator-revives-plan-for-central-database-of-members/",
+     "date": "2019-07-17"
+    },
+    {
+     "label": "FA News: CMS clarifies beneficiary registry",
+     "url": "https://www.fanews.co.za/article/healthcare/6/general/1124/cms-clarifies-facts-re-beneficiary-registry/21626",
+     "date": "2017-01-26"
+    },
+    {
+     "label": "Moonstone: 7 facts reshaping medical schemes (Alexforbes)",
+     "url": "https://www.moonstone.co.za/bigger-older-and-more-concentrated-7-facts-reshaping-medical-schemes/",
+     "date": "2026-06-08"
+    }
+   ]
+  },
+  {
+   "id": "former-member-savings-payout",
+   "origin": "proposed",
+   "title": "Prompt Payout of Leavers’ Savings",
+   "status": "proposed",
+   "problem": "When a member leaves for an option or scheme without a savings account, Regulation 10 says the savings balance is paid out, but sets no deadline. Unclaimed balances eventually prescribe and are written back to the scheme (CMS, 2017), and there is no common standard for tracing leavers or deceased members’ estates before that happens.",
+   "fix": "CMS sets a payout standard for leavers’ savings, for example within 30 to 60 days after final claims settle, and a minimum tracing step before any write-back. Schemes disclose the amount written back each year in a standard note.",
+   "who": [
+    "CMS",
+    "Schemes",
+    "Administrators"
+   ],
+   "instrument": "CMS circular updating Circular 41 of 2006 on unclaimed savings; scheme rules where needed",
+   "case_for": [
+    "Members get money owed to them sooner, with fewer complaints and follow-up queries.",
+    "Builds on an existing CMS circular, so it is guidance rather than new law.",
+    "A standard disclosure would show the size of the issue, which no public source reports today.",
+    "Matches the attention already given to unclaimed retirement fund benefits."
+   ],
+   "case_against": [
+    "Schemes need time to settle late claims and recover debts against the balance, so a short deadline could mean overpayments.",
+    "Written-back balances are income to the risk pool today; tracing and disclosure reduce it and add cost.",
+    "Small balances can cost more to trace than they are worth.",
+    "Since 2017 savings are legally a scheme asset, so some trustees may resist treating them as ring-fenced."
+   ],
+   "status_note": "The CMS 2026/27 plan lists only the 2006 circular on unclaimed savings; no new standard had been announced by December 2026.",
+   "impact": {
+    "sized": false,
+    "reason": "No industry total of written-back savings is published. A line in the CMS annual statutory return would provide it."
+   },
+   "confirmed": false,
+   "unconfirmed": [
+    "The content of CMS Circular 41 of 2006 was not read; only its title.",
+    "Reported refund delays come from individual public reviews, not a systematic measure."
+   ],
+   "sources": [
+    {
+     "label": "Regulation 10 (personal medical savings accounts)",
+     "url": "https://www.acts.co.za/medical-/r1262_10__personal_medical_savings_accounts.php",
+     "date": "1999 (as amended)"
+    },
+    {
+     "label": "CMS Press Release 12 of 2017 (via Moonstone)",
+     "url": "https://www.moonstone.co.za/wp-content/uploads/library/Moonstone Library/MS Industry News/CMS on MSA.pdf",
+     "date": "2017-07-14"
+    },
+    {
+     "label": "CMS Annual Performance Plan 2026/27",
+     "url": "https://static.pmg.org.za/CMS_2026-27_APP.pdf",
+     "date": "2026"
+    },
+    {
+     "label": "Bestmed AFS 2025",
+     "url": "https://www.bestmed.co.za/-/media/project/bestmed/downloads/annual-reports/2025/bestmed-financial-statements-2025.pdf",
+     "date": "2026"
+    },
+    {
+     "label": "Medihelp Annual Report 2024",
+     "url": "https://www.medihelp.co.za/docs/default-source/agm/2025/annual-report-2024-eng.pdf",
+     "date": "2025"
+    },
+    {
+     "label": "IOL: Omnihealth former members' savings",
+     "url": "https://www.iol.co.za/personal-finance/former-omnihealth-members-r33m-savings-in-legal-limbo-996536",
+     "date": "2007-02"
+    }
+   ]
+  },
+  {
+   "id": "standard-clinical-forms",
+   "origin": "proposed",
+   "title": "One Chronic and PMB Application",
+   "status": "proposed",
+   "problem": "Each scheme has its own chronic medicine and PMB application forms, with different layouts and attachments, and some need a handwritten signature. Doctors fill in a different form for the same diagnosis depending on the patient’s scheme, and applications are returned when details don’t match.",
+   "fix": "Schemes agree one core electronic application for chronic registration and PMB treatment (patient details, ICD-10 code, evidence, medicine), with scheme add-ons only where benefits differ. Electronic signatures are accepted and approvals carry across benefit years.",
+   "who": [
+    "Schemes",
+    "Administrators",
+    "BHF",
+    "CMS",
+    "Providers"
+   ],
+   "instrument": "Industry agreement with a CMS guideline; no rule change",
+   "case_for": [
+    "The clinical content is largely the same across schemes, so a common format costs little.",
+    "Saves practice time and resubmissions, and members start chronic cover sooner.",
+    "Diagnosis coding is already standard (the ICD-10 Master Industry Table since 2014).",
+    "Electronic signatures are lawful, which removes a print, sign and scan step."
+   ],
+   "case_against": [
+    "Schemes use their own forms to apply their entry criteria and formularies.",
+    "Administrators have built their own portals and would bear change costs.",
+    "Competing administrators may be slow to agree without a CMS requirement.",
+    "Some schemes keep wet signatures as a fraud control."
+   ],
+   "status_note": "No industry-wide chronic or PMB application was found as at 22 December 2026; schemes publish their own forms for 2026.",
+   "impact": {
+    "sized": false,
+    "reason": "No public figure shows how many applications are returned or how long each takes. Chronic registrations per year times handling time would size it."
+   },
+   "confirmed": false,
+   "unconfirmed": [
+    "No figure was found for the share of chronic or PMB applications returned for missing information."
+   ],
+   "sources": [
+    {
+     "label": "Medihelp chronic medicine application form 2026",
+     "url": "https://www.medihelp.co.za/docs/default-source/about-medihelp-2026/forms/medihelp-chronic-medicine-application-form-2026.pdf",
+     "date": "2026"
+    },
+    {
+     "label": "Platinum Health chronic illness form (June 2025)",
+     "url": "https://www.platinumhealth.co.za/wp-content/uploads/PH-Chronic-Illness-Benefit-Application-Form-June-2025.pdf",
+     "date": "2025-06"
+    },
+    {
+     "label": "Discovery PMB CDL additional cover form 2025",
+     "url": "https://discovery.co.za/wcm/discoverycoza/assets/medical-aid/application-forms/2025/request-for-additional-cover-for-pmb-cdl-conditions-registered-on-the-cib-form.pdf",
+     "date": "2025"
+    },
+    {
+     "label": "SAMA: ICD-10 coding requirements",
+     "url": "https://samedical.org/private-health/icd_10",
+     "date": "n.d."
+    },
+    {
+     "label": "Healthbridge: claim rejections",
+     "url": "https://healthbridge.co.za/?p=14808",
+     "date": "2026-06-26"
+    },
+    {
+     "label": "News24 op-ed: pre-authorisation hassle factor",
+     "url": "https://www.news24.com/news24/Opinions/Columnists/GuestColumn/opinion-brenda-kubheka-medical-aid-members-strangled-by-pre-authorisation-hassle-factor-20221024",
+     "date": "2022-10-24"
+    }
+   ]
+  },
+  {
+   "id": "pmb-review-timetable",
+   "origin": "proposed",
+   "title": "Published PMB Review Timetable",
+   "status": "in_progress",
+   "problem": "The PMB regulations say the PMBs must be reviewed at least every two years. The last significant revision was in 2003, apart from adding Covid-19 in 2020, and the current review has run for close to a decade with no published end date. Schemes, actuaries and providers can’t plan for changes to benefits that drive much of scheme spending.",
+   "fix": "The Department of Health and CMS publish a dated timetable for the review, with phases (such as the primary health care package first), consultation windows and a short cycle for clear-cut updates, and report progress against it in the CMS annual report.",
+   "who": [
+    "NDoH",
+    "CMS"
+   ],
+   "instrument": "A published work plan; later changes to the PMB list follow the usual regulation process",
+   "case_for": [
+    "Meets an existing legal duty rather than creating a new one.",
+    "Gives schemes and actuaries a basis for pricing and benefit design, and providers notice of changes.",
+    "Low cost: a planning document, not a policy decision.",
+    "Both the regulator and funders call the review a priority."
+   ],
+   "case_against": [
+    "The Department of Health and CMS may not want to commit to dates while the review is tied to NHI and the primary health care package.",
+    "Provider and patient groups may worry a short update cycle could narrow PMB cover bit by bit.",
+    "Missed dates would draw criticism."
+   ],
+   "status_note": "CMS reports the review as ongoing and focused on the primary health care package, with no completion date in its 2025/26 annual report or 2026/27 plan.",
+   "impact": {
+    "sized": false,
+    "reason": "A timetable has no direct rand effect. The review it schedules could be sized from the PMB share of risk claims under scenarios."
+   },
+   "confirmed": false,
+   "unconfirmed": [
+    "The 2003 date for the last significant revision comes from BHF as reported, not from the regulations."
+   ],
+   "sources": [
+    {
+     "label": "Regulations Annexure A introduction",
+     "url": "https://www.acts.co.za/medical/r1262_annexure_a_introduction.php",
+     "date": "1999 (as amended)"
+    },
+    {
+     "label": "Moonstone: BHF criticises CMS on PMBs",
+     "url": "https://www.moonstone.co.za/bhf-criticises-cms-for-not-updating-pmbs-and-lack-of-movement-on-low-cost-benefits/",
+     "date": "2022-05-26"
+    },
+    {
+     "label": "Spotlight op-ed by BHF MD",
+     "url": "https://www.spotlightnsp.co.za/2026/07/31/reforming-prescribed-minimum-benefits-is-the-first-step-to-affordable-medical-cover/",
+     "date": "2026-07-31"
+    },
+    {
+     "label": "CMS Annual Report 2025/26",
+     "url": "https://static.pmg.org.za/CMS_2025-26_AR.pdf",
+     "date": "2026"
+    },
+    {
+     "label": "CMS Annual Performance Plan 2026/27",
+     "url": "https://static.pmg.org.za/CMS_2026-27_APP.pdf",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "id": "common-audit-recovery-code",
+   "origin": "proposed",
+   "title": "One Audit and Recovery Process",
+   "status": "in_progress",
+   "problem": "Each scheme and administrator runs its own process for auditing providers and recovering money under section 59(3). The Section 59 Investigation Panel (final report April 2025) found unfair procedures and racial disparities in investigations between 2012 and 2019. Disputes over process lead to complaints and court cases that cost schemes and providers.",
+   "fix": "CMS completes and gazettes one code for all schemes, covering early warning to providers, response times, evidence standards, proportionate recovery and independent facilitation, as started in Circular 10 of 2026. It changes the process only, not what counts as fraud.",
+   "who": [
+    "CMS",
+    "Schemes",
+    "Administrators",
+    "Providers"
+   ],
+   "instrument": "CMS Circular 10 of 2026 now; a Universal Code of Conduct to be gazetted after consultation",
+   "case_for": [
+    "One process means fewer disputes over procedure, so justified recoveries face less challenge.",
+    "Early warnings let providers correct billing before large amounts build up.",
+    "Follows a formal inquiry the regulator commissioned.",
+    "Clear rules on data requests and timelines reduce work for practices."
+   ],
+   "case_against": [
+    "BHF and Discovery Health disputed the panel’s method and warn that limits could weaken anti-fraud work.",
+    "Shorter recovery windows or proportionality tests could reduce amounts recovered.",
+    "Gazetting needs consultation and may be challenged in court, so it is slower than a circular.",
+    "Administrators would need to change systems and selection methods."
+   ],
+   "status_note": "CMS issued Circular 10 of 2026 on 17 March 2026 as an interim step and is drafting the Universal Code of Conduct for consultation.",
+   "impact": {
+    "sized": false,
+    "reason": "A process change is not expected to save money by itself. Recoveries, complaints and legal costs before and after the code would show its effect."
+   },
+   "confirmed": false,
+   "unconfirmed": [
+    "The final content of the Universal Code of Conduct is not yet published."
+   ],
+   "sources": [
+    {
+     "label": "Moonstone: CMS moves to rein in fraud investigations",
+     "url": "https://www.moonstone.co.za/cms-moves-to-rein-in-how-medical-schemes-investigate-fraud/",
+     "date": "2026-03"
+    },
+    {
+     "label": "Moonstone: panel upholds racial bias findings",
+     "url": "https://www.moonstone.co.za/panel-upholds-findings-of-racial-bias-in-medical-scheme-fraud-investigations/",
+     "date": "2025-07-10"
+    },
+    {
+     "label": "CMS Annual Performance Plan 2026/27",
+     "url": "https://static.pmg.org.za/CMS_2026-27_APP.pdf",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "id": "digital-default-communication",
+   "origin": "proposed",
+   "title": "Digital by Default for Members",
+   "status": "in_progress",
+   "problem": "Some schemes still print and post statements, notices and AGM packs, and some forms need a posted signature. Others have moved on their own: Medshield stopped printed statements from 30 June 2025. With no common rule on when electronic delivery is enough, the cost and delay of paper varies by scheme.",
+   "fix": "CMS guidance that electronic delivery (email, app or portal) meets member communication duties by default, with paper on request for members who need it, and that online AGM attendance and voting are acceptable where scheme rules allow.",
+   "who": [
+    "CMS",
+    "Schemes",
+    "Administrators"
+   ],
+   "instrument": "CMS guidance circular; scheme rule amendments where rules require post",
+   "case_for": [
+    "Several schemes already do this, so it sets a common standard rather than a new idea.",
+    "Cuts printing and postage and speeds up delivery.",
+    "CMS moved its own AGM reporting to a paperless process in 2020 (Circular 23 of 2020)."
+   ],
+   "case_against": [
+    "Members without reliable internet access, often older members, could miss notices unless paper stays easy to request.",
+    "Online AGMs may change member participation, which trustees and members may question.",
+    "Savings are small for schemes that have already moved."
+   ],
+   "status_note": "Individual schemes are moving to digital delivery, but no industry-wide CMS guidance was found as at 22 December 2026.",
+   "impact": {
+    "sized": false,
+    "reason": "Printing and postage are not split out in scheme accounts, and the share of members still on paper is unknown."
+   },
+   "confirmed": false,
+   "unconfirmed": [
+    "Whether scheme rules commonly require posted notices was not checked."
+   ],
+   "sources": [
+    {
+     "label": "Medshield: digital member statements",
+     "url": "https://medshield.co.za/wp-content/uploads/2025/06/Digital-member-statements.Broker.pdf",
+     "date": "2025-06-03"
+    },
+    {
+     "label": "CMS Circular 23 of 2020",
+     "url": "https://medicalschemes.com/files/Circulars/Circular23Of2020.pdf",
+     "date": "2020-03-18"
+    }
+   ]
+  }
+ ],
+ "review_log": [
+  {
+   "date": "2026-12-22",
+   "change": "Page created with 10 items: 3 from the site owner (brokers, VAT, data sharing) and 7 proposed after research."
+  }
+ ],
+ "file": "ScheMetric_Easy_Wins.xlsx",
+ "broker_series": [
+  {
+   "year": 2018,
+   "broker": 2244096000,
+   "gci": 192275342000
+  },
+  {
+   "year": 2019,
+   "broker": 2450220000,
+   "gci": 205827897000
+  },
+  {
+   "year": 2020,
+   "broker": 2539205000,
+   "gci": 219426913000
+  },
+  {
+   "year": 2021,
+   "broker": 2521529000,
+   "gci": 225646103000
+  },
+  {
+   "year": 2022,
+   "broker": 2745742000,
+   "gci": 232488007000
+  },
+  {
+   "year": 2024,
+   "broker": 2970000000.0,
+   "gci": null
+  }
+ ]
+}
