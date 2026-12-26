@@ -1,0 +1,549 @@
+{
+ "edition": "2026",
+ "updated": "2026-12-16",
+ "highlights": [
+  "NHI Act survives its procedural challenges in the Constitutional Court; no start date yet.",
+  "Large schemes set 2027 increases of 7.5% to 8.9%, about double the CMS's 3.8% CPI anchor.",
+  "Medicine prices rose twice, 1.47% in January and 2.88% in October.",
+  "Bonitas left Medscheme after 43 years; Sanlam wrote AfroCentric down to nil.",
+  "PMB review reopened and tariff negotiation rules are expected in early 2027."
+ ],
+ "items": [
+  {
+   "id": "n001",
+   "month": "2026-11",
+   "category": "regulator",
+   "sector": "both",
+   "materiality": "major",
+   "title": "Constitutional Court dismisses procedural challenges to the NHI Act",
+   "summary": "The Court dismissed the Board of Healthcare Funders' public-participation challenge unanimously and the Western Cape's NCOP-consultation challenge 6 to 5.",
+   "impact": "Removes the procedural route to striking down the Act. The BHF's High Court review of the President's assent and other challenges remain, and no commencement date is set, so near-term scheme impact is still small.",
+   "sources": [
+    {
+     "label": "BusinessTech",
+     "url": "https://businesstech.co.za/news/government/886497/constitutional-court-dismisses-challenges-to-the-nhi/"
+    },
+    {
+     "label": "Cape Times",
+     "url": "https://iol.co.za/capetimes/news/2026-11-29-nhi-clears-constitutional-court-hurdle-but-implementation-remains-uncertain/"
+    }
+   ]
+  },
+  {
+   "id": "n002",
+   "month": "2026-11",
+   "category": "regulator",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Competition Commission reviews pharmacy concentration",
+   "summary": "An impact assessment found Clicks and Dis-Chem held 48.3% of dispensary income in 2025. No remedies were imposed.",
+   "impact": "It flags medical scheme and franchise partnership deals for closer scrutiny, which could touch designated pharmacy networks.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/?p=62771"
+    }
+   ]
+  },
+  {
+   "id": "n003",
+   "month": "2026-10",
+   "category": "regulator",
+   "sector": "private",
+   "materiality": "major",
+   "title": "CMS publishes PMB review discussion paper",
+   "summary": "The CMS released a discussion paper after requesting 2023 to 2025 claims data. The BHF had called in July for a PMB redesign allowing cheaper options.",
+   "impact": "PMB reform is the main lever for affordable options, but only the Minister can change the regulations and the CMS opposes cuts. The current PMB framework stays in force.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/will-cutting-minimum-medical-benefits-really-make-cover-cheaper/"
+    }
+   ]
+  },
+  {
+   "id": "n004",
+   "month": "2026-09",
+   "category": "regulator",
+   "sector": "private",
+   "materiality": "major",
+   "title": "CMS sets 2027 contribution guidance at a 3.8% CPI anchor",
+   "summary": "Circular 20 of 2026 (31 July) set the 2027 submission rules. The anchor was reported as 3.8% CPI plus an undefined utilisation allowance.",
+   "impact": "The BHF estimated 5.8% to 7.3% all in. Large schemes then filed 7.5% to 8.9%, so the gap between the anchor and actual increases stays wide.",
+   "sources": [
+    {
+     "label": "CMS Circular 20 of 2026",
+     "url": "https://www.medicalschemes.co.za/latest-publication/circular-20-of-2026-guidance-on-contribution-increases-and-benefit-changes-for-2027/"
+    },
+    {
+     "label": "Business News SA",
+     "url": "https://businessnewssouthafrica.co.za/regulatory-policy/cms-sets-3-8-anchor-for-2027-medical-aid-contributions-bhf-warns-hikes-could-top-7/"
+    }
+   ]
+  },
+  {
+   "id": "n005",
+   "month": "2026-07",
+   "category": "regulator",
+   "sector": "private",
+   "materiality": "major",
+   "title": "CMS refuses GEMS request to cut its 2026 increase",
+   "summary": "GEMS asked to reduce its 2026 increase from 9.5% to 7.5%. The Registrar refused because GEMS's solvency is below the 25% statutory minimum.",
+   "impact": "Shows the Registrar will hold solvency above affordability, which matters for any scheme near 25%.",
+   "sources": [
+    {
+     "label": "The Citizen",
+     "url": "https://www.citizen.co.za/business/medical-schemes-regulator-upholds-gems-9-5-contribution-increase/"
+    }
+   ]
+  },
+  {
+   "id": "n006",
+   "month": "2026-06",
+   "category": "regulator",
+   "sector": "public",
+   "materiality": "minor",
+   "title": "Bill to make PARMED voluntary goes before the Health Committee",
+   "summary": "The Portfolio Committee on Health was briefed on a private member's bill to make Parliament's medical scheme voluntary. A desirability vote comes first.",
+   "impact": "Small on its own, but a live amendment to scheme law this year.",
+   "sources": [
+    {
+     "label": "Parliament",
+     "url": "https://www.parliament.gov.za/press-releases/media-statement-committee-health-briefed-submissions-provincial-medical-aid-scheme-amendment-bill"
+    }
+   ]
+  },
+  {
+   "id": "n007",
+   "month": "2026-03",
+   "category": "regulator",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Health Committee criticises slow Health Market Inquiry progress",
+   "summary": "The Committee said the CMS offered hopes and intentions rather than action, and asked for a legislative roadmap.",
+   "impact": "Risk equalisation and a base benefit package still need Medical Schemes Act changes, so there is no timeline yet.",
+   "sources": [
+    {
+     "label": "Polity",
+     "url": "https://polity.org.za/article/health-committee-disappointed-with-delays-in-implementing-health-market-inquiry-report-recommendations-2026-03-27"
+    }
+   ]
+  },
+  {
+   "id": "n008",
+   "month": "2026-02",
+   "category": "regulator",
+   "sector": "public",
+   "materiality": "minor",
+   "title": "Budget 2026 adds R26bn for HIV programmes after US cuts",
+   "summary": "Provinces received R26bn for HIV programmes and R21.3bn went to doctors' pay and shortfalls. No change to medical tax credits was reported.",
+   "impact": "Public sector pressure grows. The tax credit, which NHI funding plans may target, is unchanged for now.",
+   "sources": [
+    {
+     "label": "IOL",
+     "url": "https://iol.co.za/news/south-africa/2026-02-25-budget-2026-r26bn-boost-for-countrys-hivaids-programme-research-funding-after-us-cuts/"
+    }
+   ]
+  },
+  {
+   "id": "n009",
+   "month": "2026-12",
+   "category": "schemes",
+   "sector": "public",
+   "materiality": "major",
+   "title": "GEMS sets a 7.5% increase for 2027",
+   "summary": "The CMS approved a 7.5% weighted increase. NAPTOSA and the PSA object to benefit cuts and an unconfirmed 4.2% employer subsidy assumption.",
+   "impact": "Lower than peers, but GEMS's solvency is below 25%, so benefit trims carry the load. Union pushback could reopen it.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/gems-sets-7-5-contribution-increase-amid-union-tensions/"
+    }
+   ]
+  },
+  {
+   "id": "n010",
+   "month": "2026-10",
+   "category": "schemes",
+   "sector": "private",
+   "materiality": "major",
+   "title": "Discovery Health Medical Scheme sets 7.4% to 8.9% for 2027",
+   "summary": "The average is 8.2%, from 1 January. A new Active Core network hospital plan starts from R1,700 per principal member.",
+   "impact": "The increase is back to a January start after 2026's deferral. Active Core targets young, price-sensitive lives that open schemes are losing.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/discovery-healths-2027-plans-8-2-average-increase-and-a-new-option/"
+    }
+   ]
+  },
+  {
+   "id": "n011",
+   "month": "2026-10",
+   "category": "schemes",
+   "sector": "private",
+   "materiality": "major",
+   "title": "Bonitas, Momentum and Medshield set 2027 increases",
+   "summary": "Bonitas set 8.7% on average, up to 11.5% on BonCap, and moves Standard to a hospital network. Momentum and Medshield each set 7.9%. Medshield raises the child dependant age to 24 and signed a Sanlam distribution deal.",
+   "impact": "More networks on mid-tier options shift risk to members who go out of network. The dependant age change adds a little cost but helps retain young lives.",
+   "sources": [
+    {
+     "label": "Bonitas, Moonstone",
+     "url": "https://www.moonstone.co.za/bonitas-raises-contributions-by-8-7-as-new-service-model-takes-shape/"
+    },
+    {
+     "label": "Momentum, Moonstone",
+     "url": "https://www.moonstone.co.za/?p=61921"
+    },
+    {
+     "label": "Medshield, BusinessTech",
+     "url": "https://businesstech.co.za/news/business/877619/medical-aid-price-increases-and-plan-changes-for-medshield-in-2027/"
+    }
+   ]
+  },
+  {
+   "id": "n012",
+   "month": "2026-10",
+   "category": "schemes",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Sizwe Hosmed reports about 40% solvency under curatorship",
+   "summary": "Solvency was about 40% at end-August with R440m of reserves. It set 7.5% to 8.5% for 2027. Curatorship is expected to end around September 2027.",
+   "impact": "A turnaround from its 2025 collapse, though still under curatorship.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/?p=62018"
+    }
+   ]
+  },
+  {
+   "id": "n013",
+   "month": "2026-06",
+   "category": "schemes",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Discovery Health Medical Scheme's 2025 results",
+   "summary": "A R7.17bn surplus before mutualisation and 32.6% solvency, but beneficiaries fell 0.37% to 2.73 million.",
+   "impact": "Strong reserves, but the shrinking base points to affordability limits in open schemes.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/?p=60740"
+    }
+   ]
+  },
+  {
+   "id": "n014",
+   "month": "2026-04",
+   "category": "schemes",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Discovery Health Medical Scheme's deferred 2026 increase takes effect",
+   "summary": "The 7.2% weighted increase took effect on 1 April after a three-month deferral, saving members about R1.5bn.",
+   "impact": "Deferral is a way to use surplus without lowering the base rate. Others may copy it.",
+   "sources": [
+    {
+     "label": "FAnews",
+     "url": "https://www.fanews.co.za/article/healthcare/6/medical-schemes/1078/discovery-health-medical-scheme-defers-2026-contribution-increases-to-april-and-unveils-new-plans-for-young-families-plus-richer-day-to-day-benefits/42564"
+    }
+   ]
+  },
+  {
+   "id": "n015",
+   "month": "2026-02",
+   "category": "schemes",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Court blocks former Sizwe Hosmed board's return",
+   "summary": "The High Court rejected the former board's bid and replaced the curator with Ian Fleming.",
+   "impact": "Confirms the CMS's power to keep a failing scheme under curatorship.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/sizwe-hosmed-high-court-blocks-board-comeback-new-curator-installed/"
+    }
+   ]
+  },
+  {
+   "id": "n016",
+   "month": "2026-09",
+   "category": "administrators",
+   "sector": "private",
+   "materiality": "major",
+   "title": "Sanlam writes its AfroCentric stake down to nil",
+   "summary": "Sanlam wrote its 60% AfroCentric stake down to nil after the Bonitas loss but ruled out selling. AfroCentric is cutting costs.",
+   "impact": "Medscheme lost its largest client and is now a smaller administrator. Expect it to bid hard for other schemes' tenders.",
+   "sources": [
+    {
+     "label": "Business Day",
+     "url": "https://www.businessday.co.za/companies/2026-09-18-sanlam-sees-value-in-afrocentric-stake-despite-bonitas-blow/"
+    }
+   ]
+  },
+  {
+   "id": "n017",
+   "month": "2026-09",
+   "category": "administrators",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Discovery Health profit up 9%",
+   "summary": "Discovery's results for the year to June 2026 showed Discovery Health normalised profit up 9%.",
+   "impact": "Discovery Health stays the dominant administrator, with steady earnings.",
+   "sources": [
+    {
+     "label": "BusinessTech",
+     "url": "https://businesstech.co.za/news/banking/873529/discovery-earnings-shoot-up-as-discovery-bank-swings-into-profit/"
+    }
+   ]
+  },
+  {
+   "id": "n018",
+   "month": "2026-09",
+   "category": "administrators",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Sizwe Hosmed moves to self-administration",
+   "summary": "The scheme began running its own administration from 1 September while still under curatorship.",
+   "impact": "Self-administration is rare among open schemes. Its costs and service levels are worth watching.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/?p=62018"
+    }
+   ]
+  },
+  {
+   "id": "n019",
+   "month": "2026-06",
+   "category": "administrators",
+   "sector": "private",
+   "materiality": "major",
+   "title": "Bonitas moves from Medscheme to Momentum Health and PHA",
+   "summary": "The switch on 1 June ended a 43-year relationship. Bonitas blamed Medscheme for over 10,000 open matters, which Medscheme denied. The CMS opened an inquiry and expanded its tender investigation, and Medscheme withdrew its litigation.",
+   "impact": "Shows the service risk when a large scheme switches administrator without a joint wind-down. The CMS investigation outcome is still pending.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/?p=60982"
+    },
+    {
+     "label": "Business Day",
+     "url": "https://www.businessday.co.za/news/health/2026-06-05-bonitas-blames-medscheme-for-medical-scheme-backlog/"
+    }
+   ]
+  },
+  {
+   "id": "n020",
+   "month": "2026-05",
+   "category": "administrators",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Medscheme takes over Sisonke Health Medical Scheme",
+   "summary": "Medscheme took over administration and managed care for about 30,000 mining members on 1 May.",
+   "impact": "A small win against the Bonitas loss.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/?p=59927"
+    }
+   ]
+  },
+  {
+   "id": "n021",
+   "month": "2026-02",
+   "category": "administrators",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Medscheme seeks to interdict Bonitas tender outcomes",
+   "summary": "Medscheme alleged conflicts of interest in Bonitas's tenders. The case was removed from the roll in March and never heard on its merits.",
+   "impact": "The allegations are untested in court. Bonitas says the process was lawful.",
+   "sources": [
+    {
+     "label": "Citywire",
+     "url": "https://citywire.com/za/news/bonitas-tender-process-compromised-medscheme/a2484142"
+    }
+   ]
+  },
+  {
+   "id": "n022",
+   "month": "2026-10",
+   "category": "pharma",
+   "sector": "private",
+   "materiality": "major",
+   "title": "Second SEP adjustment of 2.88% takes effect",
+   "summary": "Medicine prices rose 2.88% from 1 October, citing domestic and geopolitical cost pressure.",
+   "impact": "The Health Funders Association put the unbudgeted cost to schemes at about R1bn in 2027. Discovery Health Medical Scheme estimates over R300m for 2027 and about R90m for the last quarter of 2026.",
+   "sources": [
+    {
+     "label": "gov.za",
+     "url": "https://www.gov.za/news/media-statements/health-implements-second-single-exit-price-adjustment-2026-30-sep-2026"
+    },
+    {
+     "label": "Business Day",
+     "url": "https://www.businessday.co.za/news/health/2026-10-16-medicine-price-hike-hits-medical-schemes-with-r1bn-bill/"
+    }
+   ]
+  },
+  {
+   "id": "n023",
+   "month": "2026-09",
+   "category": "pharma",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Pharmisa warns of medicine shortages",
+   "summary": "Pharmisa told MPs the sector is in crisis, with some input costs up 30% to 40% since March and 2,500 local manufacturing jobs lost in 18 months.",
+   "impact": "Shortages push members to substitutes or non-formulary items. Watch for a further SEP request in 2027.",
+   "sources": [
+    {
+     "label": "TimesLIVE",
+     "url": "https://www.timeslive.co.za/news/business/2026-09-24-medicine-prices-rise-288-as-industry-warns-of-shortages/"
+    }
+   ]
+  },
+  {
+   "id": "n024",
+   "month": "2026-04",
+   "category": "pharma",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Drugmakers demand SEP method and a top-up",
+   "summary": "The Pharmaceutical Task Group asked for the pricing committee's method and 1.73 percentage points more, taking 2026 to 3.2%. It threatened legal action.",
+   "impact": "This pressure led to the October top-up.",
+   "sources": [
+    {
+     "label": "Business Day",
+     "url": "https://www.businessday.co.za/news/health/2026-04-08-drugmakers-press-health-department-over-controversial-price-cap/"
+    }
+   ]
+  },
+  {
+   "id": "n025",
+   "month": "2026-01",
+   "category": "pharma",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Annual SEP adjustment set at 1.47%",
+   "summary": "The 2026 increase was 1.47%, against 5.25% in 2025 and CPI of 3.6%.",
+   "impact": "Low medicine inflation helped scheme claims early in the year, before the October increase.",
+   "sources": [
+    {
+     "label": "TimesLIVE",
+     "url": "https://www.timeslive.co.za/news/business/2026-09-24-medicine-prices-rise-288-as-industry-warns-of-shortages/"
+    }
+   ]
+  },
+  {
+   "id": "n026",
+   "month": "2026-12",
+   "category": "providers",
+   "sector": "private",
+   "materiality": "major",
+   "title": "Draft tariff negotiation regulations expected in early 2027",
+   "summary": "The CMS expects draft regulations in the first quarter of 2027, with a Competition Act block exemption for collective bargaining.",
+   "impact": "A multilateral tariff forum could cap scheme rates. This is one of the Health Market Inquiry's core fixes.",
+   "sources": [
+    {
+     "label": "Business Day",
+     "url": "https://businessday.co.za/news/health/2026-12-11-medical-schemes-regulator-expects-new-tariff-negotiating-proposals-to-be-flighted-in-2027"
+    }
+   ]
+  },
+  {
+   "id": "n027",
+   "month": "2026-11",
+   "category": "providers",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Netcare lifts adjusted HEPS 17.1%",
+   "summary": "Results to September showed adjusted HEPS up 17.1% on revenue up 4.2%. CEO Richard Friedland leaves at end-December, and Melanie Da Costa takes over on 1 January 2027.",
+   "impact": "Earnings come from margins and buybacks more than volume, so tariff pressure on schemes continues.",
+   "sources": [
+    {
+     "label": "EWN",
+     "url": "https://www.ewn.co.za/netcare-lifts-earnings-17-as-digital-investment-delivers-financial-returns/"
+    }
+   ]
+  },
+  {
+   "id": "n028",
+   "month": "2026-11",
+   "category": "providers",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Life Healthcare reports flat patient days",
+   "summary": "Results to September showed revenue up 1.7%, paid patient days up 0.3% and occupancy of 69.6%.",
+   "impact": "Flat admissions suggest scheme membership and benefit design are capping hospital use.",
+   "sources": [
+    {
+     "label": "EWN",
+     "url": "https://www.ewn.co.za/muted-growth-for-life-healthcare-but-h2-recovery-boosts-annual-results"
+    }
+   ]
+  },
+  {
+   "id": "n029",
+   "month": "2026-05",
+   "category": "providers",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Hospital groups grow earnings ahead of volumes",
+   "summary": "Life's acute tariffs rose 3.3% and its mental health, renal and diagnostics revenue grew 13.7%. Benefit changes at Sizwe Hosmed and GEMS made volumes volatile.",
+   "impact": "Growth is shifting to complementary services, a claims line worth watching.",
+   "sources": [
+    {
+     "label": "Daily Maverick",
+     "url": "https://www.dailymaverick.co.za/article/2026-05-28-private-hospital-groups-squeeze-earnings-from-meagre-patient-growth/"
+    }
+   ]
+  },
+  {
+   "id": "n030",
+   "month": "2026-12",
+   "category": "members",
+   "sector": "private",
+   "materiality": "major",
+   "title": "CMS industry report: R49.2bn paid out of pocket in 2025",
+   "summary": "9.2 million beneficiaries in 70 schemes, up about 46,000, all from restricted schemes. Out-of-pocket spending rose 6.3% to R49.2bn, of which R25.4bn was paid directly.",
+   "impact": "Open schemes are shrinking and members carry more cost themselves, which strengthens the case for low-cost options.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/members-paid-r25-4bn-directly-for-healthcare-in-2025-as-out-of-pocket-costs-climb/"
+    }
+   ]
+  },
+  {
+   "id": "n031",
+   "month": "2026-10",
+   "category": "members",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Complaints against schemes rise 24.6%",
+   "summary": "The CMS annual report showed 2,413 complaints against schemes in 2025/26. Complaints against administrators rose from 7 to 19.",
+   "impact": "Rising disputes on PMBs, waiting periods and late-joiner penalties.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/complaints-against-medical-schemes-rise-by-24-6/"
+    }
+   ]
+  },
+  {
+   "id": "n032",
+   "month": "2026-06",
+   "category": "members",
+   "sector": "private",
+   "materiality": "minor",
+   "title": "Bonitas members report disruption after administrator switch",
+   "summary": "Over 14,000 open authorisations were handed over around 1 June.",
+   "impact": "Short-term service risk for the second-largest open scheme.",
+   "sources": [
+    {
+     "label": "Business Day",
+     "url": "https://www.businessday.co.za/news/health/2026-06-05-bonitas-blames-medscheme-for-medical-scheme-backlog/"
+    }
+   ]
+  }
+ ]
+}
