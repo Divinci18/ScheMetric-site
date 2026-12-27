@@ -1,0 +1,91 @@
+{
+  "checked": "2026-12-26",
+  "note": "Recent amalgamations and proposals for the Amalgamation Explorer. Update an item's status, date, said and points when it changes, and set checked to the day the sources were last looked at. Figures are not kept here: the page works them out from scheme_metrics.json. codes: the scheme that carries on (or would) first. paper and after: the last year both reported, and the first year the joined scheme reported.",
+  "items": [
+    {
+      "id": "momentum-suremed", "title": "Momentum & Suremed", "codes": ["MOMENTUM", "SUREMED"], "status": "proposed", "date": "2026-10-21", "planned": "2027-01-01",
+      "said": "The plan was open for comment until 15 December 2026. We found no decision by the day this was last checked.",
+      "points": [
+        "Suremed would join Momentum Medical Scheme, which would carry on, from 1 January 2027. That depends on a vote by Suremed\u2019s members and the regulator\u2019s approval.",
+        "The plan says Suremed has lost members in most of the past five years and has an older profile than Momentum, and that a larger pool would give its members more stability. Momentum would gain members and slightly higher reserves for each member.",
+        "Suremed members who don\u2019t choose a Momentum option would move to one set out in the plan, with no new application form.",
+        "The schemes\u2019 own plan puts combined solvency at 31.0% for December 2025, which matches this tool.",
+        "Suremed had proposed joining CompCare before, in October 2023 and again in May 2024. That did not happen, and we found no public reason."
+      ],
+      "sources": [
+        { "label": "CMS Circular 29 of 2026", "date": "2026-10-21", "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31397/circular-29-of-2026.pdf" },
+        { "label": "The schemes\u2019 plan (exposition), October 2026", "date": "2026-10-22", "url": "https://www.suremedhealth.co.za/wp-content/uploads/2026/10/MMS-Suremed-amalgamation-exposition-signed-by-MMS-and-Suremed_compressed.pdf" },
+        { "label": "Suremed on the CompCare proposal", "date": "2023-10-30", "url": "https://www.suremedhealth.co.za/wp-content/uploads/2023/11/2023.10.30-Suremed-Merger-FAQ.pdf" },
+        { "label": "CMS Circular 23 of 2024, on the CompCare proposal", "date": "2024-05-10", "url": "https://www.medicalschemes.co.za/download/3728/2024-circulars-archive/28800/circular23of2024.pdf" }
+      ]
+    },
+    {
+      "id": "fedhealth-medshield", "title": "Fedhealth & Medshield", "codes": ["FEDHEALTH", "MEDSHIELD"], "status": "called_off", "date": "2025-11-10",
+      "said": "The two schemes ended their talks by mutual agreement and carry on separately.",
+      "points": [
+        "Fedhealth would have taken over Medshield through an amalgamation. On 22 August 2025 the Competition Commission recommended approval, on condition that no employees were retrenched for two years.",
+        "On 10 November 2025 the schemes announced together that the talks were over. Each board had its own actuarial review done, and they concluded that joining would not be in members\u2019 interests.",
+        "Medshield told its 2026 annual general meeting that it looked again after the other scheme announced much higher increases for 2026. The plan had not reached the regulator\u2019s approval or a members\u2019 vote.",
+        "The CMS retracted the plan\u2019s documents on 13 November 2025."
+      ],
+      "sources": [
+        { "label": "Joint announcement by Fedhealth and Medshield", "date": "2025-11-10", "url": "https://news.medshield.media/strategic-update-proposed-amalgamation-of-fedhealth-and-medshield" },
+        { "label": "Medshield, questions from its 2026 annual general meeting", "date": "2026-09-09", "url": "https://medshield.co.za/wp-content/uploads/2026/09/Medshield-57th-AGM-QA-updated.pdf" },
+        { "label": "Moonstone on the Competition Commission", "date": "2025-08-25", "url": "https://www.moonstone.co.za/competition-commission-backs-fedhealth-medshield-merger/" },
+        { "label": "CMS Circular 39 of 2025", "date": "2025-11-13", "url": "https://www.medicalschemes.co.za/download/3770/2025-circulars-archive/30497/circular-39-of-2025.pdf" }
+      ]
+    },
+    {
+      "id": "sisonke-lonmin", "title": "Sisonke & Lonmin", "codes": ["SISONKE", "LONMIN"], "status": "completed", "date": "2025-04-01", "paper": 2024, "after": 2025,
+      "said": "Lonmin Medical Scheme joined Sisonke Health on 1 April 2025, and Sisonke carried on.",
+      "points": [
+        "Both were restricted schemes for mining employees. They first proposed joining in 2021.",
+        "The Appeals Board set aside the regulator\u2019s first decision in October 2024. The Registrar then confirmed the amalgamation from 1 April 2025.",
+        "Lonmin joined part-way through 2025, so that year holds only part of its contributions but all of its reserves. That can make solvency look higher than in a full year."
+      ],
+      "sources": [
+        { "label": "CMS Circular 8 of 2025", "date": "2025-03-27", "url": "https://www.medicalschemes.co.za/latest-publication/circular-8-of-2025-confirmation-of-the-amalgamation-between-sisonke-health-and-lonmin-medical-schemes/" },
+        { "label": "Moonstone on Sisonke", "date": "2026-04-23", "url": "https://www.moonstone.co.za/medscheme-secures-sisonke-administration-mandate/" }
+      ]
+    },
+    {
+      "id": "bonitas-nedgroup", "title": "Bonitas & Nedgroup", "codes": ["BONITAS", "NEDGROUP"], "status": "completed", "date": "2022-01-01", "paper": 2021, "after": 2022,
+      "said": "Nedgroup Medical Aid Scheme\u2019s members moved to Bonitas from January 2022, and Bonitas carried on.",
+      "points": [
+        "Nedgroup was a closed scheme for employees and retirees of Nedbank and Old Mutual Insure, with over 47 000 beneficiaries.",
+        "Members of both schemes voted in favour, and the Competition Tribunal approved it without conditions, as reported on 18 November 2021.",
+        "Nedgroup\u2019s board said it acted on feasibility studies by an independent actuary."
+      ],
+      "sources": [
+        { "label": "BusinessTech", "date": "2021-11-18", "url": "https://businesstech.co.za/news/business/539122/nedgroup-medical-aid-scheme-merger-with-bonitas-approved/" },
+        { "label": "Business Report", "date": "2021-12-01", "url": "https://businessreport.co.za/personal-finance/medical-cover/2021-12-01-small-medical-schemes-merge-with-larger-ones-as-industry-consolidates" }
+      ]
+    },
+    {
+      "id": "sizwe-hosmed", "title": "Sizwe & Hosmed", "codes": ["SIZWEHOSMED", "HOSMED"], "status": "completed", "date": "2021-09-28", "when": "Approved", "paper": 2020, "after": 2021,
+      "said": "Approval was announced on 28 September 2021. The two became Sizwe Hosmed Medical Scheme.",
+      "points": [
+        "The regulator had ordered the schemes to suspend the plan in June 2020, and approval came more than a year later.",
+        "They joined part-way through 2021, so that year may hold only part of Hosmed\u2019s contributions but all of its reserves. That can make solvency look higher than in a full year.",
+        "In September 2025 the High Court placed Sizwe Hosmed under provisional curatorship. It has stayed registered, and its own page has its latest figures."
+      ],
+      "sources": [
+        { "label": "IOL Business Report", "date": "2021-09-29", "url": "https://iol.co.za/business-report/economy/2021-09-29-sizwe-hosmed-get-green-light-to-merge-creating-sas-8th-largest-medical-scheme/" },
+        { "label": "Medical Brief on the 2020 suspension", "date": null, "url": "https://www.medicalbrief.co.za/?p=109514" },
+        { "label": "IOL on the curatorship", "date": "2025-09-04", "url": "https://iol.co.za/news/crime-and-courts/2025-09-04-gauteng-high-court-places-sizwe-hosmed-medical-scheme-under-provisional-curatorship/" }
+      ]
+    },
+    {
+      "id": "dhms-quantum", "title": "DHMS & Quantum", "codes": ["DHMS", "QUANTUM"], "status": "completed", "date": "2021-08-01", "paper": 2020, "after": 2021,
+      "said": "Quantum Medical Aid Society joined Discovery Health Medical Scheme (DHMS) on 1 August 2021, and DHMS carried on.",
+      "points": [
+        "Quantum was a small restricted scheme for Bidvest and Sun International employees, with 3 273 principal members when the plan was put to a vote.",
+        "Its reserves of about R145.6 million moved to DHMS. DHMS\u2019s members voted at a special general meeting, and Quantum\u2019s voted separately."
+      ],
+      "sources": [
+        { "label": "FAnews on CMS Circular 37 of 2021", "date": "2021-06-29", "url": "https://www.fanews.co.za/article/healthcare/6/medical-schemes/1078/circular-37-of-2021-discovery-health-medical-scheme-and-quantum-medical-aid-society-merge/32258" },
+        { "label": "DHMS and Quantum, questions and answers", "date": null, "url": "https://bemas.co.za/assets/template-resources/general/dhms-and-qmas-amalgamation-frequently-asked-questions.pdf" }
+      ]
+    }
+  ]
+}
