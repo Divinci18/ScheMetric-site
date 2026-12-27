@@ -1,0 +1,1 @@
+var e=e=>e.nhr??e.net_surplus,t=[`2019`,`2020`,`2021`,`2022`,`2023`,`2025`],n=e=>t.includes(e);export{e as n,n as t};
