@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-BLXQ4ufn.js";import{h as t}from"./react-Dp2Ehx7V.js";var n=e(t(),1),r=[],i=e=>{r=[...new Set(e)]},a=()=>r;function o(e,t=[]){let r=[...new Set(e.filter(Boolean))].join(`,`),a=(0,n.useRef)(r===t.join(`,`));(0,n.useEffect)(()=>{a.current&&r===t.join(`,`)||(a.current=!1,r&&i(r.split(`,`)))},[r])}export{i as n,o as r,a as t};
