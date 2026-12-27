@@ -1,0 +1,3301 @@
+{
+ "meta": {
+  "built": "2026-12-24",
+  "benefit_year": 2027,
+  "weight_year": 2025,
+  "ben_total": 9156264,
+  "ben_schemes": 69,
+  "unknown_max": 0.3,
+  "plans_matched": 215,
+  "plans_unweighted": 15,
+  "items": {
+   "access": [
+    "B17",
+    "B18",
+    "B19",
+    "B20",
+    "B21",
+    "B22",
+    "B23",
+    "S24",
+    "S25",
+    "S26",
+    "S27"
+   ],
+   "services": [
+    "F1",
+    "F3",
+    "F5",
+    "F6",
+    "F7",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16"
+   ],
+   "cost": [
+    "F2",
+    "F4",
+    "F8",
+    "F9"
+   ]
+  }
+ },
+ "schemes": [
+  {
+   "code": "ALLIANCEMIDMED",
+   "name": "Alliance-Midmed",
+   "type": "restricted",
+   "access": 95.8,
+   "services": 71.7,
+   "cost": 85.8,
+   "unknown": 0.083,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Alliance-Midmed (single traditional option)",
+     "cms_option": "Alliance-Midmed Medical Scheme",
+     "weight": 4125,
+     "access": 95.8,
+     "services": 71.7,
+     "cost": 85.8,
+     "cost_items": 76.6,
+     "risk_share": 95.0,
+     "unknown": 0.1
+    }
+   ],
+   "beneficiaries": 4125,
+   "ben_year": 2025,
+   "share": 0.045
+  },
+  {
+   "code": "ANGLO",
+   "name": "Anglo",
+   "type": "restricted",
+   "access": 84.1,
+   "services": 76.8,
+   "cost": 82.5,
+   "unknown": 0.131,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Managed Care Plan",
+     "cms_option": "Managed Care Plan",
+     "weight": 4821,
+     "access": 100.0,
+     "services": 89.8,
+     "cost": 64.5,
+     "cost_items": 50.0,
+     "risk_share": 79.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "Standard Care Plan",
+     "cms_option": "Standard Care Plan",
+     "weight": 8156,
+     "access": 85.3,
+     "services": 80.0,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Value Care Plan",
+     "cms_option": "Value Care Plan",
+     "weight": 2897,
+     "access": 54.1,
+     "services": 46.2,
+     "cost": 96.1,
+     "cost_items": 92.2,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    }
+   ],
+   "beneficiaries": 15874,
+   "ben_year": 2025,
+   "share": 0.173
+  },
+  {
+   "code": "BANKMED",
+   "name": "Bankmed",
+   "type": "restricted",
+   "access": 64.6,
+   "services": 64.2,
+   "cost": 56.5,
+   "unknown": 0.152,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Essential Plan",
+     "cms_option": "Bankmed Essential Plan",
+     "weight": 9094,
+     "access": 40.4,
+     "services": 30.0,
+     "cost": 0.0,
+     "cost_items": 0.0,
+     "risk_share": null,
+     "unknown": 0.3
+    },
+    {
+     "option": "Basic Plan",
+     "cms_option": "Bankmed Basic",
+     "weight": 52551,
+     "access": 50.0,
+     "services": 71.7,
+     "cost": 100.0,
+     "cost_items": 100.0,
+     "risk_share": null,
+     "unknown": 0.1
+    },
+    {
+     "option": "Core Saver Plan",
+     "cms_option": "Bankmed Core Saver",
+     "weight": 72106,
+     "access": 67.1,
+     "services": 50.0,
+     "cost": 38.6,
+     "cost_items": 38.6,
+     "risk_share": null,
+     "unknown": 0.1
+    },
+    {
+     "option": "Traditional Plan",
+     "cms_option": "Bankmed Traditional",
+     "weight": 23872,
+     "access": 56.9,
+     "services": 80.0,
+     "cost": 76.6,
+     "cost_items": 76.6,
+     "risk_share": null,
+     "unknown": 0.2
+    },
+    {
+     "option": "Comprehensive Plan",
+     "cms_option": "Bankmed Comprehensive",
+     "weight": 62929,
+     "access": 78.8,
+     "services": 71.7,
+     "cost": 42.2,
+     "cost_items": 42.2,
+     "risk_share": null,
+     "unknown": 0.1
+    },
+    {
+     "option": "Plus Plan",
+     "cms_option": "Bankmed Plus",
+     "weight": 4213,
+     "access": 87.9,
+     "services": 85.2,
+     "cost": 40.7,
+     "cost_items": 40.7,
+     "risk_share": null,
+     "unknown": 0.2
+    }
+   ],
+   "beneficiaries": 224765,
+   "ben_year": 2025,
+   "share": 2.455
+  },
+  {
+   "code": "BESTMED",
+   "name": "Bestmed",
+   "type": "open",
+   "access": 73.8,
+   "services": 68.3,
+   "cost": 61.3,
+   "unknown": 0.136,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Beat1",
+     "cms_option": "Beat 1",
+     "weight": 12602,
+     "access": 68.5,
+     "services": 58.7,
+     "cost": 61.7,
+     "cost_items": 23.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Beat1 Network",
+     "cms_option": "Beat 1",
+     "weight": 12602,
+     "access": 54.3,
+     "services": 58.7,
+     "cost": 61.7,
+     "cost_items": 23.4,
+     "risk_share": 100.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "Beat2",
+     "cms_option": "Beat 2",
+     "weight": 56764,
+     "access": 75.7,
+     "services": 61.1,
+     "cost": 53.7,
+     "cost_items": 23.4,
+     "risk_share": 84.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Beat2 Network",
+     "cms_option": "Beat 2",
+     "weight": 56764,
+     "access": 66.1,
+     "services": 61.1,
+     "cost": 53.7,
+     "cost_items": 23.4,
+     "risk_share": 84.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "Beat3",
+     "cms_option": "Beat 3",
+     "weight": 8556,
+     "access": 75.7,
+     "services": 69.0,
+     "cost": 54.2,
+     "cost_items": 23.4,
+     "risk_share": 85.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Beat3 Network",
+     "cms_option": "Beat 3",
+     "weight": 8556,
+     "access": 66.1,
+     "services": 69.0,
+     "cost": 54.2,
+     "cost_items": 23.4,
+     "risk_share": 85.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "Beat3 Plus",
+     "cms_option": "Beat 3 Plus",
+     "weight": 3772,
+     "access": 72.6,
+     "services": 69.0,
+     "cost": 58.6,
+     "cost_items": 42.2,
+     "risk_share": 75.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "Beat4",
+     "cms_option": "Beat 4",
+     "weight": 4197,
+     "access": 77.6,
+     "services": 77.0,
+     "cost": 71.9,
+     "cost_items": 57.8,
+     "risk_share": 86.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "Pace1",
+     "cms_option": "Pace 1",
+     "weight": 73505,
+     "access": 80.3,
+     "services": 77.0,
+     "cost": 69.4,
+     "cost_items": 57.8,
+     "risk_share": 81.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Pace2",
+     "cms_option": "Pace 2",
+     "weight": 11586,
+     "access": 86.4,
+     "services": 84.9,
+     "cost": 71.9,
+     "cost_items": 57.8,
+     "risk_share": 86.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Pace3",
+     "cms_option": "Pace 3",
+     "weight": 7953,
+     "access": 86.4,
+     "services": 84.9,
+     "cost": 71.9,
+     "cost_items": 57.8,
+     "risk_share": 86.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Pace4",
+     "cms_option": "Pace 4",
+     "weight": 2082,
+     "access": 86.4,
+     "services": 87.3,
+     "cost": 86.8,
+     "cost_items": 76.6,
+     "risk_share": 97.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Rhythm1",
+     "cms_option": "Rhythm 1",
+     "weight": 1254,
+     "access": 51.4,
+     "services": 60.3,
+     "cost": 84.4,
+     "cost_items": 68.8,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Rhythm2",
+     "cms_option": "Rhythm 2",
+     "weight": 1998,
+     "access": 51.4,
+     "services": 73.0,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    }
+   ],
+   "beneficiaries": 262190,
+   "ben_year": 2025,
+   "share": 2.864
+  },
+  {
+   "code": "BMW",
+   "name": "BMW",
+   "type": "restricted",
+   "access": 83.9,
+   "services": 66.7,
+   "cost": 86.1,
+   "unknown": 0.087,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "BEMAS (single option)",
+     "cms_option": "BMW Option 119",
+     "weight": 7434,
+     "access": 83.9,
+     "services": 66.7,
+     "cost": 86.1,
+     "cost_items": 72.2,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    }
+   ],
+   "beneficiaries": 7434,
+   "ben_year": 2025,
+   "share": 0.081
+  },
+  {
+   "code": "BONITAS",
+   "name": "Bonitas",
+   "type": "open",
+   "access": 58.4,
+   "services": 67.4,
+   "cost": 81.7,
+   "unknown": 0.085,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "BonComprehensive",
+     "cms_option": "BonComprehensive",
+     "weight": 5266,
+     "access": 80.8,
+     "services": 78.6,
+     "cost": 67.5,
+     "cost_items": 50.0,
+     "risk_share": 85.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "BonClassic",
+     "cms_option": "BonClassic",
+     "weight": 10603,
+     "access": 71.6,
+     "services": 73.0,
+     "cost": 67.5,
+     "cost_items": 50.0,
+     "risk_share": 85.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "BonComplete",
+     "cms_option": "BonComplete",
+     "weight": 11925,
+     "access": 60.8,
+     "services": 70.6,
+     "cost": 67.5,
+     "cost_items": 50.0,
+     "risk_share": 85.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Standard",
+     "cms_option": "Standard",
+     "weight": 187136,
+     "access": 60.8,
+     "services": 73.0,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Primary",
+     "cms_option": "Primary",
+     "weight": 215984,
+     "access": 55.4,
+     "services": 74.2,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "BonPrime",
+     "cms_option": null,
+     "weight": 0,
+     "access": 60.8,
+     "services": 63.3,
+     "cost": 66.0,
+     "cost_items": 50.0,
+     "risk_share": 82.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "BonSave",
+     "cms_option": "Bonsave",
+     "weight": 110674,
+     "access": 60.8,
+     "services": 60.8,
+     "cost": 62.5,
+     "cost_items": 50.0,
+     "risk_share": 75.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "BonFit",
+     "cms_option": "BonFit Select",
+     "weight": 66752,
+     "access": 60.8,
+     "services": 60.8,
+     "cost": 67.5,
+     "cost_items": 50.0,
+     "risk_share": 85.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Hospital Standard",
+     "cms_option": "Hospital Standard",
+     "weight": 5687,
+     "access": 61.1,
+     "services": 60.8,
+     "cost": 61.7,
+     "cost_items": 23.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "BonEssential",
+     "cms_option": "BonEssential",
+     "weight": 15730,
+     "access": 52.9,
+     "services": 54.2,
+     "cost": 71.1,
+     "cost_items": 42.2,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "BonEssential Select",
+     "cms_option": "BonEssential",
+     "weight": 15730,
+     "access": 52.9,
+     "services": 54.2,
+     "cost": 71.1,
+     "cost_items": 42.2,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "BonStart Plus",
+     "cms_option": "Bonstart Plus",
+     "weight": 16683,
+     "access": 54.3,
+     "services": 62.5,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "BonStart",
+     "cms_option": "Bonstart",
+     "weight": 16610,
+     "access": 53.1,
+     "services": 52.5,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "BonCore",
+     "cms_option": null,
+     "weight": 0,
+     "access": 47.0,
+     "services": 39.7,
+     "cost": 63.3,
+     "cost_items": 26.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "BonCap",
+     "cms_option": "Boncap",
+     "weight": 74096,
+     "access": 56.1,
+     "services": 57.5,
+     "cost": 96.1,
+     "cost_items": 92.2,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    }
+   ],
+   "beneficiaries": 752875,
+   "ben_year": 2025,
+   "share": 8.223
+  },
+  {
+   "code": "CAMAF",
+   "name": "CAMAF",
+   "type": "restricted",
+   "access": 80.8,
+   "services": 75.9,
+   "cost": 80.3,
+   "unknown": 0.053,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Alliance Plus",
+     "cms_option": "Alliance Plus Benefit Option",
+     "weight": 415,
+     "access": 96.1,
+     "services": 95.2,
+     "cost": 97.1,
+     "cost_items": 100.0,
+     "risk_share": 94.1,
+     "unknown": 0.1
+    },
+    {
+     "option": "Alliance Network",
+     "cms_option": "Alliance Plus Benefit Option",
+     "weight": 415,
+     "access": 80.3,
+     "services": 91.1,
+     "cost": 97.0,
+     "cost_items": 100.0,
+     "risk_share": 94.1,
+     "unknown": 0.1
+    },
+    {
+     "option": "Double Plus",
+     "cms_option": "Double Plus Benefit Option",
+     "weight": 4832,
+     "access": 96.1,
+     "services": 95.2,
+     "cost": 97.1,
+     "cost_items": 100.0,
+     "risk_share": 94.2,
+     "unknown": 0.1
+    },
+    {
+     "option": "Double Network",
+     "cms_option": "Double Plus Benefit Option",
+     "weight": 4832,
+     "access": 80.3,
+     "services": 91.1,
+     "cost": 97.1,
+     "cost_items": 100.0,
+     "risk_share": 94.2,
+     "unknown": 0.1
+    },
+    {
+     "option": "Vital Plus",
+     "cms_option": "Vital Plus Benefit Option",
+     "weight": 3164,
+     "access": 80.3,
+     "services": 74.2,
+     "cost": 69.5,
+     "cost_items": 39.1,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Vital Network",
+     "cms_option": "Vital Plus Benefit Option",
+     "weight": 3164,
+     "access": 75.0,
+     "services": 74.2,
+     "cost": 69.5,
+     "cost_items": 39.1,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Essential Plus",
+     "cms_option": "Essential Plus Benefit Option",
+     "weight": 7370,
+     "access": 90.8,
+     "services": 66.1,
+     "cost": 61.7,
+     "cost_items": 39.1,
+     "risk_share": 84.3,
+     "unknown": 0.1
+    },
+    {
+     "option": "Essential Network",
+     "cms_option": "Essential Plus Benefit Option",
+     "weight": 7370,
+     "access": 85.5,
+     "services": 66.1,
+     "cost": 61.6,
+     "cost_items": 39.1,
+     "risk_share": 84.2,
+     "unknown": 0.1
+    },
+    {
+     "option": "First Choice",
+     "cms_option": "First Choice Benefit Option",
+     "weight": 4735,
+     "access": 82.9,
+     "services": 76.6,
+     "cost": 92.2,
+     "cost_items": 84.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Network Choice",
+     "cms_option": "Network Choice Benefit Option",
+     "weight": 9369,
+     "access": 61.8,
+     "services": 72.6,
+     "cost": 92.2,
+     "cost_items": 84.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    }
+   ],
+   "beneficiaries": 45669,
+   "ben_year": 2025,
+   "share": 0.499
+  },
+  {
+   "code": "CAPEMP",
+   "name": "Cape Medical Plan",
+   "type": "open",
+   "access": 68.9,
+   "services": 48.8,
+   "cost": 67.9,
+   "unknown": 0.199,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "MyHealth 100 Saver",
+     "cms_option": "My Health 100 Saver",
+     "weight": 3837,
+     "access": 70.0,
+     "services": 46.8,
+     "cost": 66.4,
+     "cost_items": 42.2,
+     "risk_share": 90.5,
+     "unknown": 0.2
+    },
+    {
+     "option": "MyHealth 200",
+     "cms_option": "My Health 200",
+     "weight": 1782,
+     "access": 66.7,
+     "services": 53.1,
+     "cost": 71.1,
+     "cost_items": 42.2,
+     "risk_share": 100.0,
+     "unknown": 0.2
+    }
+   ],
+   "beneficiaries": 5738,
+   "ben_year": 2025,
+   "share": 0.063
+  },
+  {
+   "code": "COMPCARE",
+   "name": "Compcare",
+   "type": "open",
+   "access": 91.9,
+   "services": 83.4,
+   "cost": 87.1,
+   "unknown": 0.739,
+   "flag": true,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "SelfCare Plus",
+     "cms_option": "SelfCare Plus",
+     "weight": 2371,
+     "access": 86.7,
+     "services": 80.0,
+     "cost": null,
+     "cost_items": null,
+     "risk_share": null,
+     "unknown": 0.6
+    },
+    {
+     "option": "SaverCare Plus",
+     "cms_option": "SaverCare Plus",
+     "weight": 4808,
+     "access": 100.0,
+     "services": 83.3,
+     "cost": 85.0,
+     "cost_items": null,
+     "risk_share": 85.0,
+     "unknown": 0.7
+    },
+    {
+     "option": "HospiCare",
+     "cms_option": "HospiCare",
+     "weight": 1763,
+     "access": 69.2,
+     "services": null,
+     "cost": 100.0,
+     "cost_items": null,
+     "risk_share": 100.0,
+     "unknown": 0.8
+    },
+    {
+     "option": "ExtraCare",
+     "cms_option": "ExtraCare",
+     "weight": 1796,
+     "access": 84.6,
+     "services": null,
+     "cost": null,
+     "cost_items": null,
+     "risk_share": null,
+     "unknown": 0.8
+    },
+    {
+     "option": "SuperCare Plus",
+     "cms_option": "SuperCare",
+     "weight": 514,
+     "access": 100.0,
+     "services": 100.0,
+     "cost": 62.5,
+     "cost_items": 50.0,
+     "risk_share": 75.0,
+     "unknown": 0.7
+    },
+    {
+     "option": "UltraCare",
+     "cms_option": "UltraCare Plus",
+     "weight": 864,
+     "access": 100.0,
+     "services": null,
+     "cost": null,
+     "cost_items": null,
+     "risk_share": null,
+     "unknown": 0.8
+    },
+    {
+     "option": "UltraCare Plus",
+     "cms_option": "UltraCare Plus",
+     "weight": 864,
+     "access": 100.0,
+     "services": null,
+     "cost": null,
+     "cost_items": null,
+     "risk_share": null,
+     "unknown": 0.8
+    },
+    {
+     "option": "ExecuCare",
+     "cms_option": "ExecuCare Plus",
+     "weight": 472,
+     "access": 100.0,
+     "services": null,
+     "cost": null,
+     "cost_items": null,
+     "risk_share": null,
+     "unknown": 0.8
+    },
+    {
+     "option": "ExecuCare Plus",
+     "cms_option": "ExecuCare Plus",
+     "weight": 472,
+     "access": 100.0,
+     "services": null,
+     "cost": null,
+     "cost_items": null,
+     "risk_share": null,
+     "unknown": 0.8
+    }
+   ],
+   "beneficiaries": 22992,
+   "ben_year": 2025,
+   "share": 0.251
+  },
+  {
+   "code": "DHMS",
+   "name": "DHMS",
+   "type": "open",
+   "access": 73.4,
+   "services": 56.4,
+   "cost": 70.1,
+   "unknown": 0.083,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Executive",
+     "cms_option": "Executive",
+     "weight": 14297,
+     "access": 93.1,
+     "services": 75.4,
+     "cost": 62.5,
+     "cost_items": 50.0,
+     "risk_share": 75.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Classic Comprehensive",
+     "cms_option": "Classic Comprehensive",
+     "weight": 155523,
+     "access": 93.1,
+     "services": 75.4,
+     "cost": 62.5,
+     "cost_items": 50.0,
+     "risk_share": 75.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Classic Smart Comprehensive",
+     "cms_option": "Classic Smart Comprehensive",
+     "weight": 4725,
+     "access": 84.2,
+     "services": 60.0,
+     "cost": 67.5,
+     "cost_items": 50.0,
+     "risk_share": 85.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Classic Priority",
+     "cms_option": "Classic Priority",
+     "weight": 138392,
+     "access": 82.9,
+     "services": 60.0,
+     "cost": 62.5,
+     "cost_items": 50.0,
+     "risk_share": 75.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "Essential Priority",
+     "cms_option": "Essential Priority",
+     "weight": 8667,
+     "access": 75.0,
+     "services": 60.0,
+     "cost": 67.5,
+     "cost_items": 50.0,
+     "risk_share": 85.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "Classic Saver",
+     "cms_option": "Classic Saver",
+     "weight": 258053,
+     "access": 82.9,
+     "services": 52.3,
+     "cost": 65.0,
+     "cost_items": 50.0,
+     "risk_share": 80.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "Classic Delta Saver",
+     "cms_option": "Classic Saver",
+     "weight": 258053,
+     "access": 80.9,
+     "services": 52.3,
+     "cost": 65.0,
+     "cost_items": 50.0,
+     "risk_share": 80.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Essential Saver",
+     "cms_option": "Essential Saver",
+     "weight": 124903,
+     "access": 75.0,
+     "services": 52.3,
+     "cost": 70.0,
+     "cost_items": 50.0,
+     "risk_share": 90.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "Essential Delta Saver",
+     "cms_option": "Essential Saver",
+     "weight": 124903,
+     "access": 72.1,
+     "services": 52.3,
+     "cost": 70.0,
+     "cost_items": 50.0,
+     "risk_share": 90.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Coastal Saver",
+     "cms_option": "Coastal Saver",
+     "weight": 312213,
+     "access": 69.7,
+     "services": 52.3,
+     "cost": 67.5,
+     "cost_items": 50.0,
+     "risk_share": 85.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "Classic Smart Saver",
+     "cms_option": "Classic Saver",
+     "weight": 258053,
+     "access": 79.2,
+     "services": 64.0,
+     "cost": 71.5,
+     "cost_items": 50.0,
+     "risk_share": 93.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Essential Smart Saver",
+     "cms_option": "Essential Saver",
+     "weight": 124903,
+     "access": 63.3,
+     "services": 55.9,
+     "cost": 71.5,
+     "cost_items": 50.0,
+     "risk_share": 93.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Classic Smart",
+     "cms_option": "Classic Smart",
+     "weight": 164569,
+     "access": 79.2,
+     "services": 62.3,
+     "cost": 78.9,
+     "cost_items": 57.8,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Essential Smart",
+     "cms_option": "Essential Smart",
+     "weight": 47740,
+     "access": 63.3,
+     "services": 53.8,
+     "cost": 75.0,
+     "cost_items": 50.0,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Essential Dynamic Smart",
+     "cms_option": "Essential Smart",
+     "weight": 47740,
+     "access": 63.3,
+     "services": 53.8,
+     "cost": 75.0,
+     "cost_items": 50.0,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Active Smart",
+     "cms_option": "Active Smart",
+     "weight": 30740,
+     "access": 63.3,
+     "services": 33.8,
+     "cost": 67.2,
+     "cost_items": 34.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Classic Core",
+     "cms_option": "Classic Core",
+     "weight": 44060,
+     "access": 78.3,
+     "services": 52.3,
+     "cost": 57.8,
+     "cost_items": 15.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Classic Delta Core",
+     "cms_option": "Classic Core",
+     "weight": 44060,
+     "access": 75.0,
+     "services": 52.3,
+     "cost": 57.8,
+     "cost_items": 15.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Essential Core",
+     "cms_option": "Essential Core",
+     "weight": 60570,
+     "access": 68.3,
+     "services": 52.3,
+     "cost": 57.8,
+     "cost_items": 15.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Essential Delta Core",
+     "cms_option": "Essential Core",
+     "weight": 60570,
+     "access": 63.5,
+     "services": 52.3,
+     "cost": 57.8,
+     "cost_items": 15.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Coastal Core",
+     "cms_option": "Coastal Core",
+     "weight": 133723,
+     "access": 61.7,
+     "services": 52.3,
+     "cost": 57.8,
+     "cost_items": 15.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Active Core",
+     "cms_option": null,
+     "weight": 0,
+     "access": 55.8,
+     "services": 41.5,
+     "cost": 50.0,
+     "cost_items": 0.0,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "KeyCare Plus",
+     "cms_option": "KeyCare Plus",
+     "weight": 270540,
+     "access": 56.1,
+     "services": 57.7,
+     "cost": 96.1,
+     "cost_items": 92.2,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "KeyCare Core",
+     "cms_option": "KeyCare Core",
+     "weight": 29328,
+     "access": 42.0,
+     "services": 45.4,
+     "cost": 82.8,
+     "cost_items": 65.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "KeyCare Start",
+     "cms_option": "KeyCare Start",
+     "weight": 4398,
+     "access": 53.8,
+     "services": 53.1,
+     "cost": 96.1,
+     "cost_items": 92.2,
+     "risk_share": 100.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "KeyCare Start Regional",
+     "cms_option": "KeyCare Start",
+     "weight": 4398,
+     "access": 39.2,
+     "services": 53.1,
+     "cost": 96.1,
+     "cost_items": 92.2,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    }
+   ],
+   "beneficiaries": 2725122,
+   "ben_year": 2025,
+   "share": 29.762
+  },
+  {
+   "code": "FEDHEALTH",
+   "name": "Fedhealth",
+   "type": "open",
+   "access": 62.1,
+   "services": 66.0,
+   "cost": 66.8,
+   "unknown": 0.035,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "maxima PLUS",
+     "cms_option": "maxima PLUS",
+     "weight": 640,
+     "access": 86.2,
+     "services": 86.8,
+     "cost": 81.3,
+     "cost_items": 65.6,
+     "risk_share": 96.9,
+     "unknown": 0.0
+    },
+    {
+     "option": "maxima EXEC",
+     "cms_option": "maxima EXEC",
+     "weight": 2512,
+     "access": 86.2,
+     "services": 80.9,
+     "cost": 71.1,
+     "cost_items": 50.0,
+     "risk_share": 92.2,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFEDSavvy",
+     "cms_option": "FlexiFED Savvy",
+     "weight": 6023,
+     "access": 45.6,
+     "services": 43.4,
+     "cost": 67.2,
+     "cost_items": 34.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "flexiFED 1",
+     "cms_option": "FlexiFED 1",
+     "weight": 9564,
+     "access": 62.5,
+     "services": 63.2,
+     "cost": 70.6,
+     "cost_items": 42.2,
+     "risk_share": 99.1,
+     "unknown": 0.1
+    },
+    {
+     "option": "flexiFED 1Elect",
+     "cms_option": "FlexiFED 1",
+     "weight": 9564,
+     "access": 62.5,
+     "services": 63.2,
+     "cost": 62.8,
+     "cost_items": 26.6,
+     "risk_share": 99.1,
+     "unknown": 0.1
+    },
+    {
+     "option": "flexiFED 2",
+     "cms_option": "FlexiFED 2",
+     "weight": 2573,
+     "access": 66.2,
+     "services": 73.5,
+     "cost": 70.8,
+     "cost_items": 42.2,
+     "risk_share": 99.4,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFED 2GRID",
+     "cms_option": "FlexiFED 2",
+     "weight": 2573,
+     "access": 61.3,
+     "services": 73.5,
+     "cost": 70.8,
+     "cost_items": 42.2,
+     "risk_share": 99.4,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFED 2Elect",
+     "cms_option": "FlexiFED 2",
+     "weight": 2573,
+     "access": 66.2,
+     "services": 73.5,
+     "cost": 63.0,
+     "cost_items": 26.6,
+     "risk_share": 99.4,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFED 3",
+     "cms_option": "FlexiFED 3",
+     "weight": 2870,
+     "access": 66.2,
+     "services": 73.5,
+     "cost": 70.8,
+     "cost_items": 42.2,
+     "risk_share": 99.5,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFED 3GRID",
+     "cms_option": "FlexiFED 3",
+     "weight": 2870,
+     "access": 61.3,
+     "services": 73.5,
+     "cost": 70.8,
+     "cost_items": 42.2,
+     "risk_share": 99.5,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFED 3Elect",
+     "cms_option": "FlexiFED 3",
+     "weight": 2870,
+     "access": 66.2,
+     "services": 73.5,
+     "cost": 63.0,
+     "cost_items": 26.6,
+     "risk_share": 99.5,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFED 4",
+     "cms_option": "FlexiFED 4",
+     "weight": 2459,
+     "access": 71.2,
+     "services": 80.9,
+     "cost": 70.9,
+     "cost_items": 42.2,
+     "risk_share": 99.6,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFED 4GRID",
+     "cms_option": "FlexiFED 4",
+     "weight": 2459,
+     "access": 66.2,
+     "services": 80.9,
+     "cost": 70.9,
+     "cost_items": 42.2,
+     "risk_share": 99.6,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFED 4Elect",
+     "cms_option": "FlexiFED 4",
+     "weight": 2459,
+     "access": 71.2,
+     "services": 80.9,
+     "cost": 63.1,
+     "cost_items": 26.6,
+     "risk_share": 99.6,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFEDSavvy Savings Plan",
+     "cms_option": "FlexiFED Savvy",
+     "weight": 6023,
+     "access": 45.6,
+     "services": 43.4,
+     "cost": 53.7,
+     "cost_items": 34.4,
+     "risk_share": 73.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "flexiFED 1 Savings Plan",
+     "cms_option": "FlexiFED 1",
+     "weight": 9564,
+     "access": 62.5,
+     "services": 63.2,
+     "cost": 67.8,
+     "cost_items": 50.0,
+     "risk_share": 85.7,
+     "unknown": 0.1
+    },
+    {
+     "option": "flexiFED 1Elect Savings Plan",
+     "cms_option": "FlexiFED 1",
+     "weight": 9564,
+     "access": 62.5,
+     "services": 63.2,
+     "cost": 58.4,
+     "cost_items": 34.4,
+     "risk_share": 82.4,
+     "unknown": 0.1
+    },
+    {
+     "option": "flexiFED 2 Savings Plan",
+     "cms_option": "FlexiFED 2",
+     "weight": 2573,
+     "access": 66.2,
+     "services": 73.5,
+     "cost": 67.9,
+     "cost_items": 50.0,
+     "risk_share": 85.8,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFED 2GRID Savings Plan",
+     "cms_option": "FlexiFED 2",
+     "weight": 2573,
+     "access": 61.3,
+     "services": 73.5,
+     "cost": 67.2,
+     "cost_items": 50.0,
+     "risk_share": 84.4,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFED 2Elect Savings Plan",
+     "cms_option": "FlexiFED 2",
+     "weight": 2573,
+     "access": 66.2,
+     "services": 73.5,
+     "cost": 58.1,
+     "cost_items": 34.4,
+     "risk_share": 81.9,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFED 3 Savings Plan",
+     "cms_option": "FlexiFED 3",
+     "weight": 2870,
+     "access": 66.2,
+     "services": 73.5,
+     "cost": 68.0,
+     "cost_items": 50.0,
+     "risk_share": 86.1,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFED 3GRID Savings Plan",
+     "cms_option": "FlexiFED 3",
+     "weight": 2870,
+     "access": 61.3,
+     "services": 73.5,
+     "cost": 67.4,
+     "cost_items": 50.0,
+     "risk_share": 84.7,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFED 3Elect Savings Plan",
+     "cms_option": "FlexiFED 3",
+     "weight": 2870,
+     "access": 66.2,
+     "services": 73.5,
+     "cost": 58.3,
+     "cost_items": 34.4,
+     "risk_share": 82.3,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFED 4 Savings Plan",
+     "cms_option": "FlexiFED 4",
+     "weight": 2459,
+     "access": 71.2,
+     "services": 80.9,
+     "cost": 67.1,
+     "cost_items": 50.0,
+     "risk_share": 84.2,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFED 4GRID Savings Plan",
+     "cms_option": "FlexiFED 4",
+     "weight": 2459,
+     "access": 66.2,
+     "services": 80.9,
+     "cost": 66.4,
+     "cost_items": 50.0,
+     "risk_share": 82.7,
+     "unknown": 0.0
+    },
+    {
+     "option": "flexiFED 4Elect Savings Plan",
+     "cms_option": "FlexiFED 4",
+     "weight": 2459,
+     "access": 71.2,
+     "services": 80.9,
+     "cost": 57.2,
+     "cost_items": 34.4,
+     "risk_share": 80.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "myFED",
+     "cms_option": "myFed",
+     "weight": 7318,
+     "access": 51.2,
+     "services": 46.9,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "sureFED Essential",
+     "cms_option": null,
+     "weight": 0,
+     "access": 51.2,
+     "services": 55.4,
+     "cost": 71.1,
+     "cost_items": 42.2,
+     "risk_share": 100.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "sureFED Plus",
+     "cms_option": null,
+     "weight": 0,
+     "access": 61.3,
+     "services": 71.3,
+     "cost": 84.4,
+     "cost_items": 68.8,
+     "risk_share": 100.0,
+     "unknown": 0.0
+    }
+   ],
+   "beneficiaries": 108182,
+   "ben_year": 2025,
+   "share": 1.182
+  },
+  {
+   "code": "GEMS",
+   "name": "GEMS",
+   "type": "restricted",
+   "access": 69.7,
+   "services": 67.3,
+   "cost": 87.9,
+   "unknown": 0.234,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Tanzanite One",
+     "cms_option": "Tanzanite One",
+     "weight": 774191,
+     "access": 56.1,
+     "services": 51.7,
+     "cost": 96.1,
+     "cost_items": 92.2,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Beryl",
+     "cms_option": "Beryl",
+     "weight": 349788,
+     "access": 72.2,
+     "services": 57.4,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.3
+    },
+    {
+     "option": "Ruby",
+     "cms_option": "Ruby",
+     "weight": 297680,
+     "access": 78.0,
+     "services": 63.0,
+     "cost": 65.0,
+     "cost_items": 50.0,
+     "risk_share": 80.0,
+     "unknown": 0.3
+    },
+    {
+     "option": "Emerald Value",
+     "cms_option": "Emerald",
+     "weight": 505173,
+     "access": 68.5,
+     "services": 83.7,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.3
+    },
+    {
+     "option": "Emerald",
+     "cms_option": "Emerald",
+     "weight": 505173,
+     "access": 84.5,
+     "services": 83.7,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "Onyx",
+     "cms_option": "Onyx",
+     "weight": 21957,
+     "access": 84.5,
+     "services": 83.7,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.2
+    }
+   ],
+   "beneficiaries": 2453962,
+   "ben_year": 2025,
+   "share": 26.801
+  },
+  {
+   "code": "GENESIS",
+   "name": "Genesis",
+   "type": "open",
+   "access": 89.4,
+   "services": 33.1,
+   "cost": 65.8,
+   "unknown": 0.253,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "MED-100",
+     "cms_option": "Med-100",
+     "weight": 5851,
+     "access": 65.0,
+     "services": 26.7,
+     "cost": 69.5,
+     "cost_items": 39.1,
+     "risk_share": 100.0,
+     "unknown": 0.3
+    },
+    {
+     "option": "MED-200",
+     "cms_option": "Med-200",
+     "weight": 8813,
+     "access": 100.0,
+     "services": 35.8,
+     "cost": 73.4,
+     "cost_items": 46.9,
+     "risk_share": 100.0,
+     "unknown": 0.3
+    },
+    {
+     "option": "MED-200 Plus",
+     "cms_option": "Med-200 Plus",
+     "weight": 4698,
+     "access": 100.0,
+     "services": 35.8,
+     "cost": 46.9,
+     "cost_items": 46.9,
+     "risk_share": null,
+     "unknown": 0.2
+    }
+   ],
+   "beneficiaries": 19362,
+   "ben_year": 2025,
+   "share": 0.211
+  },
+  {
+   "code": "HORIZON",
+   "name": "Horizon",
+   "type": "restricted",
+   "access": 60.7,
+   "services": 44.8,
+   "cost": 77.9,
+   "unknown": 0.141,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Hospital Core Plan",
+     "cms_option": "Hospital Core Plan",
+     "weight": 1071,
+     "access": 54.8,
+     "services": 37.5,
+     "cost": 71.1,
+     "cost_items": 42.2,
+     "risk_share": 100.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "Hospital plus Network Plan",
+     "cms_option": "Hospital Plus Network Plan",
+     "weight": 808,
+     "access": 66.2,
+     "services": 52.7,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Hospital plus Savings Plan",
+     "cms_option": "Hospital Plus Savings Plan",
+     "weight": 72,
+     "access": 86.4,
+     "services": 64.2,
+     "cost": 63.3,
+     "cost_items": 39.1,
+     "risk_share": 87.5,
+     "unknown": 0.1
+    }
+   ],
+   "beneficiaries": 1951,
+   "ben_year": 2025,
+   "share": 0.021
+  },
+  {
+   "code": "IMPERIAL",
+   "name": "Imperial",
+   "type": "restricted",
+   "access": 79.9,
+   "services": 71.0,
+   "cost": 89.2,
+   "unknown": 0.091,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Health Plan",
+     "cms_option": "Imperialmed Health Plan",
+     "weight": 13299,
+     "access": 81.9,
+     "services": 73.8,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Budget Plan",
+     "cms_option": "Imperialmed Budget Plan",
+     "weight": 2423,
+     "access": 68.6,
+     "services": 55.6,
+     "cost": 94.3,
+     "cost_items": 88.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    }
+   ],
+   "beneficiaries": 15722,
+   "ben_year": 2025,
+   "share": 0.172
+  },
+  {
+   "code": "LAHEALTH",
+   "name": "LA-Health",
+   "type": "restricted",
+   "access": 79.2,
+   "services": 61.0,
+   "cost": 63.0,
+   "unknown": 0.117,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "LA KeyPlus",
+     "cms_option": "LA Keyplus",
+     "weight": 13822,
+     "access": 60.3,
+     "services": 55.4,
+     "cost": 96.1,
+     "cost_items": 92.2,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "LA Focus",
+     "cms_option": "LA Focus",
+     "weight": 73727,
+     "access": 75.7,
+     "services": 53.8,
+     "cost": 49.2,
+     "cost_items": 23.4,
+     "risk_share": 75.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "LA Active",
+     "cms_option": "LA Active",
+     "weight": 208981,
+     "access": 81.4,
+     "services": 63.6,
+     "cost": 65.4,
+     "cost_items": 50.0,
+     "risk_share": 80.8,
+     "unknown": 0.1
+    },
+    {
+     "option": "LA Engage",
+     "cms_option": null,
+     "weight": 0,
+     "access": 81.4,
+     "services": 68.4,
+     "cost": 66.5,
+     "cost_items": 50.0,
+     "risk_share": 83.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "LA Core",
+     "cms_option": "LA Core",
+     "weight": 4481,
+     "access": 87.1,
+     "services": 69.2,
+     "cost": 71.7,
+     "cost_items": 57.8,
+     "risk_share": 85.5,
+     "unknown": 0.1
+    },
+    {
+     "option": "LA Comprehensive",
+     "cms_option": "LA Comprehensive",
+     "weight": 1127,
+     "access": 87.1,
+     "services": 74.6,
+     "cost": 77.7,
+     "cost_items": 68.8,
+     "risk_share": 86.6,
+     "unknown": 0.1
+    }
+   ],
+   "beneficiaries": 302138,
+   "ben_year": 2025,
+   "share": 3.3
+  },
+  {
+   "code": "LIBCARE",
+   "name": "Libcare",
+   "type": "restricted",
+   "access": 80.0,
+   "services": 75.0,
+   "cost": 57.8,
+   "unknown": 0.277,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Libcare",
+     "cms_option": "Libcare",
+     "weight": 10205,
+     "access": 80.0,
+     "services": 75.0,
+     "cost": 57.8,
+     "cost_items": 57.8,
+     "risk_share": null,
+     "unknown": 0.3
+    }
+   ],
+   "beneficiaries": 10205,
+   "ben_year": 2025,
+   "share": 0.111
+  },
+  {
+   "code": "MBMED",
+   "name": "MBMED",
+   "type": "restricted",
+   "access": 80.8,
+   "services": 76.0,
+   "cost": 96.1,
+   "unknown": 0.293,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "MBMed",
+     "cms_option": "MBMed",
+     "weight": 8285,
+     "access": 80.8,
+     "services": 76.0,
+     "cost": 96.1,
+     "cost_items": 92.2,
+     "risk_share": 100.0,
+     "unknown": 0.3
+    }
+   ],
+   "beneficiaries": 8285,
+   "ben_year": 2025,
+   "share": 0.09
+  },
+  {
+   "code": "MEDIHELP",
+   "name": "Medihelp",
+   "type": "open",
+   "access": 76.4,
+   "services": 62.1,
+   "cost": 71.5,
+   "unknown": 0.037,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "MedPlus",
+     "cms_option": "MedPlus",
+     "weight": 1298,
+     "access": 92.5,
+     "services": 77.2,
+     "cost": 100.0,
+     "cost_items": 100.0,
+     "risk_share": 100.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "MedElite",
+     "cms_option": "MedElite",
+     "weight": 8855,
+     "access": 87.5,
+     "services": 69.9,
+     "cost": 73.9,
+     "cost_items": 57.8,
+     "risk_share": 90.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "MedPrime",
+     "cms_option": "MedPrime",
+     "weight": 18830,
+     "access": 87.5,
+     "services": 69.9,
+     "cost": 73.9,
+     "cost_items": 57.8,
+     "risk_share": 90.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "MedPrime Elect",
+     "cms_option": "MedPrime",
+     "weight": 18830,
+     "access": 61.8,
+     "services": 69.9,
+     "cost": 73.9,
+     "cost_items": 57.8,
+     "risk_share": 90.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "MedReach",
+     "cms_option": null,
+     "weight": 0,
+     "access": 76.9,
+     "services": 69.9,
+     "cost": 84.4,
+     "cost_items": 68.8,
+     "risk_share": 100.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "MedSaver",
+     "cms_option": "MedSaver",
+     "weight": 24405,
+     "access": 87.5,
+     "services": 60.3,
+     "cost": 62.5,
+     "cost_items": 50.0,
+     "risk_share": 75.1,
+     "unknown": 0.0
+    },
+    {
+     "option": "MedAdd",
+     "cms_option": "MedAdd",
+     "weight": 20813,
+     "access": 87.5,
+     "services": 60.3,
+     "cost": 67.5,
+     "cost_items": 50.0,
+     "risk_share": 85.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "MedAdd Elect",
+     "cms_option": "MedAdd",
+     "weight": 20813,
+     "access": 63.2,
+     "services": 60.3,
+     "cost": 67.5,
+     "cost_items": 50.0,
+     "risk_share": 85.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "MedVital",
+     "cms_option": "MedVital",
+     "weight": 30952,
+     "access": 87.5,
+     "services": 60.3,
+     "cost": 75.0,
+     "cost_items": 50.0,
+     "risk_share": 100.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "MedVital Elect",
+     "cms_option": "MedVital",
+     "weight": 30952,
+     "access": 63.2,
+     "services": 60.3,
+     "cost": 75.0,
+     "cost_items": 50.0,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "MedMove!",
+     "cms_option": "MedMove",
+     "weight": 3487,
+     "access": 43.9,
+     "services": 41.5,
+     "cost": 75.0,
+     "cost_items": 50.0,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "MedMove! Student",
+     "cms_option": "MedMove",
+     "weight": 3487,
+     "access": 43.9,
+     "services": 41.5,
+     "cost": 75.0,
+     "cost_items": 50.0,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    }
+   ],
+   "beneficiaries": 189803,
+   "ben_year": 2025,
+   "share": 2.073
+  },
+  {
+   "code": "MEDIMED",
+   "name": "Medimed",
+   "type": "open",
+   "access": 78.4,
+   "services": 64.3,
+   "cost": 71.3,
+   "unknown": 0.112,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Alpha",
+     "cms_option": "Alpha",
+     "weight": 3580,
+     "access": 80.3,
+     "services": 58.5,
+     "cost": 78.9,
+     "cost_items": 57.8,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Medisave Essential",
+     "cms_option": "Essential Option",
+     "weight": 1533,
+     "access": 54.8,
+     "services": 57.3,
+     "cost": 83.3,
+     "cost_items": 76.6,
+     "risk_share": 90.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "Medisave Standard",
+     "cms_option": "Medisave - Standard",
+     "weight": 8951,
+     "access": 81.4,
+     "services": 67.7,
+     "cost": 66.4,
+     "cost_items": 57.8,
+     "risk_share": 75.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Medisave Max",
+     "cms_option": "Medisave - Max",
+     "weight": 499,
+     "access": 81.4,
+     "services": 67.7,
+     "cost": 66.4,
+     "cost_items": 57.8,
+     "risk_share": 75.0,
+     "unknown": 0.1
+    }
+   ],
+   "beneficiaries": 14563,
+   "ben_year": 2025,
+   "share": 0.159
+  },
+  {
+   "code": "MEDIPOS",
+   "name": "Medipos",
+   "type": "restricted",
+   "access": 68.1,
+   "services": 66.4,
+   "cost": 94.8,
+   "unknown": 0.095,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Option A",
+     "cms_option": "Option A",
+     "weight": 548,
+     "access": 81.2,
+     "services": 78.8,
+     "cost": 96.1,
+     "cost_items": 92.2,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Option B",
+     "cms_option": "Option B",
+     "weight": 2861,
+     "access": 73.6,
+     "services": 75.0,
+     "cost": 93.8,
+     "cost_items": 92.2,
+     "risk_share": 95.5,
+     "unknown": 0.1
+    },
+    {
+     "option": "Option B Classic",
+     "cms_option": "Option B",
+     "weight": 2861,
+     "access": 68.1,
+     "services": 72.5,
+     "cost": 93.8,
+     "cost_items": 92.2,
+     "risk_share": 95.5,
+     "unknown": 0.1
+    },
+    {
+     "option": "Option C",
+     "cms_option": "Option C",
+     "weight": 4027,
+     "access": 62.5,
+     "services": 54.4,
+     "cost": 96.1,
+     "cost_items": 92.2,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    }
+   ],
+   "beneficiaries": 10297,
+   "ben_year": 2025,
+   "share": 0.112
+  },
+  {
+   "code": "MEDSHIELD",
+   "name": "Medshield",
+   "type": "open",
+   "access": 69.6,
+   "services": 64.7,
+   "cost": 83.2,
+   "unknown": 0.12,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "MediBonus",
+     "cms_option": "MediBonus",
+     "weight": 2380,
+     "access": 91.2,
+     "services": 83.8,
+     "cost": 84.4,
+     "cost_items": 68.8,
+     "risk_share": 100.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "PremiumPlus",
+     "cms_option": "Premium Plus",
+     "weight": 1684,
+     "access": 90.5,
+     "services": 80.0,
+     "cost": 70.3,
+     "cost_items": 65.6,
+     "risk_share": 75.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "MediPlus Prime",
+     "cms_option": "MediPlus Prime",
+     "weight": 12622,
+     "access": 83.3,
+     "services": 69.9,
+     "cost": 84.4,
+     "cost_items": 68.8,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "MediPlus Compact",
+     "cms_option": "MediPlus Prime",
+     "weight": 12622,
+     "access": 74.2,
+     "services": 84.6,
+     "cost": 84.4,
+     "cost_items": 68.8,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "MediValue Prime",
+     "cms_option": "MediValue Prime",
+     "weight": 36486,
+     "access": 71.2,
+     "services": 64.7,
+     "cost": 84.4,
+     "cost_items": 68.8,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "MediValue Compact",
+     "cms_option": "MediValue Prime",
+     "weight": 36486,
+     "access": 68.2,
+     "services": 64.7,
+     "cost": 84.4,
+     "cost_items": 68.8,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "MediSaver",
+     "cms_option": "MediSaver",
+     "weight": 5136,
+     "access": 85.5,
+     "services": 63.3,
+     "cost": 67.5,
+     "cost_items": 50.0,
+     "risk_share": 85.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "MediCore",
+     "cms_option": "MediCore",
+     "weight": 4017,
+     "access": 59.7,
+     "services": 56.7,
+     "cost": 71.1,
+     "cost_items": 42.2,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "MediPhila",
+     "cms_option": "MediPhila",
+     "weight": 29349,
+     "access": 59.1,
+     "services": 55.1,
+     "cost": 86.1,
+     "cost_items": 72.2,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "MediCurve",
+     "cms_option": "MediCurve",
+     "weight": 5570,
+     "access": 59.1,
+     "services": 51.5,
+     "cost": 75.0,
+     "cost_items": 50.0,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    }
+   ],
+   "beneficiaries": 146352,
+   "ben_year": 2025,
+   "share": 1.598
+  },
+  {
+   "code": "MOMENTUM",
+   "name": "Momentum",
+   "type": "open",
+   "access": 64.9,
+   "services": 49.3,
+   "cost": 66.8,
+   "unknown": 0.083,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Ingwe (Connect Network)",
+     "cms_option": "Ingwe",
+     "weight": 20119,
+     "access": 55.6,
+     "services": 47.1,
+     "cost": 82.8,
+     "cost_items": 65.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Ingwe (Ingwe Network)",
+     "cms_option": "Ingwe",
+     "weight": 20119,
+     "access": 47.2,
+     "services": 47.1,
+     "cost": 92.2,
+     "cost_items": 84.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Ingwe (Any hospital)",
+     "cms_option": "Ingwe",
+     "weight": 20119,
+     "access": 52.5,
+     "services": 47.1,
+     "cost": 92.2,
+     "cost_items": 84.4,
+     "risk_share": 100.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "Evolve",
+     "cms_option": "Evolve",
+     "weight": 7367,
+     "access": 35.3,
+     "services": 45.2,
+     "cost": 71.1,
+     "cost_items": 42.2,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Custom (Associated hospital, Any chronic)",
+     "cms_option": "Custom",
+     "weight": 27045,
+     "access": 75.0,
+     "services": 47.6,
+     "cost": 61.7,
+     "cost_items": 23.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Custom (Associated hospital, Associated chronic)",
+     "cms_option": "Custom",
+     "weight": 27045,
+     "access": 51.9,
+     "services": 47.6,
+     "cost": 61.7,
+     "cost_items": 23.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Custom (Associated hospital, State chronic)",
+     "cms_option": "Custom",
+     "weight": 27045,
+     "access": 61.5,
+     "services": 47.6,
+     "cost": 61.7,
+     "cost_items": 23.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Custom (Any hospital, Any chronic)",
+     "cms_option": "Custom",
+     "weight": 27045,
+     "access": 78.3,
+     "services": 47.6,
+     "cost": 61.7,
+     "cost_items": 23.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Custom (Any hospital, Associated chronic)",
+     "cms_option": "Custom",
+     "weight": 27045,
+     "access": 58.3,
+     "services": 47.6,
+     "cost": 61.7,
+     "cost_items": 23.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Custom (Any hospital, State chronic)",
+     "cms_option": "Custom",
+     "weight": 27045,
+     "access": 66.7,
+     "services": 47.6,
+     "cost": 61.7,
+     "cost_items": 23.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Incentive (Any hospital, Any chronic)",
+     "cms_option": "Incentive",
+     "weight": 8834,
+     "access": 90.8,
+     "services": 55.6,
+     "cost": 56.7,
+     "cost_items": 23.4,
+     "risk_share": 90.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Incentive (Any hospital, Associated chronic)",
+     "cms_option": "Incentive",
+     "weight": 8834,
+     "access": 75.0,
+     "services": 55.6,
+     "cost": 56.7,
+     "cost_items": 23.4,
+     "risk_share": 90.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Incentive (Any hospital, State chronic)",
+     "cms_option": "Incentive",
+     "weight": 8834,
+     "access": 81.6,
+     "services": 55.6,
+     "cost": 56.7,
+     "cost_items": 23.4,
+     "risk_share": 90.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Incentive (Associated hospital, Any chronic)",
+     "cms_option": "Incentive",
+     "weight": 8834,
+     "access": 89.7,
+     "services": 55.6,
+     "cost": 56.7,
+     "cost_items": 23.4,
+     "risk_share": 90.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Incentive (Associated hospital, Associated chronic)",
+     "cms_option": "Incentive",
+     "weight": 8834,
+     "access": 72.1,
+     "services": 55.6,
+     "cost": 56.7,
+     "cost_items": 23.4,
+     "risk_share": 90.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Incentive (Associated hospital, State chronic)",
+     "cms_option": "Incentive",
+     "weight": 8834,
+     "access": 79.4,
+     "services": 55.6,
+     "cost": 56.7,
+     "cost_items": 23.4,
+     "risk_share": 90.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Extender (Associated hospital, Any chronic)",
+     "cms_option": "Extender",
+     "weight": 611,
+     "access": 89.7,
+     "services": 73.8,
+     "cost": 62.5,
+     "cost_items": 50.0,
+     "risk_share": 75.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Extender (Associated hospital, Associated chronic)",
+     "cms_option": "Extender",
+     "weight": 611,
+     "access": 72.1,
+     "services": 73.8,
+     "cost": 62.5,
+     "cost_items": 50.0,
+     "risk_share": 75.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Extender (Associated hospital, State chronic)",
+     "cms_option": "Extender",
+     "weight": 611,
+     "access": 79.4,
+     "services": 73.8,
+     "cost": 62.5,
+     "cost_items": 50.0,
+     "risk_share": 75.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Extender (Any hospital, Any chronic)",
+     "cms_option": "Extender",
+     "weight": 611,
+     "access": 90.8,
+     "services": 73.8,
+     "cost": 62.5,
+     "cost_items": 50.0,
+     "risk_share": 75.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Extender (Any hospital, Associated chronic)",
+     "cms_option": "Extender",
+     "weight": 611,
+     "access": 75.0,
+     "services": 73.8,
+     "cost": 62.5,
+     "cost_items": 50.0,
+     "risk_share": 75.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Extender (Any hospital, State chronic)",
+     "cms_option": "Extender",
+     "weight": 611,
+     "access": 81.6,
+     "services": 73.8,
+     "cost": 62.5,
+     "cost_items": 50.0,
+     "risk_share": 75.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Summit",
+     "cms_option": "Summit",
+     "weight": 293,
+     "access": 96.1,
+     "services": 86.0,
+     "cost": 96.1,
+     "cost_items": 92.2,
+     "risk_share": 100.0,
+     "unknown": 0.0
+    }
+   ],
+   "beneficiaries": 286957,
+   "ben_year": 2025,
+   "share": 3.134
+  },
+  {
+   "code": "MOTOHEALTH",
+   "name": "Moto Health",
+   "type": "restricted",
+   "access": 67.7,
+   "services": 65.4,
+   "cost": 80.1,
+   "unknown": 0.19,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Essential",
+     "cms_option": "Essential",
+     "weight": 4711,
+     "access": 57.8,
+     "services": 55.9,
+     "cost": 100.0,
+     "cost_items": 100.0,
+     "risk_share": 100.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "Custom",
+     "cms_option": "Custom",
+     "weight": 11459,
+     "access": 66.1,
+     "services": 62.9,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "Hospicare Network",
+     "cms_option": "Hospicare",
+     "weight": 282,
+     "access": 44.3,
+     "services": 43.5,
+     "cost": 75.0,
+     "cost_items": 50.0,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Hospicare",
+     "cms_option": "Hospicare",
+     "weight": 282,
+     "access": 64.3,
+     "services": 43.5,
+     "cost": 75.0,
+     "cost_items": 50.0,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Classic Network",
+     "cms_option": "Classic",
+     "weight": 4504,
+     "access": 62.1,
+     "services": 71.7,
+     "cost": 58.1,
+     "cost_items": 31.2,
+     "risk_share": 85.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Classic",
+     "cms_option": "Classic",
+     "weight": 4504,
+     "access": 83.3,
+     "services": 71.7,
+     "cost": 58.1,
+     "cost_items": 31.2,
+     "risk_share": 85.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Optimum",
+     "cms_option": "Optimum",
+     "weight": 998,
+     "access": 94.6,
+     "services": 95.8,
+     "cost": 92.2,
+     "cost_items": 84.4,
+     "risk_share": 100.0,
+     "unknown": 0.2
+    }
+   ],
+   "beneficiaries": 26739,
+   "ben_year": 2025,
+   "share": 0.292
+  },
+  {
+   "code": "PLATINUMHEALTH",
+   "name": "Platinum Health",
+   "type": "restricted",
+   "access": 55.6,
+   "services": 92.7,
+   "cost": 100.0,
+   "unknown": 0.126,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "PlatComprehensive",
+     "cms_option": "PlatComprehensive",
+     "weight": 98932,
+     "access": 53.9,
+     "services": 94.6,
+     "cost": 100.0,
+     "cost_items": 100.0,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "PlatCap",
+     "cms_option": "PlatCap",
+     "weight": 1728,
+     "access": 56.6,
+     "services": 46.0,
+     "cost": 100.0,
+     "cost_items": 100.0,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "PlatFreedom",
+     "cms_option": "PlatFreedom",
+     "weight": 4212,
+     "access": 95.5,
+     "services": 68.1,
+     "cost": 100.0,
+     "cost_items": 100.0,
+     "risk_share": 100.0,
+     "unknown": 0.2
+    }
+   ],
+   "beneficiaries": 104872,
+   "ben_year": 2025,
+   "share": 1.145
+  },
+  {
+   "code": "PROFMED",
+   "name": "Profmed",
+   "type": "restricted",
+   "access": 67.3,
+   "services": 68.8,
+   "cost": 82.2,
+   "unknown": 0.192,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "ProPinnacle",
+     "cms_option": "ProPinnacle",
+     "weight": 808,
+     "access": 95.2,
+     "services": 86.0,
+     "cost": 92.2,
+     "cost_items": 84.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "ProPinnacle Savvy",
+     "cms_option": "ProPinnacle",
+     "weight": 808,
+     "access": 88.7,
+     "services": 86.0,
+     "cost": 92.2,
+     "cost_items": 84.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "ProSecure Plus",
+     "cms_option": "ProSecure Plus",
+     "weight": 1623,
+     "access": 95.2,
+     "services": 86.0,
+     "cost": 92.2,
+     "cost_items": 84.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "ProSecure Plus Savvy",
+     "cms_option": "ProSecure Plus",
+     "weight": 1623,
+     "access": 88.7,
+     "services": 86.0,
+     "cost": 92.2,
+     "cost_items": 84.4,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "ProSecure",
+     "cms_option": "ProSecure",
+     "weight": 5598,
+     "access": 76.3,
+     "services": 85.7,
+     "cost": 100.0,
+     "cost_items": 100.0,
+     "risk_share": 100.0,
+     "unknown": 0.5
+    },
+    {
+     "option": "ProSecure Savvy",
+     "cms_option": "ProSecure",
+     "weight": 5598,
+     "access": 65.8,
+     "services": 85.7,
+     "cost": 100.0,
+     "cost_items": 100.0,
+     "risk_share": 100.0,
+     "unknown": 0.5
+    },
+    {
+     "option": "ProActive Plus",
+     "cms_option": "ProActive Plus",
+     "weight": 14256,
+     "access": 84.5,
+     "services": 67.6,
+     "cost": 82.8,
+     "cost_items": 65.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "ProActive Plus Savvy",
+     "cms_option": "ProActive Plus",
+     "weight": 14256,
+     "access": 78.5,
+     "services": 67.6,
+     "cost": 82.8,
+     "cost_items": 65.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "ProSelect",
+     "cms_option": "ProSelect",
+     "weight": 12088,
+     "access": 43.9,
+     "services": 58.8,
+     "cost": 71.1,
+     "cost_items": 42.2,
+     "risk_share": 100.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "ProSelect Savvy",
+     "cms_option": "ProSelect",
+     "weight": 12088,
+     "access": 43.9,
+     "services": 58.8,
+     "cost": 71.1,
+     "cost_items": 42.2,
+     "risk_share": 100.0,
+     "unknown": 0.2
+    }
+   ],
+   "beneficiaries": 68746,
+   "ben_year": 2025,
+   "share": 0.751
+  },
+  {
+   "code": "RETAIL",
+   "name": "Retail Medical",
+   "type": "restricted",
+   "access": 80.3,
+   "services": 60.0,
+   "cost": 74.7,
+   "unknown": 0.043,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Essential",
+     "cms_option": "Essential Option",
+     "weight": 28464,
+     "access": 80.3,
+     "services": 60.0,
+     "cost": 75.0,
+     "cost_items": 50.0,
+     "risk_share": 100.0,
+     "unknown": 0.0
+    },
+    {
+     "option": "Essential Plus",
+     "cms_option": "Essential Plus Option",
+     "weight": 507,
+     "access": 80.3,
+     "services": 60.0,
+     "cost": 58.6,
+     "cost_items": 31.2,
+     "risk_share": 85.9,
+     "unknown": 0.0
+    }
+   ],
+   "beneficiaries": 28971,
+   "ben_year": 2025,
+   "share": 0.316
+  },
+  {
+   "code": "SIZWEHOSMED",
+   "name": "Sizwe Hosmed",
+   "type": "open",
+   "access": 72.2,
+   "services": 59.3,
+   "cost": 69.8,
+   "unknown": 0.191,
+   "flag": false,
+   "weighted": false,
+   "plans": [
+    {
+     "option": "Essential Copper",
+     "cms_option": null,
+     "weight": 1,
+     "access": 59.1,
+     "services": 44.4,
+     "cost": 84.4,
+     "cost_items": 68.8,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Access Core",
+     "cms_option": null,
+     "weight": 1,
+     "access": 50.0,
+     "services": 38.2,
+     "cost": 78.9,
+     "cost_items": 57.8,
+     "risk_share": 100.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "Access Saver",
+     "cms_option": null,
+     "weight": 1,
+     "access": 63.8,
+     "services": 56.3,
+     "cost": 55.6,
+     "cost_items": 31.2,
+     "risk_share": 80.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "Gold Ascend",
+     "cms_option": null,
+     "weight": 1,
+     "access": 72.6,
+     "services": 63.2,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Gold Ascend EDO",
+     "cms_option": null,
+     "weight": 1,
+     "access": 68.5,
+     "services": 63.2,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "Value Platinum",
+     "cms_option": null,
+     "weight": 1,
+     "access": 85.5,
+     "services": 67.5,
+     "cost": 54.7,
+     "cost_items": 23.4,
+     "risk_share": 86.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "Value Platinum Core",
+     "cms_option": null,
+     "weight": 1,
+     "access": 83.3,
+     "services": 67.5,
+     "cost": 54.7,
+     "cost_items": 23.4,
+     "risk_share": 86.0,
+     "unknown": 0.2
+    },
+    {
+     "option": "Titanium Executive",
+     "cms_option": null,
+     "weight": 1,
+     "access": 94.4,
+     "services": 73.8,
+     "cost": 53.8,
+     "cost_items": 23.4,
+     "risk_share": 84.2,
+     "unknown": 0.2
+    }
+   ],
+   "beneficiaries": 148569,
+   "ben_year": 2022,
+   "share": 1.623
+  },
+  {
+   "code": "THEBEMED",
+   "name": "Thebemed",
+   "type": "open",
+   "access": 67.9,
+   "services": 61.2,
+   "cost": 82.2,
+   "unknown": 0.126,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Universal",
+     "cms_option": "Universal",
+     "weight": 3699,
+     "access": 67.1,
+     "services": 53.3,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Universal EDO",
+     "cms_option": "Universal",
+     "weight": 3699,
+     "access": 67.1,
+     "services": 53.3,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.1
+    },
+    {
+     "option": "Fantasy",
+     "cms_option": "Fantasy",
+     "weight": 12502,
+     "access": 64.3,
+     "services": 62.5,
+     "cost": 75.4,
+     "cost_items": 60.9,
+     "risk_share": 89.9,
+     "unknown": 0.1
+    },
+    {
+     "option": "Energy",
+     "cms_option": "Energy Core",
+     "weight": 6536,
+     "access": 75.8,
+     "services": 67.5,
+     "cost": 88.3,
+     "cost_items": 76.6,
+     "risk_share": 100.0,
+     "unknown": 0.2
+    }
+   ],
+   "beneficiaries": 26436,
+   "ben_year": 2025,
+   "share": 0.289
+  },
+  {
+   "code": "UMVUZO",
+   "name": "Umvuzo",
+   "type": "restricted",
+   "access": 78.1,
+   "services": 75.4,
+   "cost": 85.2,
+   "unknown": 0.273,
+   "flag": false,
+   "weighted": true,
+   "plans": [
+    {
+     "option": "Ultra Affordable",
+     "cms_option": "Ultra Affordable",
+     "weight": 42639,
+     "access": 73.2,
+     "services": 70.2,
+     "cost": 94.3,
+     "cost_items": 88.6,
+     "risk_share": 100.0,
+     "unknown": 0.3
+    },
+    {
+     "option": "Standard",
+     "cms_option": "Standard",
+     "weight": 14264,
+     "access": 73.2,
+     "services": 78.9,
+     "cost": 94.3,
+     "cost_items": 88.6,
+     "risk_share": 100.0,
+     "unknown": 0.3
+    },
+    {
+     "option": "Activator",
+     "cms_option": "Activator",
+     "weight": 559,
+     "access": 86.5,
+     "services": 70.2,
+     "cost": 75.0,
+     "cost_items": 50.0,
+     "risk_share": 100.0,
+     "unknown": 0.3
+    },
+    {
+     "option": "Supreme",
+     "cms_option": "Supreme",
+     "weight": 45212,
+     "access": 83.3,
+     "services": 78.9,
+     "cost": 75.0,
+     "cost_items": 50.0,
+     "risk_share": 100.0,
+     "unknown": 0.3
+    },
+    {
+     "option": "Extreme",
+     "cms_option": "Extreme",
+     "weight": 4882,
+     "access": 84.5,
+     "services": 78.9,
+     "cost": 75.0,
+     "cost_items": 50.0,
+     "risk_share": 100.0,
+     "unknown": 0.2
+    }
+   ],
+   "beneficiaries": 107556,
+   "ben_year": 2025,
+   "share": 1.175
+  }
+ ],
+ "excluded": [
+  {
+   "code": "AECI",
+   "name": "AECI",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "ANGLOVAAL",
+   "name": "Anglovaal",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "BARLOWORLD",
+   "name": "Barloworld",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "BCIMAF",
+   "name": "BCIMAF",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "BP",
+   "name": "BP",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "CGMS",
+   "name": "CGMS",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "DEBEERS",
+   "name": "De Beers",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "ENGEN",
+   "name": "Engen",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "FISHMED",
+   "name": "Fishmed",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "FOODMED",
+   "name": "Foodmed",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "GLENCORE",
+   "name": "Glencore",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "GOLDENARROW",
+   "name": "Golden Arrow",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "IMPALA",
+   "name": "Impala",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "KEYHEALTH",
+   "name": "KeyHealth",
+   "type": "open",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "MAKOTI",
+   "name": "Makoti",
+   "type": "open",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "MALCOR",
+   "name": "Malcor",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "MASSMART",
+   "name": "Massmart",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "MULTICHOICE",
+   "name": "Multichoice",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "NETCARE",
+   "name": "Netcare",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "OMSMAF",
+   "name": "Old Mutual Staff",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "PARMED",
+   "name": "Parmed",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "PGGROUP",
+   "name": "PG Group",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "PICKNPAY",
+   "name": "Pick n Pay",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "POLMED",
+   "name": "POLMED",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "RANDWATER",
+   "name": "Rand Water",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "REMEDI",
+   "name": "Remedi",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "RUMED",
+   "name": "Rhodes University",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "SABC",
+   "name": "SABC",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "SABMAS",
+   "name": "SABMAS",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "SAMWUMED",
+   "name": "SAMWUMED",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "SASOLMED",
+   "name": "Sasolmed",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "SEDMED",
+   "name": "Sedmed",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "SISONKE",
+   "name": "Sisonke",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "SUREMED",
+   "name": "Suremed",
+   "type": "open",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "TFG",
+   "name": "TFG",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "TRANSMED",
+   "name": "Transmed",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "TSOGOSUN",
+   "name": "Tsogo Sun",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "UKZNMED",
+   "name": "UKZN",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "WCMAS",
+   "name": "WCMAS",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  },
+  {
+   "code": "WOOLTRU",
+   "name": "Wooltru",
+   "type": "restricted",
+   "reason": "No 2027 benefit document found"
+  }
+ ]
+}
