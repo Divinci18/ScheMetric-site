@@ -10,19 +10,28 @@
     <title>ScheMetric</title>
     <meta name="claude:search" content="An interactive dashboard of South African medical scheme data: industry trends, scheme profiles, side-by-side comparisons, a solvency and claims scorecard, PMB conditions and a searchable library of regulator circulars. Nature-toned light and dark design with animated contour-map hero, line charts and ranked bars." />
     <script>
-      try { const t = localStorage.getItem('ss-theme'); if (t) document.documentElement.dataset.theme = t; else if (matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'canopy'; } catch (e) {}
+      // The visitor's look, before the first paint. src/lib/settings.ts does the same once the site has loaded, and owns these keys
+      (function (d) {
+        var s = {}, old
+        try { s = JSON.parse(localStorage.getItem('schemetric-settings')) || {} } catch (e) {}
+        try { old = localStorage.getItem('ss-theme') } catch (e) {}
+        var t = s.theme || (old === 'canopy' ? 'dark' : old === 'fynbos' ? 'light' : 'system')
+        if (t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)) d.dataset.theme = 'canopy'
+        if (s.font && s.font !== 'inter') d.dataset.font = s.font
+        if (s.size && s.size !== 'standard') d.dataset.size = s.size
+        if (s.contrast === true) d.dataset.contrast = 'high'
+        if (s.vision && s.vision !== 'none') d.dataset.vision = s.vision
+      })(document.documentElement)
     </script>
-    <script type="module" crossorigin src="./assets/index-C1NtjKic.js"></script>
+    <script type="module" crossorigin src="./assets/index-CLcLfFQw.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
     <link rel="modulepreload" crossorigin href="./assets/react-Dp2Ehx7V.js">
-    <link rel="modulepreload" crossorigin href="./assets/icons-ChMJTD0R.js">
+    <link rel="modulepreload" crossorigin href="./assets/icons-UunBkw49.js">
     <link rel="modulepreload" crossorigin href="./assets/motion-CYT855UC.js">
+    <link rel="modulepreload" crossorigin href="./assets/look-B-U1_jsM.js">
     <link rel="modulepreload" crossorigin href="./assets/format-Cl7PWsK5.js">
-    <link rel="modulepreload" crossorigin href="./assets/ui-D8F7gGDd.js">
-    <link rel="modulepreload" crossorigin href="./assets/help-CzMP7op2.js">
-    <link rel="modulepreload" crossorigin href="./assets/metricNotes-krGumN3g.js">
-    <link rel="modulepreload" crossorigin href="./assets/charts-B2nD8Lyw.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-Dz4rb4Wk.css">
+    <link rel="modulepreload" crossorigin href="./assets/ui-CBHK0YQ-.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-D9Z5tXLq.css">
   </head>
   <body>
     <div id="root"></div>

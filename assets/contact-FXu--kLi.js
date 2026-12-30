@@ -1,0 +1,1 @@
+var e=`https://api.web3forms.com/submit`,t=e=>e.trim()?e.trim().split(/\s+/).length:0;function n(e,t=500){let n=0,r=/\S+/g,i;for(;i=r.exec(e);)if(n++,n===t)return e.slice(0,i.index+i[0].length);return e}export{n,t as r,e as t};
