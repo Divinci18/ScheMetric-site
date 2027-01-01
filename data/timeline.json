@@ -1,0 +1,1211 @@
+{
+ "checked": "2027-01-01",
+ "note": "Dates for Industry > Timelines that the site holds nowhere else. Court cases and reform milestones come from policy.json and amalgamations from amalgamations.json when the page is drawn: change those there, never here. date: YYYY-MM-DD, or YYYY-MM or YYYY when the day is not set ('when' says it in words, 'by' is the last month it covers). status: confirmed (the organiser or an official document gives the day), expected (planned, and may move), reported (the day it was first reported, or a day only the press gives). hide: milestones left out because another date here or a court case covers the same event, or because they say where things stand and not when. retitle: clearer names for milestones shown away from their tracker. Run scripts/check_timeline.ts after any change.",
+ "items": [
+  {
+   "id": "cms-new-options-2026",
+   "date": "2025-09-16",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "New Options for 2026 Due at the CMS",
+   "detail": "Last day for schemes to apply for new benefit options and efficiency-discounted options starting on 1 January 2026.",
+   "sources": [
+    {
+     "label": "CMS Circular 24 of 2025",
+     "url": "https://www.medicalschemes.co.za/download/3770/2025-circulars-archive/30179/circular-24-of-2025.pdf"
+    }
+   ]
+  },
+  {
+   "id": "launch-bonitas-2026",
+   "date": "2025-09-23",
+   "kind": "launch",
+   "status": "reported",
+   "title": "Bonitas Announces 2026 Contributions",
+   "schemes": [
+    "BONITAS"
+   ],
+   "detail": "Bonitas announced its contributions and benefits for 2026.",
+   "sources": [
+    {
+     "label": "BusinessTech",
+     "url": "https://businesstech.co.za/news/?p=838198"
+    },
+    {
+     "label": "Cover",
+     "url": "https://www.cover.co.za/news/bonitas-unveils-2026-product-range"
+    }
+   ],
+   "page": "/scheme/BONITAS"
+  },
+  {
+   "id": "launch-dhms-2026",
+   "date": "2025-09-30",
+   "kind": "launch",
+   "status": "reported",
+   "title": "DHMS Announces 2026 Contributions",
+   "schemes": [
+    "DHMS"
+   ],
+   "detail": "DHMS announced its contribution increase for 2026.",
+   "sources": [
+    {
+     "label": "FAnews",
+     "url": "https://www.fanews.co.za/article/healthcare/6/medical-schemes/1078/discovery-health-medical-scheme-defers-2026-contribution-increases-to-april-and-unveils-new-plans-for-young-families-plus-richer-day-to-day-benefits/42564"
+    }
+   ],
+   "page": "/scheme/DHMS"
+  },
+  {
+   "id": "cms-changes-2026",
+   "date": "2025-10-01",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "2026 Contribution & Benefit Changes Due at the CMS",
+   "detail": "Last day for schemes to send the CMS their contribution and benefit changes for 2026.",
+   "sources": [
+    {
+     "label": "CMS Circular 24 of 2025",
+     "url": "https://www.medicalschemes.co.za/download/3770/2025-circulars-archive/30179/circular-24-of-2025.pdf"
+    }
+   ]
+  },
+  {
+   "id": "member-profmed-nominations-2026",
+   "date": "2026-01-30",
+   "time": "15:30",
+   "kind": "member",
+   "status": "confirmed",
+   "title": "Profmed Trustee Nominations Close",
+   "schemes": [
+    "PROFMED"
+   ],
+   "detail": "Last day to nominate trustees for Profmed’s 2026 election.",
+   "sources": [
+    {
+     "label": "Profmed",
+     "url": "https://profmed.co.za/about-profmed-medical-aid/corporate-governance/trustee-nominations/"
+    }
+   ]
+  },
+  {
+   "id": "cms-indicators-2026-jan",
+   "date": "2026-03-13",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "January 2026 Monthly Indicators Due",
+   "detail": "Last day for every scheme to send the CMS its monthly figures for January 2026. A scheme that misses it can be charged a penalty for each day it is late.",
+   "sources": [
+    {
+     "label": "CMS Circular 6 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/30877/circular-6-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-sanac-2025",
+   "date": "2026-03-18",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "HIV, TB & STI Data for 2025 Due",
+   "detail": "Last day for schemes to send the South African National AIDS Council (SANAC) data for January to December 2025.",
+   "sources": [
+    {
+     "label": "CMS Circular 8 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/30896/circular-8-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-indicators-2026-feb",
+   "date": "2026-03-27",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "February 2026 Monthly Indicators Due",
+   "detail": "Last day for every scheme to send the CMS its monthly figures for February 2026. A scheme that misses it can be charged a penalty for each day it is late.",
+   "sources": [
+    {
+     "label": "CMS Circular 6 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/30877/circular-6-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-agm-notice-2026",
+   "date": "2026-04-17",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "2026 AGM Dates Due at the CMS",
+   "detail": "Last day for schemes to tell the CMS when and how they would hold their 2026 annual general meeting (AGM), and whether they would elect trustees.",
+   "sources": [
+    {
+     "label": "CMS Circular 3 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/30787/circular-3-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-utilisation-open-2026",
+   "date": "2026-04-17",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "Healthcare Utilisation Return Opens",
+   "detail": "First day for schemes to send the CMS their 2025 healthcare utilisation data.",
+   "sources": [
+    {
+     "label": "CMS Circular 11 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31026/circular-11-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-indicators-2026-mar",
+   "date": "2026-04-24",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "March 2026 Monthly Indicators Due",
+   "detail": "Last day for every scheme to send the CMS its monthly figures for March 2026. A scheme that misses it can be charged a penalty for each day it is late.",
+   "sources": [
+    {
+     "label": "CMS Circular 6 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/30877/circular-6-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-auditor-comments-2026",
+   "date": "2026-04-30",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "Comments Close: Auditor Independence",
+   "detail": "Last day to comment on the CMS’s proposals on changing auditors and on economic inclusion. The first deadline was 30 January 2026.",
+   "sources": [
+    {
+     "label": "CMS Circular 1 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/30755/circular-1-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-fasr-part1-2026",
+   "date": "2026-05-08",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "2025 Financial Return: Part 1 Due",
+   "detail": "Last day for schemes to finalise Part 1 of the 2025 financial annual statutory return.",
+   "sources": [
+    {
+     "label": "CMS Circular 13 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31043/circular-13-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-indicators-2026-apr",
+   "date": "2026-05-22",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "April 2026 Monthly Indicators Due",
+   "detail": "Last day for every scheme to send the CMS its monthly figures for April 2026. A scheme that misses it can be charged a penalty for each day it is late.",
+   "sources": [
+    {
+     "label": "CMS Circular 6 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/30877/circular-6-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-fasr-2026",
+   "date": "2026-05-29",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "2025 Financial & Utilisation Returns Due",
+   "detail": "Last day for schemes to send the CMS the signed 2025 financial annual statutory return, and their 2025 healthcare utilisation data.",
+   "sources": [
+    {
+     "label": "CMS Circular 13 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31043/circular-13-of-2026.pdf"
+    },
+    {
+     "label": "CMS Circular 11 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31026/circular-11-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-utilisation-resubmit-2026",
+   "date": "2026-06-12",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "Corrected Utilisation Data Due",
+   "detail": "Last day for schemes to correct and resend their 2025 healthcare utilisation data.",
+   "sources": [
+    {
+     "label": "CMS Circular 11 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31026/circular-11-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "member-agm-2026",
+   "date": "2026-06-25",
+   "kind": "member",
+   "status": "confirmed",
+   "title": "DHMS & Fedhealth Annual General Meetings",
+   "schemes": [
+    "DHMS",
+    "FEDHEALTH"
+   ],
+   "detail": "Both schemes held their 2026 annual general meeting: DHMS at 09:00 and Fedhealth at 13:00.",
+   "sources": [
+    {
+     "label": "DHMS notices",
+     "url": "https://www.discovery.co.za/medical-aid/notices"
+    },
+    {
+     "label": "Fedhealth AGM page",
+     "url": "https://www.fedhealth.co.za/agm-zone/"
+    }
+   ]
+  },
+  {
+   "id": "cms-indicators-2026-may",
+   "date": "2026-06-26",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "May 2026 Monthly Indicators Due",
+   "detail": "Last day for every scheme to send the CMS its monthly figures for May 2026. A scheme that misses it can be charged a penalty for each day it is late.",
+   "sources": [
+    {
+     "label": "CMS Circular 6 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/30877/circular-6-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-utilisation-signoff-2026",
+   "date": "2026-07-03",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "Utilisation Return Sign-Off Due",
+   "detail": "Last day for principal officers and trustees to sign off the 2025 healthcare utilisation return.",
+   "sources": [
+    {
+     "label": "CMS Circular 11 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31026/circular-11-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "event-bhf-2026",
+   "date": "2026-07-04",
+   "end": "2026-07-08",
+   "kind": "event",
+   "status": "confirmed",
+   "title": "BHF Annual Conference 2026",
+   "place": "Cape Town International Convention Centre",
+   "detail": "The 25th annual conference of the Board of Healthcare Funders (BHF).",
+   "sources": [
+    {
+     "label": "Wesgro",
+     "url": "https://www.wesgro.co.za/convention-bureau/events/25th-annual-bhf-conference"
+    }
+   ]
+  },
+  {
+   "id": "cms-indicators-2026-jun",
+   "date": "2026-07-24",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "June 2026 Monthly Indicators Due",
+   "detail": "Last day for every scheme to send the CMS its monthly figures for June 2026. A scheme that misses it can be charged a penalty for each day it is late.",
+   "sources": [
+    {
+     "label": "CMS Circular 6 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/30877/circular-6-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-accreditation-comments-2026",
+   "date": "2026-07-31",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "Comments Close: Administrator & MCO Standards",
+   "detail": "Last day to comment on the CMS’s revised accreditation standards for administrators and managed care organisations (MCOs). The first deadline was 26 June 2026.",
+   "sources": [
+    {
+     "label": "CMS Circular 17 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31162/circular-17-of-2026.pdf"
+    },
+    {
+     "label": "CMS Circular 16 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31157/circular-16-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-indicators-2026-jul",
+   "date": "2026-08-28",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "July 2026 Monthly Indicators Due",
+   "detail": "Last day for every scheme to send the CMS its monthly figures for July 2026. A scheme that misses it can be charged a penalty for each day it is late.",
+   "sources": [
+    {
+     "label": "CMS Circular 6 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/30877/circular-6-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-new-options-2027",
+   "date": "2026-09-01",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "New Options for 2027 Due at the CMS",
+   "detail": "Last day for schemes to apply for new benefit options and efficiency-discounted options starting on 1 January 2027.",
+   "sources": [
+    {
+     "label": "CMS Circular 20 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31256/circular-20-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "policy-sep-2027",
+   "date": "2026-09-08",
+   "kind": "policy",
+   "status": "confirmed",
+   "title": "Comments Close: 2027 Medicine Price Adjustment",
+   "detail": "Last day to comment on the yearly change to the single exit price (SEP) of medicines for 2027. We found no final figure yet.",
+   "sources": [
+    {
+     "label": "Polity, Government Gazette notice",
+     "url": "https://www.polity.org.za/article/medicines-and-substances-act-annual-single-exit-price-adjustment-of-medicines-and-scheduled-substances-for-2027-comment-by-08-sep-2026-2026-06-12"
+    }
+   ]
+  },
+  {
+   "id": "launch-fedhealth-2027",
+   "date": "2026-09-15",
+   "kind": "launch",
+   "status": "reported",
+   "title": "Fedhealth Announces 2027 Plans",
+   "schemes": [
+    "FEDHEALTH"
+   ],
+   "detail": "The first open scheme to publish its plans for 2027, as far as we found.",
+   "sources": [
+    {
+     "label": "Fedhealth, for brokers",
+     "url": "https://www.fedhealth.co.za/broker-news/medical-aid-that-delivers-true-valuethe-broader-fedhealth-story-advisers-can-take-into-2027/"
+    },
+    {
+     "label": "MedicalAidZA",
+     "url": "https://medicalaidza.co.za/medical-aid/medical-aid-increases-2027/"
+    }
+   ],
+   "page": "/scheme/FEDHEALTH"
+  },
+  {
+   "id": "cms-sanac-h1-2026",
+   "date": "2026-09-24",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "HIV, TB & STI Data for Early 2026 Due",
+   "detail": "Last day for schemes to send the South African National AIDS Council (SANAC) data for January to June 2026.",
+   "sources": [
+    {
+     "label": "CMS Circular 24 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31327/circular-24-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-indicators-2026-aug",
+   "date": "2026-09-25",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "August 2026 Monthly Indicators Due",
+   "detail": "Last day for every scheme to send the CMS its monthly figures for August 2026. A scheme that misses it can be charged a penalty for each day it is late.",
+   "sources": [
+    {
+     "label": "CMS Circular 6 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/30877/circular-6-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-phc-session-2026",
+   "date": "2026-09-29",
+   "time": "09:00 to 12:00",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "CMS Session on Primary Care Costing Data",
+   "place": "Microsoft Teams",
+   "detail": "An online session for schemes on the data the CMS asked for to cost a primary healthcare package.",
+   "sources": [
+    {
+     "label": "CMS Circular 26 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31339/circular-26-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "launch-medshield-2027",
+   "date": "2026-09-29",
+   "kind": "launch",
+   "status": "reported",
+   "title": "Medshield Announces 2027 Benefits",
+   "schemes": [
+    "MEDSHIELD"
+   ],
+   "detail": "Medshield announced its 2027 benefit options and contributions.",
+   "sources": [
+    {
+     "label": "Medshield on Bizcommunity",
+     "url": "https://www.bizcommunity.com/article/medshield-2027-building-on-momentum-delivering-greater-value-303338a"
+    }
+   ],
+   "page": "/scheme/MEDSHIELD"
+  },
+  {
+   "id": "launch-sizwe-2027",
+   "date": "2026-09-29",
+   "kind": "launch",
+   "status": "confirmed",
+   "title": "Sizwe Hosmed Launches 2027 Plans",
+   "schemes": [
+    "SIZWEHOSMED"
+   ],
+   "detail": "The curator gave this day for the launch of the scheme’s 2027 plans.",
+   "sources": [
+    {
+     "label": "Sizwe Hosmed, curator’s update",
+     "url": "https://sizwehosmed.co.za/curators-update-2027-product-launch/"
+    }
+   ],
+   "page": "/scheme/SIZWEHOSMED"
+  },
+  {
+   "id": "launch-bestmed-2027",
+   "date": "2026-09-30",
+   "kind": "launch",
+   "status": "reported",
+   "title": "Bestmed Announces 2027 Contributions",
+   "schemes": [
+    "BESTMED"
+   ],
+   "detail": "Bestmed’s increase and plan changes for 2027 were first reported on this day.",
+   "sources": [
+    {
+     "label": "BusinessTech",
+     "url": "https://businesstech.co.za/news/lifestyle/877621/bestmed-medical-aid-announces-price-hikes-and-plan-changes-for-2027/"
+    }
+   ],
+   "page": "/scheme/BESTMED"
+  },
+  {
+   "id": "launch-momentum-2027",
+   "date": "2026-09-30",
+   "kind": "launch",
+   "status": "reported",
+   "title": "Momentum Announces 2027 Contributions",
+   "schemes": [
+    "MOMENTUM"
+   ],
+   "detail": "Momentum Medical Scheme’s increase for 2027 was first reported on this day.",
+   "sources": [
+    {
+     "label": "BusinessTech",
+     "url": "https://businesstech.co.za/news/business/877584/momentum-health-announces-price-hikes-for-2027/"
+    }
+   ],
+   "page": "/scheme/MOMENTUM"
+  },
+  {
+   "id": "cms-changes-2027",
+   "date": "2026-10-01",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "2027 Contribution & Benefit Changes Due at the CMS",
+   "detail": "Last day for schemes to send the CMS their contribution and benefit changes for 2027.",
+   "sources": [
+    {
+     "label": "CMS Circular 20 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31256/circular-20-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "launch-dhms-2027",
+   "date": "2026-10-01",
+   "kind": "launch",
+   "status": "reported",
+   "title": "DHMS Announces 2027 Contributions",
+   "schemes": [
+    "DHMS"
+   ],
+   "detail": "DHMS’s increases for 2027 and its new Active Core plan were reported on this day.",
+   "sources": [
+    {
+     "label": "EWN",
+     "url": "https://www.ewn.co.za/2026/10/01/discovery-health-ceo-explains-above-inflation-increases-for-2027"
+    },
+    {
+     "label": "BusinessTech",
+     "url": "https://businesstech.co.za/news/lifestyle/877930/discovery-health-reveals-medical-aid-price-increases-for-2027/"
+    }
+   ],
+   "page": "/scheme/DHMS"
+  },
+  {
+   "id": "launch-medihelp-2027",
+   "date": "2026-10-01",
+   "kind": "launch",
+   "status": "reported",
+   "title": "Medihelp Presents 2027 Plans",
+   "schemes": [
+    "MEDIHELP"
+   ],
+   "detail": "Medihelp published its 2027 plans on this day.",
+   "sources": [
+    {
+     "label": "Medihelp",
+     "url": "https://www.medihelp.co.za/showcase/blog/medihelp-2027"
+    }
+   ],
+   "page": "/scheme/MEDIHELP"
+  },
+  {
+   "id": "launch-bonitas-2027",
+   "date": "2026-10-02",
+   "kind": "launch",
+   "status": "confirmed",
+   "title": "Bonitas Launches 2027 Plans",
+   "schemes": [
+    "BONITAS"
+   ],
+   "detail": "Bonitas presented its 2027 contributions and benefits at its product launch.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/bonitas-raises-contributions-by-8-7-as-new-service-model-takes-shape/"
+    }
+   ],
+   "page": "/scheme/BONITAS"
+  },
+  {
+   "id": "cms-phc-data-2026",
+   "date": "2026-10-15",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "Primary Care Costing Data Due",
+   "detail": "Last day for schemes to send membership and claims data for 2023 to 2025. The CMS asked again, with a revised request, on 2 December 2026.",
+   "sources": [
+    {
+     "label": "CMS Circular 26 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31339/circular-26-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-indicators-2026-sep",
+   "date": "2026-10-30",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "September 2026 Monthly Indicators Due",
+   "detail": "Last day for every scheme to send the CMS its monthly figures for September 2026. A scheme that misses it can be charged a penalty for each day it is late.",
+   "sources": [
+    {
+     "label": "CMS Circular 6 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/30877/circular-6-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "member-options-oct-2026",
+   "date": "2026-10-31",
+   "kind": "member",
+   "status": "confirmed",
+   "title": "Last Day to Change Option: Bonitas, State Employees",
+   "schemes": [
+    "BONITAS"
+   ],
+   "detail": "For Bonitas members paid through the government payroll (Persal) who wanted another option for 2027.",
+   "sources": [
+    {
+     "label": "Bonitas change form",
+     "url": "https://www.bonitas.co.za/wp-content/uploads/2026/11/2027-Change-of-option-form.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-dsp-workshop-2026",
+   "date": "2026-11-11",
+   "time": "09:30 to 16:00",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "CMS Workshop on Designated Service Providers",
+   "place": "Microsoft Teams",
+   "detail": "The first step towards an industry code of conduct on designated service provider (DSP) arrangements. Later steps have no dates yet.",
+   "sources": [
+    {
+     "label": "CMS Circular 25 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31335/circular-25-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-aqi-2026",
+   "date": "2026-11-20",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "Auditor Approval Submissions Due for 2026",
+   "detail": "Last day for schemes to send the CMS their audit quality assessments, so it can approve their auditors for the 2026 financial year. Submissions opened on 21 October 2026.",
+   "sources": [
+    {
+     "label": "CMS Circular 30 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31399/circular-30-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-indicators-2026-oct",
+   "date": "2026-11-27",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "October 2026 Monthly Indicators Due",
+   "detail": "Last day for every scheme to send the CMS its monthly figures for October 2026. A scheme that misses it can be charged a penalty for each day it is late.",
+   "sources": [
+    {
+     "label": "CMS Circular 6 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/30877/circular-6-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "member-options-nov-2026",
+   "date": "2026-11-30",
+   "kind": "member",
+   "status": "reported",
+   "title": "Last Day to Change Option: Bonitas, Fedhealth, Momentum & Medihelp State Employees",
+   "schemes": [
+    "BONITAS",
+    "FEDHEALTH",
+    "MOMENTUM",
+    "MEDIHELP"
+   ],
+   "detail": "For members who wanted another option for 2027. The Bonitas and Fedhealth dates are on their own forms. The others are as reported.",
+   "sources": [
+    {
+     "label": "Bonitas change form",
+     "url": "https://www.bonitas.co.za/wp-content/uploads/2026/11/2027-Change-of-option-form.pdf"
+    },
+    {
+     "label": "Fedhealth option form",
+     "url": "https://www.fedhealth.co.za/wp-content/uploads/2026/09/Fedhealth_Option-Selection-Form_2027.pdf"
+    },
+    {
+     "label": "BusinessTech",
+     "url": "https://businesstech.co.za/news/business/881709/deadline-for-medical-aid-members-in-south-africa/"
+    }
+   ]
+  },
+  {
+   "id": "member-options-gems-2026",
+   "date": "2026-12-01",
+   "end": "2026-12-31",
+   "kind": "member",
+   "status": "reported",
+   "title": "GEMS Option Change Period",
+   "schemes": [
+    "GEMS"
+   ],
+   "detail": "GEMS members could pick another option for 2027 from 1 to 31 December 2026.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/gems-sets-7-5-contribution-increase-amid-union-tensions/"
+    }
+   ]
+  },
+  {
+   "id": "launch-gems-2027",
+   "date": "2026-12-14",
+   "kind": "launch",
+   "status": "reported",
+   "title": "GEMS Announces 2027 Contributions",
+   "schemes": [
+    "GEMS"
+   ],
+   "detail": "GEMS’s increase for 2027 was reported on this day. The scheme first proposed it on 20 October 2026.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/gems-sets-7-5-contribution-increase-amid-union-tensions/"
+    }
+   ],
+   "page": "/scheme/GEMS"
+  },
+  {
+   "id": "amalgamation-comments-2026",
+   "date": "2026-12-15",
+   "kind": "amalgamation",
+   "status": "confirmed",
+   "title": "Comments Close: Momentum & Suremed",
+   "schemes": [
+    "MOMENTUM",
+    "SUREMED"
+   ],
+   "detail": "Last day to comment on or object to the plan for Suremed to join Momentum Medical Scheme. It opened on 21 October 2026.",
+   "sources": [
+    {
+     "label": "CMS Circular 29 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31397/circular-29-of-2026.pdf"
+    }
+   ],
+   "page": "/tools/amalgamation-explorer"
+  },
+  {
+   "id": "member-options-15dec-2026",
+   "date": "2026-12-15",
+   "kind": "member",
+   "status": "reported",
+   "title": "Last Day to Change Option: Medihelp, Profmed & KeyHealth",
+   "schemes": [
+    "MEDIHELP",
+    "PROFMED",
+    "KEYHEALTH"
+   ],
+   "detail": "For members who wanted another option for 2027. Medihelp’s state employees had an earlier date.",
+   "sources": [
+    {
+     "label": "BusinessTech",
+     "url": "https://businesstech.co.za/news/business/881709/deadline-for-medical-aid-members-in-south-africa/"
+    }
+   ]
+  },
+  {
+   "id": "cms-phc-data-revised-2026",
+   "date": "2026-12-23",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "Revised Primary Care Costing Data Due",
+   "detail": "Schemes had 21 days from 2 December 2026 to send the CMS their data, which comes to this day. The CMS may give a scheme up to 14 days more.",
+   "sources": [
+    {
+     "label": "CMS Circular 36 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31501/circular-36-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "member-options-31dec-2026",
+   "date": "2026-12-31",
+   "kind": "member",
+   "status": "reported",
+   "title": "Last Day to Change Option: Bestmed & Medshield",
+   "schemes": [
+    "BESTMED",
+    "MEDSHIELD"
+   ],
+   "detail": "For members who wanted another option for 2027. The Medshield date is on its own form. The Bestmed date is as reported.",
+   "sources": [
+    {
+     "label": "Medshield option form",
+     "url": "https://medshield.co.za/wp-content/uploads/2026/10/MSD-FR-MEM-011-v1-2026-MEM08-Option-Change-Request.pdf"
+    },
+    {
+     "label": "BusinessTech",
+     "url": "https://businesstech.co.za/news/business/881709/deadline-for-medical-aid-members-in-south-africa/"
+    }
+   ]
+  },
+  {
+   "id": "launch-mint-opens",
+   "date": "2027",
+   "when": "First half of 2027",
+   "by": "2027-06",
+   "kind": "launch",
+   "status": "expected",
+   "title": "Mint Medical Scheme Opens",
+   "detail": "The company behind Mint expects to launch it in the first half of 2027, likely in April. Options and contributions will be announced before then.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/south-africa-gets-its-first-new-medical-scheme-in-20-years/"
+    },
+    {
+     "label": "TimesLIVE",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-09-regulator-approves-first-new-medical-scheme-in-two-decades/"
+    }
+   ]
+  },
+  {
+   "id": "policy-tariffs-2027",
+   "date": "2027",
+   "when": "First quarter of 2027",
+   "by": "2027-03",
+   "kind": "policy",
+   "status": "expected",
+   "title": "Draft Rules on Tariff Negotiations",
+   "detail": "The CMS expects new draft regulations that would let schemes and providers negotiate tariffs together.",
+   "sources": [
+    {
+     "label": "Business Day",
+     "url": "https://www.businessday.co.za/news/health/2026-12-11-medical-schemes-regulator-expects-new-tariff-negotiating-proposals-to-be-flighted-in-2027/"
+    }
+   ]
+  },
+  {
+   "id": "launch-mint-registered",
+   "date": "2027-01-01",
+   "kind": "launch",
+   "status": "confirmed",
+   "title": "Mint Medical Scheme’s Registration Starts",
+   "detail": "A new open scheme, registered from this day. It has not opened to members yet.",
+   "sources": [
+    {
+     "label": "CMS Circular 32 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31408/circular-32-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "member-benefits-2027",
+   "date": "2027-01-01",
+   "kind": "member",
+   "status": "confirmed",
+   "title": "2027 Benefits & Contributions Start",
+   "detail": "The day most schemes’ 2027 benefits and contributions start, and the day option changes take effect.",
+   "sources": [
+    {
+     "label": "CMS Circular 37 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31526/circular-37-of-2026.pdf"
+    },
+    {
+     "label": "CMS Circular 20 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31256/circular-20-of-2026.pdf"
+    }
+   ],
+   "page": "/schemes/contributions"
+  },
+  {
+   "id": "cms-indicators-2026-nov",
+   "date": "2027-01-08",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "November 2026 Monthly Indicators Due",
+   "detail": "Last day for every scheme to send the CMS its monthly figures for November 2026. A scheme that misses it can be charged a penalty for each day it is late.",
+   "sources": [
+    {
+     "label": "CMS Circular 6 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/30877/circular-6-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-pmb-asthma-2027",
+   "date": "2027-01-22",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "Comments Close: PMB Guidelines for Asthma & Low Birth Weight",
+   "detail": "Last day to comment on two draft prescribed minimum benefit (PMB) guidelines: asthma, and low birth weight with respiratory distress. Comments go to the CMS by email, by close of business.",
+   "sources": [
+    {
+     "label": "CMS Circular 35 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31475/circular-35-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "member-dhms-nominations-2027",
+   "date": "2027-01-27",
+   "time": "12:00",
+   "kind": "member",
+   "status": "confirmed",
+   "title": "DHMS Trustee Nominations Close",
+   "schemes": [
+    "DHMS"
+   ],
+   "detail": "Last day for DHMS members to nominate trustees for the 2027 election. Forms must reach the Independent Electoral Body by midday.",
+   "sources": [
+    {
+     "label": "DHMS call for nominations",
+     "url": "https://www.discovery.co.za/wcm/discoverycoza/assets/medical-aid/about-dhms/2027/dhms-call-for-nominations.pdf"
+    }
+   ],
+   "page": "/scheme/DHMS"
+  },
+  {
+   "id": "policy-sona-2027",
+   "date": "2027-02-11",
+   "time": "19:00",
+   "kind": "policy",
+   "status": "confirmed",
+   "title": "State of the Nation Address",
+   "place": "Cape Town City Hall",
+   "detail": "The President sets out the government’s plans for the year, which can include National Health Insurance (NHI).",
+   "sources": [
+    {
+     "label": "Parliament",
+     "url": "https://www.parliament.gov.za/press-releases/reminder-online-media-accreditation-now-open-sona-2027"
+    },
+    {
+     "label": "Parliament’s 2027 programme",
+     "url": "https://www.parliament.gov.za/storage/app/media/Programmes/2026/12-december/04-12-2026/Parliamentary_Programme_Framework_2027.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cms-indicators-2026-dec",
+   "date": "2027-02-12",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "December 2026 Monthly Indicators Due",
+   "detail": "Last day for every scheme to send the CMS its monthly figures for December 2026. A scheme that misses it can be charged a penalty for each day it is late.",
+   "sources": [
+    {
+     "label": "CMS Circular 6 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/30877/circular-6-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "policy-budget-2027",
+   "date": "2027-02-24",
+   "kind": "policy",
+   "status": "confirmed",
+   "title": "2027 Budget Speech",
+   "detail": "The Budget sets medical tax credits for the year and any money for NHI.",
+   "sources": [
+    {
+     "label": "Parliament’s 2027 programme",
+     "url": "https://www.parliament.gov.za/storage/app/media/Programmes/2026/12-december/04-12-2026/Parliamentary_Programme_Framework_2027.pdf"
+    }
+   ],
+   "page": "/tools/medical-tax-credit"
+  },
+  {
+   "id": "cms-afs-2027",
+   "date": "2027-04-30",
+   "kind": "cms",
+   "status": "confirmed",
+   "title": "2026 Annual Financial Statements Due",
+   "detail": "The Medical Schemes Act gives a scheme four months after its financial year to send the Registrar its audited statements. For a year that ended on 31 December 2026, that is this day.",
+   "sources": [
+    {
+     "label": "Medical Schemes Act, section 37(1)",
+     "url": "https://www.acts.co.za/medical-schemes-act-1998/37__annual_financial_statements"
+    }
+   ]
+  },
+  {
+   "id": "cms-levy-1-2027",
+   "date": "2027-04-30",
+   "kind": "cms",
+   "status": "expected",
+   "title": "First CMS Levy Payment for 2027/28",
+   "detail": "Proposed last day for schemes to pay the first half of the levy that funds the CMS. The CMS proposed R60.06 a principal member for the year. We found no final notice yet.",
+   "sources": [
+    {
+     "label": "CMS Circular 34 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31455/circular-34-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "policy-hpcsa-2027",
+   "date": "2027-05-31",
+   "kind": "policy",
+   "status": "reported",
+   "title": "HPCSA Employer Approval Rule Applies",
+   "detail": "Health practitioners have until this day to make sure an employer that is not itself registered has the approval of the Health Professions Council of South Africa (HPCSA).",
+   "sources": [
+    {
+     "label": "Occupational Therapy Association of South Africa",
+     "url": "https://www.otasa.org.za/hpcsa-key-2026-ethical-rule-changes/"
+    }
+   ]
+  },
+  {
+   "id": "member-dhms-agm-2027",
+   "date": "2027-06-24",
+   "kind": "member",
+   "status": "confirmed",
+   "title": "DHMS Annual General Meeting",
+   "schemes": [
+    "DHMS"
+   ],
+   "detail": "DHMS’s 2027 annual general meeting, where principal members vote for trustees. They can attend online.",
+   "sources": [
+    {
+     "label": "DHMS call for nominations",
+     "url": "https://www.discovery.co.za/wcm/discoverycoza/assets/medical-aid/about-dhms/2027/dhms-call-for-nominations.pdf"
+    }
+   ],
+   "page": "/scheme/DHMS"
+  },
+  {
+   "id": "cms-levy-2-2027",
+   "date": "2027-06-30",
+   "kind": "cms",
+   "status": "expected",
+   "title": "Second CMS Levy Payment for 2027/28",
+   "detail": "Proposed last day for schemes to pay the second half of the levy that funds the CMS. We found no final notice yet.",
+   "sources": [
+    {
+     "label": "CMS Circular 34 of 2026",
+     "url": "https://www.medicalschemes.co.za/download/3819/2026-circulars-current/31455/circular-34-of-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "member-sizwe-curatorship-2027",
+   "date": "2027-09",
+   "kind": "member",
+   "status": "expected",
+   "title": "Sizwe Hosmed’s Curatorship Expected to End",
+   "schemes": [
+    "SIZWEHOSMED"
+   ],
+   "detail": "The scheme expects its curatorship to end in September 2027. That depends on the regulator.",
+   "sources": [
+    {
+     "label": "Moonstone",
+     "url": "https://www.moonstone.co.za/sizwe-hosmed-enters-2027-with-40-solvency-and-self-administration-in-place/"
+    }
+   ],
+   "page": "/scheme/SIZWEHOSMED"
+  },
+  {
+   "id": "policy-uhc-2027",
+   "date": "2027-09",
+   "kind": "policy",
+   "status": "confirmed",
+   "title": "UN High-Level Meeting on Universal Health Coverage",
+   "detail": "World leaders meet on universal health coverage (UHC) for the third time. The day is not set.",
+   "sources": [
+    {
+     "label": "UHC2030",
+     "url": "https://www.uhc2030.org/advocacy/un-high-level-meetings/2027-uhc-hlm/"
+    }
+   ],
+   "page": "/industry/uhc"
+  },
+  {
+   "id": "event-hasa-2027",
+   "date": "2027-09-08",
+   "end": "2027-09-09",
+   "kind": "event",
+   "status": "confirmed",
+   "title": "HASA Conference 2027",
+   "place": "Sandton Convention Centre",
+   "detail": "The annual conference of the Hospital Association of South Africa (HASA).",
+   "sources": [
+    {
+     "label": "HASA Conference",
+     "url": "https://conferencehasa.co.za/"
+    }
+   ]
+  },
+  {
+   "id": "event-whx-2027",
+   "date": "2027-10-06",
+   "end": "2027-10-08",
+   "kind": "event",
+   "status": "confirmed",
+   "title": "WHX Johannesburg 2027",
+   "place": "Gallagher Convention Centre, Johannesburg",
+   "detail": "A healthcare trade show and conference, formerly Africa Health.",
+   "sources": [
+    {
+     "label": "World Health Expo",
+     "url": "https://www.worldhealthexpo.com/events/healthcare/johannesburg/en/home.html"
+    }
+   ]
+  }
+ ],
+ "hide": [
+  "pmb-review|2019-09|Health Market Inquiry Recommendations",
+  "phc-package|2019-09|HMI Base Package Recommendation",
+  "ref|2019-09|HMI Recommends Risk Adjustment",
+  "high-cost-pools|2019-09|HMI Proposes Reinsurance Facility",
+  "reference-pricing|2019-09|HMI Report: Pricing & HTA",
+  "phc-package|2016|Proposed in PMB Review",
+  "demarcation|2017-04-01|Regulations & Exemption Take Effect",
+  "phc-package|2018-02-08|Service-Based Framework",
+  "phc-package|2019-11-27|Draft PHC Services and Call for Data",
+  "lcbo|2022-08|BHF Court Application",
+  "demarcation|2023-11-22|LCBO Guidelines Given to Minister",
+  "ref|2024-05-15|NHI Act Signed",
+  "reference-pricing|2024-05-15|NHI Act: Formulary & HTA",
+  "nhi-fund|2024-05-15|Act Creates the Fund on Paper",
+  "nhi-regulations|2024-05-15|Act Signed, Commencement Left to Proclamation",
+  "nhi-phc|2024-05-15|Contracting Units Defined in Law",
+  "nhi-benefits-pricing|2024-05-15|Committees and Procurement Unit in Law",
+  "nhi-schemes-role|2024-05-15|Section 33 Enacted",
+  "demarcation|2025-03|Two-Year Extension to March 2027",
+  "nhi-regulations|2025-03-06|Draft Fund Governance Regulations",
+  "nhi-benefits-pricing|2025-03-06|Pricing Committee Rules Drafted",
+  "lcbo|2025-04-01|High Court Dismisses BHF Case",
+  "demarcation|2025-04-01|High Court Dismisses BHF LCBO Case",
+  "nhi-regulations|2025-06-06|Comment Period Closes",
+  "nhi|2025-08|Constitutional Court Challenges Filed",
+  "nhi|2026-02-24|Proclamation Paused by Court Order",
+  "nhi-regulations|2026-02-24|Proclamation Paused by Court Order",
+  "nhi-phc|2026-03-31|Doctor Contracting Not Started",
+  "nhi|2026-05-05|Constitutional Court Hearing",
+  "hmi|2026-05-18|Certificate of Need Struck Down",
+  "phc-package|2026-08|Shift to Service-Based Package Announced",
+  "phc-package|2026-09-14|Call for 2023-2025 Data",
+  "phc-package|2026-10-16|PMB Reform Discussion Paper",
+  "high-cost-pools|2026-10-29|KeyHealth Ultomiris Ruling",
+  "high-cost-pools|2026-11|KeyHealth Further Appeal Intended",
+  "ref|2026-11-27|Constitutional Court NHI Judgment",
+  "nhi|2026-11-27|Constitutional Court Dismisses Procedural Challenges",
+  "nhi-regulations|2026-11-27|Undertakings Lapse After Judgments",
+  "hmi|2026|CMS Implementation Dashboard",
+  "nhi|2026-12|Proclamation and NHI Fund Board",
+  "nhi-fund|2026-12|Fund and Board Still Not Established",
+  "nhi-funding|2026-12|Fund Budget",
+  "nhi-regulations|2026-12|Proclamation of Sections",
+  "nhi-phc|2026-12|Facilities and Start Date",
+  "nhi-benefits-pricing|2026-12|Statutory Committees and Procurement Unit",
+  "uhc-sdg|2027|Third UN High-Level Meeting on UHC",
+  "demarcation|2027-03-31|Current Exemption Ends",
+  "nhi-funding|2028|Phase 2 Resource Mobilisation",
+  "nhi-regulations|2028|Phase 2 Ends"
+ ],
+ "retitle": {
+  "lcbo|2027-03-31|Insurer Exemptions End": "Exemption Ends for Insurers’ Primary Health Products",
+  "reference-pricing|2027-02-27|2027 Dispensing Fee Comments Due": "Comments Close: 2027 Dispensing Fees",
+  "nhi|2028|Phase 2 Period Ends": "NHI Phase 2 Ends",
+  "uhc-sdg|2030|SDG Target 3.8 Deadline": "Target Year for Universal Health Coverage",
+  "phc-package|2027|Updated Costing and Base Package": "Updated Costing of Primary Care & Base Benefits"
+ },
+ "nothing": [
+  {
+   "kind": "court",
+   "title": "Court Hearings",
+   "text": "No hearing date is published for the cases still open, including the High Court challenges to the NHI Act and the low-cost benefit options appeal at the Supreme Court of Appeal."
+  },
+  {
+   "kind": "launch",
+   "title": "2028 Launch Days",
+   "text": "No scheme has given the day it will announce its 2028 contributions. Most announced 2027’s between mid-September and early October 2026."
+  },
+  {
+   "kind": "cms",
+   "title": "CMS Deadlines for 2027 Returns",
+   "text": "The CMS sets most of its yearly deadlines by circular between February and August, and has not yet sent those for 2027."
+  },
+  {
+   "kind": "event",
+   "title": "BHF & Actuarial Society Conferences",
+   "text": "Neither the Board of Healthcare Funders (BHF) nor the Actuarial Society has published its 2027 conference dates, as far as we found."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="fynbos">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a1a2f" />
+    <meta name="description" content="ScheMetric: an open dashboard of South African medical scheme data from CMS reports and scheme financial statements." />
+    <title>ScheMetric</title>
+    <meta name="claude:search" content="An interactive dashboard of South African medical scheme data: industry trends, scheme profiles, side-by-side comparisons, a solvency and claims scorecard, PMB conditions and a searchable library of regulator circulars. Nature-toned light and dark design with animated contour-map hero, line charts and ranked bars." />
+    <script>
+      // The visitor's look, before the first paint. src/lib/settings.ts does the same once the site has loaded, and owns these keys
+      (function (d) {
+        var s = {}, old
+        try { s = JSON.parse(localStorage.getItem('schemetric-settings')) || {} } catch (e) {}
+        try { old = localStorage.getItem('ss-theme') } catch (e) {}
+        var t = s.theme || (old === 'canopy' ? 'dark' : old === 'fynbos' ? 'light' : 'system')
+        if (t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)) d.dataset.theme = 'canopy'
+        if (s.lang) d.lang = s.lang
+        if (s.font && s.font !== 'inter') d.dataset.font = s.font
+        if (s.size && s.size !== 'standard') d.dataset.size = s.size
+        if (s.contrast === true) d.dataset.contrast = 'high'
+        if (s.vision && s.vision !== 'none') d.dataset.vision = s.vision
+      })(document.documentElement)
+    </script>
+    <script type="module" crossorigin src="./assets/index-CCiaxRaq.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
+    <link rel="modulepreload" crossorigin href="./assets/react-Dp2Ehx7V.js">
+    <link rel="modulepreload" crossorigin href="./assets/motion-DPnWQ02i.js">
+    <link rel="modulepreload" crossorigin href="./assets/i18n-CIvBNDuC.js">
+    <link rel="modulepreload" crossorigin href="./assets/icons-C1cCnc9n.js">
+    <link rel="modulepreload" crossorigin href="./assets/look-CaAhH_Qc.js">
+    <link rel="modulepreload" crossorigin href="./assets/format-yVsKrTks.js">
+    <link rel="modulepreload" crossorigin href="./assets/ui-W3_0wnhJ.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BV8ANbQk.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
