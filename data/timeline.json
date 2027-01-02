@@ -1,6 +1,6 @@
 {
  "checked": "2027-01-01",
- "note": "Dates for Industry > Timelines that the site holds nowhere else. Court cases and reform milestones come from policy.json and amalgamations from amalgamations.json when the page is drawn: change those there, never here. date: YYYY-MM-DD, or YYYY-MM or YYYY when the day is not set ('when' says it in words, 'by' is the last month it covers). status: confirmed (the organiser or an official document gives the day), expected (planned, and may move), reported (the day it was first reported, or a day only the press gives). hide: milestones left out because another date here or a court case covers the same event, or because they say where things stand and not when. retitle: clearer names for milestones shown away from their tracker. Run scripts/check_timeline.ts after any change.",
+ "note": "Dates for Industry > Timelines that the site holds nowhere else. Court cases and reform milestones come from policy.json and amalgamations from amalgamations.json when the page is drawn: change those there, never here. date: YYYY-MM-DD, or YYYY-MM or YYYY when the day is not set ('when' says it in words, 'by' is the last month it covers). status: confirmed (the organiser or an official document gives the day), expected (planned, and may move), reported (the day it was first reported, or a day only the press gives). hide: milestones left out because another date here or a court case covers the same event, or because they say where things stand and not when. retitle: clearer names for milestones shown away from their tracker. Run scripts/check_timeline.ts after any change. history: events from South African health history for On This Day only, never in the calendar or the list. Each needs the exact day and a source that gives it; leave out a day that sources disagree on.",
  "items": [
   {
    "id": "cms-new-options-2026",
@@ -1186,6 +1186,2320 @@
   "uhc-sdg|2030|SDG Target 3.8 Deadline": "Target Year for Universal Health Coverage",
   "phc-package|2027|Updated Costing and Base Package": "Updated Costing of Primary Care & Base Benefits"
  },
+ "noAnniversary": [
+  "nhi-phc|2025-03-31|Patient Registration Rollout",
+  "nhi-benefits-pricing|2025-03-31|HTA Groundwork",
+  "nhi-phc|2026-03-31|Accreditation Framework and PHC Package Finalised",
+  "nhi-benefits-pricing|2026-03-31|Benefits Advisory Committee (Ministerial) Set Up",
+  "nhi-fund|2026-03-31|NHI Branch Staffing",
+  "pmb-review|2026-10-16|PMB Reform Discussion Paper"
+ ],
+ "history": [
+  {
+   "id": "history-1713-smallpox-reaches-the-cape",
+   "date": "1713-02-13",
+   "title": "Smallpox Reaches the Cape",
+   "detail": "Infected laundry from a Dutch ship brought smallpox ashore at the Cape and started the epidemic of 1713.",
+   "sources": [
+    {
+     "label": "South African History Online",
+     "url": "https://web.archive.org/web/20190428140710/https:/www.sahistory.org.za/dated-event/smallpox-epidemic-strikes-cape"
+    }
+   ]
+  },
+  {
+   "id": "history-1826-james-barrys-caesarean-section-in",
+   "date": "1826-07-25",
+   "title": "James Barry’s Caesarean Section in Cape Town",
+   "detail": "The army surgeon James Barry delivered a baby by caesarean section, and both the mother and the child lived.",
+   "sources": [
+    {
+     "label": "S2A3 Biographical Database of Southern African Science",
+     "url": "https://www.s2a3.org.za/bio/Biograph_final.php?serial=165"
+    }
+   ]
+  },
+  {
+   "id": "history-1859-foundation-stone-of-the-new",
+   "date": "1859-08-18",
+   "title": "Foundation Stone of the New Somerset Hospital",
+   "detail": "Sir George Grey, Governor of the Cape, laid the stone for the hospital in Green Point, Cape Town.",
+   "sources": [
+    {
+     "label": "South African History Online",
+     "url": "https://www.sahistory.org.za/place/somerset-hospital-cape-town"
+    }
+   ]
+  },
+  {
+   "id": "history-1883-william-anderson-soga-graduates-as",
+   "date": "1883-07-26",
+   "title": "William Anderson Soga Graduates as a Doctor",
+   "detail": "Soga graduated in medicine at the University of Glasgow, the first black African to qualify with this degree, and later worked as a medical missionary in the Transkei.",
+   "sources": [
+    {
+     "label": "Wikipedia: William Anderson Soga",
+     "url": "https://en.wikipedia.org/wiki/William_Anderson_Soga"
+    }
+   ]
+  },
+  {
+   "id": "history-1884-first-south-african-medical-journal",
+   "date": "1884-01-19",
+   "title": "First South African Medical Journal",
+   "detail": "The first journal of this name was published in East London.",
+   "sources": [
+    {
+     "label": "South African Medical Journal: The SAMJ Then and Now",
+     "url": "https://www.scielo.org.za/scielo.php?pid=S0256-95742008000100001&script=sci_arttext"
+    }
+   ]
+  },
+  {
+   "id": "history-1890-johannesburg-hospital-opens",
+   "date": "1890-11-05",
+   "title": "Johannesburg Hospital Opens",
+   "detail": "A hospital built for the purpose replaced a hut of wattle and daub that also served as a prison.",
+   "sources": [
+    {
+     "label": "South African Journal of Surgery",
+     "url": "https://ajol.info/index.php/sajs/article/view/34359/6299"
+    }
+   ]
+  },
+  {
+   "id": "history-1891-valkenberg-receives-its-first-patients",
+   "date": "1891-02-20",
+   "title": "Valkenberg Receives Its First Patients",
+   "detail": "The first 36 patients were moved from Robben Island to the Valkenberg Asylum in Cape Town.",
+   "sources": [
+    {
+     "label": "Wikipedia: Valkenberg Hospital",
+     "url": "https://en.wikipedia.org/wiki/Valkenberg_Hospital"
+    }
+   ]
+  },
+  {
+   "id": "history-1893-dr-ab-xuma-is-born",
+   "date": "1893-03-08",
+   "title": "Dr A.B. Xuma Is Born",
+   "detail": "Alfred Bitini Xuma became a medical doctor and led the African National Congress from 1940 to 1949.",
+   "sources": [
+    {
+     "label": "South African History Online",
+     "url": "https://www.sahistory.org.za/pages/people/bios/xuma-ab.htm"
+    }
+   ]
+  },
+  {
+   "id": "history-1899-max-theiler-is-born-in",
+   "date": "1899-01-30",
+   "title": "Max Theiler Is Born in Pretoria",
+   "detail": "Theiler later won the Nobel Prize for the work that led to the yellow fever vaccine.",
+   "sources": [
+    {
+     "label": "The Nobel Prize",
+     "url": "https://www.nobelprize.org/prizes/medicine/1951/theiler/biographical"
+    }
+   ]
+  },
+  {
+   "id": "history-1904-pneumonic-plague-found-in-johannesburg",
+   "date": "1904-03-19",
+   "title": "Pneumonic Plague Found in Johannesburg",
+   "detail": "An outbreak was recognised in the part of the city set aside for Indian residents. They were moved to a camp and the area was burned down.",
+   "sources": [
+    {
+     "label": "The Lancet, 1904",
+     "url": "https://www.thelancet.com/article/S0140-6736(01)45846-6/fulltext"
+    }
+   ]
+  },
+  {
+   "id": "history-1908-cecilia-makiwane-registers-as-a",
+   "date": "1908-01-07",
+   "title": "Cecilia Makiwane Registers as a Nurse",
+   "detail": "Makiwane became the first black registered professional nurse in South Africa.",
+   "sources": [
+    {
+     "label": "South African History Online",
+     "url": "https://www.sahistory.org.za/people/cecilia-makiwane"
+    }
+   ]
+  },
+  {
+   "id": "history-1909-mccord-hospital-opens-in-durban",
+   "date": "1909-05-01",
+   "title": "McCord Hospital Opens in Durban",
+   "detail": "Dr James and Margaret McCord opened a mission nursing home that became McCord Zulu Hospital.",
+   "sources": [
+    {
+     "label": "South African Medical Journal",
+     "url": "https://www.scielo.org.za/scielo.php?pid=S0256-95742009000700001&script=sci_arttext"
+    }
+   ]
+  },
+  {
+   "id": "history-1918-the-jaroslav-docks-in-cape",
+   "date": "1918-09-13",
+   "title": "The Jaroslav Docks in Cape Town",
+   "detail": "The troopship carried soldiers who had had influenza. It is linked to the start of the 1918 epidemic in Cape Town.",
+   "sources": [
+    {
+     "label": "South African History Online",
+     "url": "https://www.sahistory.org.za/article/influenza-epidemic"
+    }
+   ]
+  },
+  {
+   "id": "history-1920-foundation-stone-of-the-wits",
+   "date": "1920-01-28",
+   "title": "Foundation Stone of the Wits Medical School",
+   "detail": "Lord Buxton, the Governor-General, laid the stone in Johannesburg.",
+   "sources": [
+    {
+     "label": "South African Journal of Surgery",
+     "url": "https://ajol.info/index.php/sajs/article/view/34359/6299"
+    }
+   ]
+  },
+  {
+   "id": "history-1922-wits-opens-with-a-medical",
+   "date": "1922-03-01",
+   "title": "Wits Opens With a Medical School",
+   "detail": "The University of the Witwatersrand opened with medicine as one of its four faculties.",
+   "sources": [
+    {
+     "label": "South African Medical Journal",
+     "url": "https://www.scielo.org.za/scielo.php?pid=S0256-95742020000800029&script=sci_arttext"
+    }
+   ]
+  },
+  {
+   "id": "history-1922-christiaan-barnard-is-born-in",
+   "date": "1922-11-08",
+   "title": "Christiaan Barnard Is Born in Beaufort West",
+   "detail": "Barnard led the first human heart transplant in 1967.",
+   "sources": [
+    {
+     "label": "Britannica",
+     "url": "https://www.britannica.com/biography/Christiaan-Barnard"
+    }
+   ]
+  },
+  {
+   "id": "history-1924-allan-cormack-is-born-in",
+   "date": "1924-02-23",
+   "title": "Allan Cormack Is Born in Johannesburg",
+   "detail": "The physicist shared the 1979 Nobel Prize for the development of the CT scan.",
+   "sources": [
+    {
+     "label": "The Nobel Prize",
+     "url": "https://www.nobelprize.org/prizes/medicine/1979/cormack/facts"
+    }
+   ]
+  },
+  {
+   "id": "history-1927-sydney-brenner-is-born-in",
+   "date": "1927-01-13",
+   "title": "Sydney Brenner Is Born in Germiston",
+   "detail": "The biologist shared the Nobel Prize in Physiology or Medicine in 2002.",
+   "sources": [
+    {
+     "label": "The Nobel Prize",
+     "url": "https://www.nobelprize.org/prizes/medicine/2002/brenner/facts"
+    }
+   ]
+  },
+  {
+   "id": "history-1938-groote-schuur-hospital-opens",
+   "date": "1938-01-31",
+   "title": "Groote Schuur Hospital Opens",
+   "detail": "Sir Patrick Duncan officially opened the new hospital in Cape Town.",
+   "sources": [
+    {
+     "label": "Groote Schuur Hospital Facility Board",
+     "url": "https://gshfb.co.za/about"
+    }
+   ]
+  },
+  {
+   "id": "history-1940-dr-abdullah-abdurahman-dies",
+   "date": "1940-02-20",
+   "title": "Dr Abdullah Abdurahman Dies",
+   "detail": "Abdurahman was a Cape Town doctor and political leader.",
+   "sources": [
+    {
+     "label": "University of Cape Town Libraries",
+     "url": "https://atom.lib.uct.ac.za/uploads/r/university-of-cape-town-libraries-special-collections/f/7/d/f7d58c542ab462eaadfbd86502f1b55500e24792f88af07a33183cf59ee0bcdd/BCZA83-30-34.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-1942-baragwanath-hospital-opens",
+   "date": "1942-09-23",
+   "title": "Baragwanath Hospital Opens",
+   "detail": "The Imperial Military Hospital, Baragwanath, opened during the Second World War. It is now Chris Hani Baragwanath Academic Hospital in Soweto.",
+   "sources": [
+    {
+     "label": "South African Medical Journal",
+     "url": "https://www.scielo.org.za/scielo.php?pid=S0256-95742020000800029&script=sci_arttext"
+    }
+   ]
+  },
+  {
+   "id": "history-1944-south-african-nursing-council-founded",
+   "date": "1944-11-08",
+   "title": "South African Nursing Council Founded",
+   "detail": "Nursing in South Africa gained its own regulator.",
+   "sources": [
+    {
+     "label": "South African Nursing Council",
+     "url": "https://www.sanc.co.za/2024/11/19/media-release-3-2024-sanc-celebrating-80-years-of-self-regulation"
+    }
+   ]
+  },
+  {
+   "id": "history-1947-the-three-doctors-pact",
+   "date": "1947-03-09",
+   "title": "The Three Doctors’ Pact",
+   "detail": "Doctors Xuma, Naicker and Dadoo signed a joint declaration of cooperation between the African and Indian congresses.",
+   "sources": [
+    {
+     "label": "Gandhi Development Trust",
+     "url": "https://gdt.org.za/gdt/the-significance-of-the-three-doctors-pact"
+    }
+   ]
+  },
+  {
+   "id": "history-1947-mary-malahlela-graduates",
+   "date": "1947-06-21",
+   "title": "Mary Malahlela Graduates",
+   "detail": "Malahlela was the first black woman to graduate as a qualified doctor in South Africa.",
+   "sources": [
+    {
+     "label": "The African Dream",
+     "url": "https://theafricandreamsl.com/mary-susan-malahele-xakana-the-first-black-female-medical-doctor-in-south-africa"
+    }
+   ]
+  },
+  {
+   "id": "history-1951-max-theiler-receives-the-nobel",
+   "date": "1951-12-10",
+   "title": "Max Theiler Receives the Nobel Prize",
+   "detail": "Theiler spoke at the Nobel banquet in Stockholm about yellow fever research.",
+   "sources": [
+    {
+     "label": "American Journal of Tropical Medicine and Hygiene",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5392609"
+    }
+   ]
+  },
+  {
+   "id": "history-1956-red-cross-childrens-hospital-opens",
+   "date": "1956-06-18",
+   "title": "Red Cross Children’s Hospital Opens",
+   "detail": "The Red Cross War Memorial Children’s Hospital in Cape Town honours soldiers who died in the Second World War.",
+   "sources": [
+    {
+     "label": "Quercus Foundation",
+     "url": "https://quercusfoundation.org/news/founded-by-the-people-for-the-people-a-future-build-on-the-foundation-of-the-past"
+    }
+   ]
+  },
+  {
+   "id": "history-1965-medicines-act-signed",
+   "date": "1965-06-19",
+   "title": "Medicines Act Signed",
+   "detail": "Act 101 of 1965 set up the registration of medicines in South Africa. It started on 1 April 1966.",
+   "sources": [
+    {
+     "label": "Law Library: Act 101 of 1965",
+     "url": "https://lawlibrary.org.za/akn/za/act/1965/101"
+    }
+   ]
+  },
+  {
+   "id": "history-1967-first-human-heart-transplant",
+   "date": "1967-12-03",
+   "title": "First Human Heart Transplant",
+   "detail": "Christiaan Barnard and a team at Groote Schuur Hospital gave Louis Washkansky a new heart.",
+   "sources": [
+    {
+     "label": "Cardiovascular Journal of Africa",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4200566"
+    }
+   ]
+  },
+  {
+   "id": "history-1967-louis-washkansky-dies",
+   "date": "1967-12-21",
+   "title": "Louis Washkansky Dies",
+   "detail": "The first person to receive a human heart died of pneumonia 18 days after the operation.",
+   "sources": [
+    {
+     "label": "Wikipedia: Louis Washkansky",
+     "url": "https://en.wikipedia.org/wiki/Louis_Washkansky"
+    }
+   ]
+  },
+  {
+   "id": "history-1968-second-cape-town-heart-transplant",
+   "date": "1968-01-02",
+   "title": "Second Cape Town Heart Transplant",
+   "detail": "Philip Blaiberg became the second person to have a heart transplant that succeeded.",
+   "sources": [
+    {
+     "label": "Wikipedia: Philip Blaiberg",
+     "url": "https://en.wikipedia.org/wiki/Philip_Blaiberg"
+    }
+   ]
+  },
+  {
+   "id": "history-1968-anglo-americans-medical-scheme-registered",
+   "date": "1968-10-16",
+   "title": "Anglo American’s Medical Scheme Registered",
+   "detail": "The Anglo American Corporation Medical Scheme is now Anglo Medical Scheme.",
+   "sources": [
+    {
+     "label": "Anglo Medical Scheme",
+     "url": "https://angloms.co.za/portal/ams/news-2018-50-years-of-ams"
+    }
+   ]
+  },
+  {
+   "id": "history-1972-foodstuffs-cosmetics-disinfectants-act-signed",
+   "date": "1972-05-19",
+   "title": "Foodstuffs, Cosmetics & Disinfectants Act Signed",
+   "detail": "Act 54 of 1972 controls what is sold as food, cosmetics and disinfectants.",
+   "sources": [
+    {
+     "label": "Government Gazette: Act 54 of 1972",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/201504/act-54-1972.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-1973-law-on-mining-diseases-starts",
+   "date": "1973-10-01",
+   "title": "Law on Mining Diseases Starts",
+   "detail": "The Occupational Diseases in Mines and Works Act covers compensation for lung diseases caused by work in mines.",
+   "sources": [
+    {
+     "label": "SAFLII: Act 78 of 1973",
+     "url": "https://www.saflii.org/za/legis/consol_act/odimawa1973385/"
+    }
+   ]
+  },
+  {
+   "id": "history-1974-health-professions-act-signed",
+   "date": "1974-10-09",
+   "title": "Health Professions Act Signed",
+   "detail": "Act 56 of 1974 sets up the council that registers doctors, dentists and other health workers, now the Health Professions Council of South Africa (HPCSA).",
+   "sources": [
+    {
+     "label": "Government Gazette: Act 56 of 1974",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/201505/act-56-1974.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-1974-first-piggyback-heart-transplant",
+   "date": "1974-11-25",
+   "title": "First ‘Piggyback’ Heart Transplant",
+   "detail": "Barnard placed a donor heart beside the patient’s own, the first operation of its kind.",
+   "sources": [
+    {
+     "label": "Frontline",
+     "url": "https://frontline.thehindu.com/science-and-technology/a-celebrity-of-world-medicine/article6811267.ece"
+    }
+   ]
+  },
+  {
+   "id": "history-1975-pharmacy-act-starts",
+   "date": "1975-02-21",
+   "title": "Pharmacy Act Starts",
+   "detail": "Act 53 of 1974 sets up the South African Pharmacy Council and the rules for pharmacists.",
+   "sources": [
+    {
+     "label": "FAO: Pharmacy Act 53 of 1974",
+     "url": "https://faolex.fao.org/docs/pdf/saf240147.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-1977-steve-biko-dies-in-detention",
+   "date": "1977-09-12",
+   "title": "Steve Biko Dies in Detention",
+   "detail": "The Black Consciousness leader died in a Pretoria prison of brain injuries from beatings by security officers.",
+   "sources": [
+    {
+     "label": "Wikipedia: Steve Biko",
+     "url": "https://en.wikipedia.org/wiki/Steve_Biko"
+    }
+   ]
+  },
+  {
+   "id": "history-1981-dr-mary-malahlela-xakana-dies",
+   "date": "1981-05-08",
+   "title": "Dr Mary Malahlela-Xakana Dies",
+   "detail": "South Africa’s first black woman doctor had a heart attack while attending to a patient.",
+   "sources": [
+    {
+     "label": "OFM",
+     "url": "http://ofm.co.za/article/Human-Interest/166795/Wits-Med-School-honours-first-black-woman-graduate-from-1947"
+    }
+   ]
+  },
+  {
+   "id": "history-1982-dr-neil-aggett-dies-in",
+   "date": "1982-02-05",
+   "title": "Dr Neil Aggett Dies in Detention",
+   "detail": "The doctor and anti-apartheid campaigner had been held for 70 days without trial.",
+   "sources": [
+    {
+     "label": "The Guardian",
+     "url": "https://www.theguardian.com/world/2013/nov/22/death-anti-apartheid-campaigner-neil-aggett"
+    }
+   ]
+  },
+  {
+   "id": "history-1983-first-critical-illness-insurance",
+   "date": "1983-08-06",
+   "title": "First Critical Illness Insurance",
+   "detail": "Dr Marius Barnard’s idea became the first critical illness policy, launched in South Africa.",
+   "sources": [
+    {
+     "label": "Institute and Faculty of Actuaries: Marius Barnard",
+     "url": "https://web.archive.org/web/20120707092303/http:/www.actuaries.org.uk/sites/all/files/documents/pdf/Barnard.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-1984-south-africas-first-ivf-baby",
+   "date": "1984-04-29",
+   "title": "South Africa’s First IVF Baby",
+   "detail": "The baby was born through the in vitro fertilisation (IVF) programme at Tygerberg Hospital.",
+   "sources": [
+    {
+     "label": "PubMed: Tygerberg Hospital IVF Programme",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/3158086"
+    }
+   ]
+  },
+  {
+   "id": "history-1985-new-greys-hospital-opens-in",
+   "date": "1985-06-05",
+   "title": "New Grey’s Hospital Opens in Pietermaritzburg",
+   "detail": "The hospital’s new home above the town was officially opened.",
+   "sources": [
+    {
+     "label": "Curationis",
+     "url": "https://curationis.org.za/index.php/curationis/article/download/593/533"
+    }
+   ]
+  },
+  {
+   "id": "history-1986-dr-fabian-florence-ribeiro-murdered",
+   "date": "1986-12-01",
+   "title": "Dr Fabian & Florence Ribeiro Murdered",
+   "detail": "The Mamelodi doctor and his wife were shot dead outside their home.",
+   "sources": [
+    {
+     "label": "Truth Commission Special Report",
+     "url": "https://sabctrc.saha.org.za/victims/ribeiro_florence.htm?tab=report"
+    }
+   ]
+  },
+  {
+   "id": "history-1987-grandmother-gives-birth-to-her",
+   "date": "1987-10-01",
+   "title": "Grandmother Gives Birth to Her Daughter’s Triplets",
+   "detail": "Pat Anthony was believed to be the first surrogate mother to carry a baby for her own daughter.",
+   "sources": [
+    {
+     "label": "UPI Archives",
+     "url": "https://www.upi.com/Archives/1987/10/01/Grandmother-gives-birth-to-daughters-triplets/1733560059200"
+    }
+   ]
+  },
+  {
+   "id": "history-1989-dr-abu-baker-asvat-murdered",
+   "date": "1989-01-27",
+   "title": "Dr Abu Baker Asvat Murdered",
+   "detail": "Asvat was a doctor in Soweto and a health activist in the Black Consciousness movement.",
+   "sources": [
+    {
+     "label": "South African History Online",
+     "url": "https://www.sahistory.org.za/sites/default/files/asvat.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-1990-state-hospitals-open-to-all",
+   "date": "1990-05-16",
+   "title": "State Hospitals Open to All Races",
+   "detail": "The Minister of National Health, Rina Venter, announced the end of racial segregation in state hospitals.",
+   "sources": [
+    {
+     "label": "South African History Online",
+     "url": "https://www.sahistory.org.za/dated-event/minister-national-health-and-population-development-rina-venter-announces-abolishment"
+    }
+   ]
+  },
+  {
+   "id": "history-1991-new-medical-research-council-act",
+   "date": "1991-07-19",
+   "title": "New Medical Research Council Act Starts",
+   "detail": "Act 58 of 1991 governs the South African Medical Research Council (SAMRC).",
+   "sources": [
+    {
+     "label": "South African Government",
+     "url": "https://www.gov.za/documents/acts/south-african-medical-research-council-act-58-1991-22-may-1991"
+    }
+   ]
+  },
+  {
+   "id": "history-1993-first-tobacco-control-act-signed",
+   "date": "1993-06-23",
+   "title": "First Tobacco Control Act Signed",
+   "detail": "Act 83 of 1993 began South Africa’s limits on smoking, selling and advertising tobacco.",
+   "sources": [
+    {
+     "label": "Law Library: Act 83 of 1993",
+     "url": "https://lawlibrary.org.za/akn/za/act/1993/83"
+    }
+   ]
+  },
+  {
+   "id": "history-1994-phelophepa-health-train-sets-off",
+   "date": "1994-01-10",
+   "title": "Phelophepa Health Train Sets Off",
+   "detail": "The train began with three coaches and takes primary health care to rural areas.",
+   "sources": [
+    {
+     "label": "Future Rail",
+     "url": "https://rail.nridigital.com/future_rail_dec18/the_train_of_hope_south_africas_phelophepa"
+    }
+   ]
+  },
+  {
+   "id": "history-1994-compensation-for-injuries-at-work",
+   "date": "1994-03-01",
+   "title": "Compensation for Injuries at Work Starts",
+   "detail": "The Compensation for Occupational Injuries and Diseases Act covers workers who are hurt or fall ill because of their work.",
+   "sources": [
+    {
+     "label": "South African Government",
+     "url": "https://www.gov.za/documents/compensation-occupational-injuries-and-diseases-act"
+    }
+   ]
+  },
+  {
+   "id": "history-1994-mandela-announces-free-care-for",
+   "date": "1994-05-24",
+   "title": "Mandela Announces Free Care for Mothers & Children",
+   "detail": "President Mandela’s first State of the Nation Address promised free public health care for pregnant women and children under six.",
+   "sources": [
+    {
+     "label": "Cultural Dynamics",
+     "url": "https://journals.sagepub.com/doi/10.1177/0921374005061990"
+    }
+   ]
+  },
+  {
+   "id": "history-1994-anc-publishes-its-national-health",
+   "date": "1994-05-30",
+   "title": "ANC Publishes Its National Health Plan",
+   "detail": "The African National Congress plan set out how the health system inherited from apartheid should change.",
+   "sources": [
+    {
+     "label": "South African History Online",
+     "url": "https://www.sahistory.org.za/sites/default/files/a_national_health_plan_for_south_africa.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-1994-free-care-for-mothers-young",
+   "date": "1994-06-01",
+   "title": "Free Care for Mothers & Young Children Starts",
+   "detail": "State clinics and hospitals stopped charging pregnant and nursing mothers and children under six.",
+   "sources": [
+    {
+     "label": "Development Southern Africa",
+     "url": "https://www.tandfonline.com/doi/full/10.1080/0376835x.2014.984373"
+    }
+   ]
+  },
+  {
+   "id": "history-1995-iodine-in-table-salt-becomes",
+   "date": "1995-12-01",
+   "title": "Iodine in Table Salt Becomes Compulsory",
+   "detail": "All table salt sold in shops must contain iodine, which prevents goitre.",
+   "sources": [
+    {
+     "label": "FoodFacts",
+     "url": "https://foodfacts.org.za/iodation-of-salt"
+    }
+   ]
+  },
+  {
+   "id": "history-1996-first-cuban-doctors-arrive",
+   "date": "1996-02-27",
+   "title": "First Cuban Doctors Arrive",
+   "detail": "A group of 96 doctors came to work in areas that were short of them, in all nine provinces.",
+   "sources": [
+    {
+     "label": "Department of Health, 1996",
+     "url": "https://www.polity.org.za/polity/govdocs/pr/1996/pr0702a.html"
+    }
+   ]
+  },
+  {
+   "id": "history-1996-free-primary-health-care-for",
+   "date": "1996-04-01",
+   "title": "Free Primary Health Care for Everyone",
+   "detail": "Free care at state clinics was extended beyond mothers and young children.",
+   "sources": [
+    {
+     "label": "Development Southern Africa",
+     "url": "https://www.tandfonline.com/doi/full/10.1080/0376835x.2014.984373"
+    }
+   ]
+  },
+  {
+   "id": "history-1996-termination-of-pregnancy-act-signed",
+   "date": "1996-11-12",
+   "title": "Termination of Pregnancy Act Signed",
+   "detail": "The Choice on Termination of Pregnancy Act replaced a law that allowed abortion in very few cases.",
+   "sources": [
+    {
+     "label": "Wikipedia: Choice on Termination of Pregnancy Act",
+     "url": "https://en.wikipedia.org/wiki/Choice_on_Termination_of_Pregnancy_Act,_1996"
+    }
+   ]
+  },
+  {
+   "id": "history-1996-johannesburg-nurse-dies-of-ebola",
+   "date": "1996-11-24",
+   "title": "Johannesburg Nurse Dies of Ebola",
+   "detail": "The nurse and a patient who had come from Gabon were the only two cases in South Africa.",
+   "sources": [
+    {
+     "label": "World Health Organization",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/1996_11_28b-en"
+    }
+   ]
+  },
+  {
+   "id": "history-1996-nurses-union-denosa-founded",
+   "date": "1996-12-05",
+   "title": "Nurses’ Union DENOSA Founded",
+   "detail": "The Democratic Nursing Organisation of South Africa brought the separate nursing associations together.",
+   "sources": [
+    {
+     "label": "DENOSA",
+     "url": "https://www.denosa.org.za"
+    }
+   ]
+  },
+  {
+   "id": "history-1997-virodene-presented-to-cabinet",
+   "date": "1997-01-22",
+   "title": "Virodene Presented to Cabinet",
+   "detail": "Researchers told Cabinet about a treatment for AIDS that they had tried on patients. The medicines regulator stopped the trials two days later.",
+   "sources": [
+    {
+     "label": "Politicsweb",
+     "url": "https://politicsweb.co.za/news/the-virodene-affair-i"
+    }
+   ]
+  },
+  {
+   "id": "history-1997-termination-of-pregnancy-act-starts",
+   "date": "1997-02-01",
+   "title": "Termination of Pregnancy Act Starts",
+   "detail": "The Act allowed women to end a pregnancy on request. Before this, it was legal only in very few cases.",
+   "sources": [
+    {
+     "label": "Statistics South Africa",
+     "url": "https://www.statssa.gov.za/publications/03-09-15/03-09-152022.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-1997-truth-commission-hears-the-health",
+   "date": "1997-06-17",
+   "title": "Truth Commission Hears the Health Sector",
+   "detail": "The Truth and Reconciliation Commission held two days of hearings on human rights abuses in the health sector.",
+   "sources": [
+    {
+     "label": "Truth and Reconciliation Commission",
+     "url": "https://www.justice.gov.za/trc/special/health/health01.htm"
+    }
+   ]
+  },
+  {
+   "id": "history-1997-law-for-cheaper-medicines-signed",
+   "date": "1997-11-26",
+   "title": "Law for Cheaper Medicines Signed",
+   "detail": "Act 90 of 1997 changed the medicines law. Drug companies went to court to stop it, and withdrew in 2001.",
+   "sources": [
+    {
+     "label": "Government Gazette: Act 90 of 1997",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a90-97.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-1997-soobramoney-judgment-on-dialysis",
+   "date": "1997-11-27",
+   "title": "Soobramoney Judgment on Dialysis",
+   "detail": "The Constitutional Court ruled that a state hospital could limit dialysis to some patients because its means were limited.",
+   "sources": [
+    {
+     "label": "Constitutional Court",
+     "url": "https://en.wikipedia.org/wiki/Soobramoney_v_Minister_of_Health,_KwaZulu%E2%80%93Natal"
+    }
+   ]
+  },
+  {
+   "id": "history-1998-south-african-medical-association-formed",
+   "date": "1998-05-21",
+   "title": "South African Medical Association Formed",
+   "detail": "Several doctors’ groups united to form SAMA as it is today.",
+   "sources": [
+    {
+     "label": "South African Medical Association",
+     "url": "https://www.samedical.org/about-us"
+    }
+   ]
+  },
+  {
+   "id": "history-1998-court-upholds-the-termination-of",
+   "date": "1998-07-10",
+   "title": "Court Upholds the Termination of Pregnancy Act",
+   "detail": "The High Court threw out a claim that the Act went against the right to life in the Constitution.",
+   "sources": [
+    {
+     "label": "Zalari Law Reports: Christian Lawyers Association",
+     "url": "https://reports.zalari.co.zw/cases/1998-4-sa-1113-t-christian-lawyers-association-of-sa-and-others-v-minister-of-health-and-others--sa-31691"
+    }
+   ]
+  },
+  {
+   "id": "history-1998-medical-schemes-act-signed",
+   "date": "1998-11-20",
+   "title": "Medical Schemes Act Signed",
+   "detail": "Act 131 of 1998 is the law that governs medical schemes today.",
+   "sources": [
+    {
+     "label": "Government Gazette: Act 131 of 1998",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a131-98.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-1998-simon-nkoli-dies",
+   "date": "1998-11-30",
+   "title": "Simon Nkoli Dies",
+   "detail": "Nkoli was a campaigner against apartheid, for gay rights and for people with AIDS.",
+   "sources": [
+    {
+     "label": "Wikipedia: Simon Nkoli",
+     "url": "https://en.wikipedia.org/wiki/Simon_Nkoli"
+    }
+   ]
+  },
+  {
+   "id": "history-1998-treatment-action-campaign-founded",
+   "date": "1998-12-10",
+   "title": "Treatment Action Campaign Founded",
+   "detail": "The TAC began on International Human Rights Day to campaign for access to HIV medicines.",
+   "sources": [
+    {
+     "label": "South African Government",
+     "url": "https://www.gov.za/news/media-statements/president-cyril-ramaphosa-pays-tribute-treatment-action-campaign-10-dec-2018"
+    }
+   ]
+  },
+  {
+   "id": "history-1999-medical-schemes-act-starts",
+   "date": "1999-02-01",
+   "title": "Medical Schemes Act Starts",
+   "detail": "Act 131 of 1998 came into force. It also set up the Council for Medical Schemes.",
+   "sources": [
+    {
+     "label": "South African Government",
+     "url": "https://www.gov.za/documents/medical-schemes-act"
+    }
+   ]
+  },
+  {
+   "id": "history-1999-dr-manto-tshabalala-msimang-becomes",
+   "date": "1999-06-17",
+   "title": "Dr Manto Tshabalala-Msimang Becomes Health Minister",
+   "detail": "The minister served until September 2008.",
+   "sources": [
+    {
+     "label": "South African History Online",
+     "url": "https://www.sahistory.org.za/people/dr-mantombazana-manto-tshabalala-msimang"
+    }
+   ]
+  },
+  {
+   "id": "history-2000-mbeki-writes-to-world-leaders",
+   "date": "2000-04-03",
+   "title": "Mbeki Writes to World Leaders About AIDS",
+   "detail": "President Mbeki’s letter defended his meetings with scientists who questioned the cause of AIDS.",
+   "sources": [
+    {
+     "label": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/pages/frontline/aids/docs/mbeki.html"
+    }
+   ]
+  },
+  {
+   "id": "history-2000-durban-declaration-published",
+   "date": "2000-07-06",
+   "title": "Durban Declaration Published",
+   "detail": "Scientists and doctors affirmed in the journal Nature that HIV causes AIDS, just before the Durban AIDS conference.",
+   "sources": [
+    {
+     "label": "Nature",
+     "url": "https://www.nature.com/nature/journal/v406/n6791/full/406015a0.html"
+    }
+   ]
+  },
+  {
+   "id": "history-2000-first-international-aids-conference-in",
+   "date": "2000-07-09",
+   "title": "First International AIDS Conference in Africa",
+   "detail": "The 13th conference opened in Durban.",
+   "sources": [
+    {
+     "label": "O’Malley Archive: Opening Speech",
+     "url": "https://omalley.nelsonmandela.org/index.php/site/q/03lv03445/04lv04206/05lv04302/06lv04303/07lv04312.htm"
+    }
+   ]
+  },
+  {
+   "id": "history-2000-hoffmann-judgment-on-hiv-at",
+   "date": "2000-09-28",
+   "title": "Hoffmann Judgment on HIV at Work",
+   "detail": "The Constitutional Court ruled that South African Airways could not refuse to hire someone because of HIV.",
+   "sources": [
+    {
+     "label": "Wikipedia: Hoffmann v South African Airways",
+     "url": "https://en.wikipedia.org/wiki/Hoffman_v_South_African_Airways"
+    }
+   ]
+  },
+  {
+   "id": "history-2001-drug-companies-drop-their-court",
+   "date": "2001-04-19",
+   "title": "Drug Companies Drop Their Court Case",
+   "detail": "Thirty-eight companies and their association withdrew their case against the 1997 medicines law.",
+   "sources": [
+    {
+     "label": "Joint Statement, April 2001",
+     "url": "https://www.polity.org.za/polity/govdocs/pr/2001/pr0419a.html"
+    }
+   ]
+  },
+  {
+   "id": "history-2001-national-health-laboratory-service-act",
+   "date": "2001-05-10",
+   "title": "National Health Laboratory Service Act Starts",
+   "detail": "The Act brought state medical laboratories into one service.",
+   "sources": [
+    {
+     "label": "South African Government",
+     "url": "https://www.gov.za/documents/national-health-laboratory-service-act"
+    }
+   ]
+  },
+  {
+   "id": "history-2001-nkosi-johnson-dies",
+   "date": "2001-06-01",
+   "title": "Nkosi Johnson Dies",
+   "detail": "The 12-year-old had become a symbol of children living with HIV in South Africa.",
+   "sources": [
+    {
+     "label": "BBC News",
+     "url": "https://news.bbc.co.uk/1/hi/world/africa/1363681.stm"
+    }
+   ]
+  },
+  {
+   "id": "history-2001-christiaan-barnard-dies",
+   "date": "2001-09-02",
+   "title": "Christiaan Barnard Dies",
+   "detail": "The heart surgeon died on holiday in Cyprus, aged 78.",
+   "sources": [
+    {
+     "label": "BBC News",
+     "url": "https://news.bbc.co.uk/1/hi/health/1521649.stm"
+    }
+   ]
+  },
+  {
+   "id": "history-2002-treatment-action-campaign-wins-on",
+   "date": "2002-07-05",
+   "title": "Treatment Action Campaign Wins on Nevirapine",
+   "detail": "The Constitutional Court told the government to offer medicine that prevents mothers from passing HIV to their babies.",
+   "sources": [
+    {
+     "label": "Constitutional Court",
+     "url": "https://collections.concourt.org.za/bitstreams/787f207a-53e3-4a3e-aab2-90e7a7fd9219/download"
+    }
+   ]
+  },
+  {
+   "id": "history-2002-sydney-brenner-wins-the-nobel",
+   "date": "2002-10-07",
+   "title": "Sydney Brenner Wins the Nobel Prize",
+   "detail": "The prize was for discoveries about how genes control the growth of organs and the death of cells.",
+   "sources": [
+    {
+     "label": "The Nobel Prize",
+     "url": "https://www.nobelprize.org/prizes/medicine/2002/press-release"
+    }
+   ]
+  },
+  {
+   "id": "history-2002-dr-frances-ames-dies",
+   "date": "2002-11-11",
+   "title": "Dr Frances Ames Dies",
+   "detail": "The neurologist fought to have the doctors who treated Steve Biko held to account.",
+   "sources": [
+    {
+     "label": "The Guardian",
+     "url": "https://www.theguardian.com/news/2002/nov/22/guardianobituaries"
+    }
+   ]
+  },
+  {
+   "id": "history-2003-first-generic-hiv-medicine-made",
+   "date": "2003-08-06",
+   "title": "First Generic HIV Medicine Made in Africa",
+   "detail": "Aspen Pharmacare announced the launch of Africa’s first generic antiretroviral.",
+   "sources": [
+    {
+     "label": "Aspen Pharmacare",
+     "url": "https://aspenpharma.com/aspen-manufactures-africas-first-generic-arvs"
+    }
+   ]
+  },
+  {
+   "id": "history-2003-fortified-flour-maize-meal-become",
+   "date": "2003-10-07",
+   "title": "Fortified Flour & Maize Meal Become Compulsory",
+   "detail": "Vitamins and minerals, including folic acid and iron, must be added to wheat flour and maize meal.",
+   "sources": [
+    {
+     "label": "South African Journal of Clinical Nutrition",
+     "url": "https://sajcn.co.za/index.php/SAJCN/article/view/1643"
+    }
+   ]
+  },
+  {
+   "id": "history-2003-cabinet-backs-hiv-treatment-plan",
+   "date": "2003-11-19",
+   "title": "Cabinet Backs HIV Treatment Plan",
+   "detail": "Cabinet approved in principle a plan to offer antiretroviral treatment in public health care.",
+   "sources": [
+    {
+     "label": "Government Communications (GCIS)",
+     "url": "https://www.gcis.gov.za/cabinet-statement-on-treatplan-plan-for-hiv-and-aids"
+    }
+   ]
+  },
+  {
+   "id": "history-2003-46664-concert-for-aids",
+   "date": "2003-11-29",
+   "title": "46664 Concert for AIDS",
+   "detail": "Nelson Mandela hosted the concert in Cape Town to draw attention to HIV and AIDS.",
+   "sources": [
+    {
+     "label": "BBC News",
+     "url": "https://news.bbc.co.uk/1/hi/entertainment/3249442.stm"
+    }
+   ]
+  },
+  {
+   "id": "history-2004-national-health-act-signed",
+   "date": "2004-07-18",
+   "title": "National Health Act Signed",
+   "detail": "Act 61 of 2003 sets the framework for the whole health system.",
+   "sources": [
+    {
+     "label": "World Health Organization: National Health Act",
+     "url": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/ZAF_South-Africa_National-Health-Act_2003asof2013.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-2004-mental-health-care-act-starts",
+   "date": "2004-12-15",
+   "title": "Mental Health Care Act Starts",
+   "detail": "Act 17 of 2002 protects the rights of people who receive mental health care.",
+   "sources": [
+    {
+     "label": "Department of Justice",
+     "url": "https://www.justice.gov.za/legislation/acts/2002-017_mentalhealthcare.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-2005-gems-is-registered",
+   "date": "2005-01-01",
+   "title": "GEMS Is Registered",
+   "detail": "The Government Employees Medical Scheme began covering members a year later, on 1 January 2006.",
+   "sources": [
+    {
+     "label": "Department of Public Service and Administration",
+     "url": "https://www.gov.za/news/public-service-and-administration-medical-aid-restructuring-public-service-23-may-2006"
+    }
+   ]
+  },
+  {
+   "id": "history-2005-mandela-says-his-son-died",
+   "date": "2005-01-06",
+   "title": "Mandela Says His Son Died of AIDS",
+   "detail": "Nelson Mandela announced the cause of Makgatho Mandela’s death in public, to break the silence about the disease.",
+   "sources": [
+    {
+     "label": "Nelson Mandela Foundation Archive",
+     "url": "https://archive.nelsonmandela.org/index.php/za-com-mr-s-1122"
+    }
+   ]
+  },
+  {
+   "id": "history-2005-court-backs-licences-for-dispensing",
+   "date": "2005-03-11",
+   "title": "Court Backs Licences for Dispensing Doctors",
+   "detail": "The Constitutional Court accepted that doctors who dispense medicine need a licence, but struck out the rule that tied the licence to one set of premises.",
+   "sources": [
+    {
+     "label": "SAFLII: Affordable Medicines Trust",
+     "url": "https://www.saflii.org/za/cases/ZACC/2005/3.html"
+    }
+   ]
+  },
+  {
+   "id": "history-2005-south-africa-joins-the-tobacco",
+   "date": "2005-04-19",
+   "title": "South Africa Joins the Tobacco Treaty",
+   "detail": "The country ratified the WHO Framework Convention on Tobacco Control.",
+   "sources": [
+    {
+     "label": "World Health Organization",
+     "url": "https://extranet.who.int/fctcapps/fctcapps/fctc/implementation-database/parties/south-africa"
+    }
+   ]
+  },
+  {
+   "id": "history-2005-national-health-act-starts",
+   "date": "2005-05-02",
+   "title": "National Health Act Starts",
+   "detail": "Most of Act 61 of 2003 came into force.",
+   "sources": [
+    {
+     "label": "South African Government",
+     "url": "https://www.gov.za/documents/acts/national-health-act-61-2003-23-jul-2004"
+    }
+   ]
+  },
+  {
+   "id": "history-2005-hamilton-naki-dies",
+   "date": "2005-05-29",
+   "title": "Hamilton Naki Dies",
+   "detail": "Naki had no formal medical training, and worked and taught in transplant research at the University of Cape Town.",
+   "sources": [
+    {
+     "label": "The Lancet",
+     "url": "https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(05)66811-0.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-2006-court-orders-hiv-treatment-for",
+   "date": "2006-06-22",
+   "title": "Court Orders HIV Treatment for Prisoners",
+   "detail": "A High Court judgment was in favour of Westville prison inmates who needed antiretroviral treatment.",
+   "sources": [
+    {
+     "label": "SECTION27",
+     "url": "https://section27.org.za/2006/04/en-and-others-v-government-of-the-republic-of-south-africa-and-others-westville-2"
+    }
+   ]
+  },
+  {
+   "id": "history-2006-court-sends-health-laws-back",
+   "date": "2006-08-17",
+   "title": "Court Sends Health Laws Back to Parliament",
+   "detail": "The Constitutional Court found that Parliament had not involved the public enough in two health laws, and gave it eighteen months to put this right.",
+   "sources": [
+    {
+     "label": "Constitutional Court: Doctors for Life",
+     "url": "https://collections.concourt.org.za/items/6da17e7a-ee07-428d-8dbf-81f0eff22dce/full"
+    }
+   ]
+  },
+  {
+   "id": "history-2006-nursing-act-starts",
+   "date": "2006-12-15",
+   "title": "Nursing Act Starts",
+   "detail": "Act 33 of 2005, on nurses and the nursing council, came into force, with some sections to follow in 2008.",
+   "sources": [
+    {
+     "label": "South African Government",
+     "url": "https://www.gov.za/documents/nursing-act"
+    }
+   ]
+  },
+  {
+   "id": "history-2007-public-servants-strike-begins",
+   "date": "2007-06-01",
+   "title": "Public Servants’ Strike Begins",
+   "detail": "About a million workers went on strike over pay, and hospitals and schools were hit.",
+   "sources": [
+    {
+     "label": "Labor Notes",
+     "url": "https://www.labornotes.org/2007/06/public-sector-strikes-sweep-through-south-africa"
+    }
+   ]
+  },
+  {
+   "id": "history-2007-deputy-health-minister-dismissed",
+   "date": "2007-08-08",
+   "title": "Deputy Health Minister Dismissed",
+   "detail": "President Mbeki dismissed Nozizwe Madlala-Routledge, whom HIV activists supported.",
+   "sources": [
+    {
+     "label": "PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18459202"
+    }
+   ]
+  },
+  {
+   "id": "history-2007-heart-of-cape-town-museum",
+   "date": "2007-12-03",
+   "title": "Heart of Cape Town Museum Opens",
+   "detail": "The museum at Groote Schuur Hospital opened 40 years after the first heart transplant.",
+   "sources": [
+    {
+     "label": "Wikipedia: Heart of Cape Town Museum",
+     "url": "https://en.wikipedia.org/wiki/Heart_of_Cape_Town_Museum"
+    }
+   ]
+  },
+  {
+   "id": "history-2008-asbestos-banned",
+   "date": "2008-03-28",
+   "title": "Asbestos Banned",
+   "detail": "Regulations published on this day prohibit the use, making, import and export of asbestos.",
+   "sources": [
+    {
+     "label": "Government Gazette 30904",
+     "url": "https://www.gov.za/sites/default/files/gcis_document/201409/30904341.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-2008-new-virus-reaches-johannesburg",
+   "date": "2008-09-12",
+   "title": "New Virus Reaches Johannesburg",
+   "detail": "A patient with an unknown disease was flown in from Zambia. Tests in Johannesburg led to the discovery of the Lujo virus.",
+   "sources": [
+    {
+     "label": "World Health Organization",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2008_10_10-en"
+    }
+   ]
+  },
+  {
+   "id": "history-2008-barbara-hogan-becomes-health-minister",
+   "date": "2008-09-25",
+   "title": "Barbara Hogan Becomes Health Minister",
+   "detail": "Hogan took over from Dr Manto Tshabalala-Msimang.",
+   "sources": [
+    {
+     "label": "Wikipedia: Barbara Hogan",
+     "url": "https://en.wikipedia.org/wiki/Barbara_Hogan"
+    }
+   ]
+  },
+  {
+   "id": "history-2008-dr-nthato-motlana-dies",
+   "date": "2008-12-01",
+   "title": "Dr Nthato Motlana Dies",
+   "detail": "Motlana was a doctor, a businessman and a campaigner against apartheid.",
+   "sources": [
+    {
+     "label": "Wikipedia: Nthato Motlana",
+     "url": "https://en.wikipedia.org/wiki/Nthato_Motlana"
+    }
+   ]
+  },
+  {
+   "id": "history-2009-dr-aaron-motsoaledi-becomes-health",
+   "date": "2009-05-10",
+   "title": "Dr Aaron Motsoaledi Becomes Health Minister",
+   "detail": "President Zuma named the new minister.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/hogan-replaced-health-minister"
+    }
+   ]
+  },
+  {
+   "id": "history-2009-first-swine-flu-case",
+   "date": "2009-06-18",
+   "title": "First Swine Flu Case",
+   "detail": "The Department of Health confirmed South Africa’s first case of H1N1 influenza.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/dept-confirms-first-case-swine-flu-sa"
+    }
+   ]
+  },
+  {
+   "id": "history-2009-zuma-widens-hiv-treatment",
+   "date": "2009-12-01",
+   "title": "Zuma Widens HIV Treatment",
+   "detail": "President Zuma announced earlier treatment for babies, pregnant women and people with TB and HIV.",
+   "sources": [
+    {
+     "label": "South African Government",
+     "url": "https://www.gov.za/news/media-statements/president-zuma-announces-changes-hiv-and-aids-policy-01-dec-2009"
+    }
+   ]
+  },
+  {
+   "id": "history-2009-dr-manto-tshabalala-msimang-dies",
+   "date": "2009-12-16",
+   "title": "Dr Manto Tshabalala-Msimang Dies",
+   "detail": "The former health minister had served in government since 1994.",
+   "sources": [
+    {
+     "label": "The Presidency",
+     "url": "https://www.gov.za/news/media-statements/presidency-saddened-passing-dr-manto-tshabalala-msimang-16-dec-2009"
+    }
+   ]
+  },
+  {
+   "id": "history-2010-national-hiv-testing-campaign-starts",
+   "date": "2010-04-25",
+   "title": "National HIV Testing Campaign Starts",
+   "detail": "The campaign was launched at Natalspruit Hospital in Ekurhuleni.",
+   "sources": [
+    {
+     "label": "UNAIDS",
+     "url": "https://www.unaids.org/sites/default/files/media_asset/20100425_sp_satestingcampaignlaunch_en_3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-2010-life-healthcare-lists-on-the",
+   "date": "2010-06-10",
+   "title": "Life Healthcare Lists on the JSE",
+   "detail": "The hospital group’s shares began trading in Johannesburg.",
+   "sources": [
+    {
+     "label": "Sunday Times",
+     "url": "https://sundaytimes.timeslive.co.za/sunday-times/business/2010-08-25-brimstone-fired-up-after-deal"
+    }
+   ]
+  },
+  {
+   "id": "history-2010-first-proof-that-a-gel",
+   "date": "2010-07-19",
+   "title": "First Proof That a Gel Can Prevent HIV",
+   "detail": "A trial in KwaZulu-Natal found that tenofovir gel lowered women’s risk of infection by 39 percent.",
+   "sources": [
+    {
+     "label": "NATAP",
+     "url": "https://www.natap.org/2010/IAS/IAS_13.htm"
+    }
+   ]
+  },
+  {
+   "id": "history-2010-court-sets-aside-the-reference",
+   "date": "2010-07-28",
+   "title": "Court Sets Aside the Reference Price List",
+   "detail": "The High Court set aside the government’s list of reference prices for private health care.",
+   "sources": [
+    {
+     "label": "SECTION27",
+     "url": "https://section27.org.za/2010/10/esr-review-regulating-private-power-in-health"
+    }
+   ]
+  },
+  {
+   "id": "history-2010-public-servants-strike-again",
+   "date": "2010-08-18",
+   "title": "Public Servants Strike Again",
+   "detail": "Hospital workers were among those who stopped work over pay.",
+   "sources": [
+    {
+     "label": "TimesLIVE",
+     "url": "https://www.timeslive.co.za/news/south-africa/2010-08-18-big-strike-on-from-today"
+    }
+   ]
+  },
+  {
+   "id": "history-2011-miners-may-sue-over-lung",
+   "date": "2011-03-03",
+   "title": "Miners May Sue Over Lung Disease",
+   "detail": "The Constitutional Court ruled for Thembekile Mankayi, a former AngloGold mineworker with silicosis.",
+   "sources": [
+    {
+     "label": "Wikipedia: Mankayi v AngloGold Ashanti",
+     "url": "https://en.wikipedia.org/wiki/Mankayi_v_AngloGold_Ashanti_Ltd"
+    }
+   ]
+  },
+  {
+   "id": "history-2011-albertina-sisulu-dies",
+   "date": "2011-06-02",
+   "title": "Albertina Sisulu Dies",
+   "detail": "Sisulu was a nurse, a midwife and a leader in the struggle against apartheid.",
+   "sources": [
+    {
+     "label": "Government Communications (GCIS)",
+     "url": "https://www.gcis.gov.za/sites/default/files/docs/maSisulu_ALBERTINA%20SISULU%20BIOGRAPHY.PDF"
+    }
+   ]
+  },
+  {
+   "id": "history-2011-tshwane-declaration-on-breastfeeding",
+   "date": "2011-08-23",
+   "title": "Tshwane Declaration on Breastfeeding",
+   "detail": "A national meeting committed South Africa to supporting exclusive breastfeeding.",
+   "sources": [
+    {
+     "label": "South African Journal of Clinical Nutrition",
+     "url": "http://sajcn.redbricklibrary.com/index.php/SAJCN/article/view/586/820"
+    }
+   ]
+  },
+  {
+   "id": "history-2011-new-national-hiv-plan-launched",
+   "date": "2011-12-01",
+   "title": "New National HIV Plan Launched",
+   "detail": "President Zuma launched the plan for HIV, sexually transmitted infections and TB for 2012 to 2016.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/new-hivaids-plan-unveiled"
+    }
+   ]
+  },
+  {
+   "id": "history-2011-cabinet-takes-over-limpopos-health",
+   "date": "2011-12-05",
+   "title": "Cabinet Takes Over Limpopo’s Health Department",
+   "detail": "National government took over five Limpopo departments, health among them.",
+   "sources": [
+    {
+     "label": "Parliamentary Monitoring Group",
+     "url": "https://pmg.org.za/tabled-committee-report/461"
+    }
+   ]
+  },
+  {
+   "id": "history-2012-medical-tax-credits-start",
+   "date": "2012-03-01",
+   "title": "Medical Tax Credits Start",
+   "detail": "Tax credits replaced the tax deduction for medical scheme contributions.",
+   "sources": [
+    {
+     "label": "Personal Accounting & Tax Consultants: Medical Tax Credits",
+     "url": "https://patc.co.za/medical-tax-credits"
+    }
+   ]
+  },
+  {
+   "id": "history-2012-first-ten-nhi-pilot-districts",
+   "date": "2012-03-22",
+   "title": "First Ten NHI Pilot Districts Named",
+   "detail": "Ten districts were chosen to test the National Health Insurance (NHI) from April 2012.",
+   "sources": [
+    {
+     "label": "Mail & Guardian",
+     "url": "https://mg.co.za/news/south-africa/2012-03-22-motsoaledi-launches-nhi-pilot-programme"
+    }
+   ]
+  },
+  {
+   "id": "history-2012-khayelitsha-hospital-opens",
+   "date": "2012-04-17",
+   "title": "Khayelitsha Hospital Opens",
+   "detail": "The new district hospital serves one of Cape Town’s largest townships.",
+   "sources": [
+    {
+     "label": "South African Government",
+     "url": "https://www.gov.za/news/media-statements/new-khayelitsha-hospital-officially-opened-17-apr-2012"
+    }
+   ]
+  },
+  {
+   "id": "history-2012-state-held-liable-for-tb",
+   "date": "2012-12-11",
+   "title": "State Held Liable for TB Caught in Prison",
+   "detail": "The Constitutional Court ruled for Dudley Lee, who became ill with TB while awaiting trial.",
+   "sources": [
+    {
+     "label": "Constitutional Court: Lee",
+     "url": "https://collections.concourt.org.za/items/bb819b79-640f-45ec-82eb-11804bcfc74f/full"
+    }
+   ]
+  },
+  {
+   "id": "history-2013-one-pill-a-day-for",
+   "date": "2013-04-01",
+   "title": "One Pill a Day for HIV",
+   "detail": "The fixed-dose combination, one tablet with three medicines, was brought in for people on treatment in state clinics.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/gauteng-ready-roll-out-fixed-dose-arvs"
+    }
+   ]
+  },
+  {
+   "id": "history-2014-hpv-vaccination-starts-in-schools",
+   "date": "2014-03-12",
+   "title": "HPV Vaccination Starts in Schools",
+   "detail": "Girls are offered the vaccine, which protects against cervical cancer.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/hpv-vaccination-campaign-be-rolled-out-schools"
+    }
+   ]
+  },
+  {
+   "id": "history-2014-momconnect-launched",
+   "date": "2014-08-21",
+   "title": "MomConnect Launched",
+   "detail": "The cellphone service sends health messages to pregnant women and new mothers.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/momconnect-link-mothers-vital-healthcare"
+    }
+   ]
+  },
+  {
+   "id": "history-2014-dr-marius-barnard-dies",
+   "date": "2014-11-14",
+   "title": "Dr Marius Barnard Dies",
+   "detail": "The heart surgeon was part of the 1967 transplant team and came up with critical illness insurance.",
+   "sources": [
+    {
+     "label": "Wikipedia: Marius Barnard",
+     "url": "https://en.wikipedia.org/wiki/Marius_Barnard_(surgeon)"
+    }
+   ]
+  },
+  {
+   "id": "history-2014-ideal-clinic-programme-launched",
+   "date": "2014-11-18",
+   "title": "Ideal Clinic Programme Launched",
+   "detail": "Operation Phakisa set out to bring every public clinic up to one standard.",
+   "sources": [
+    {
+     "label": "The Presidency",
+     "url": "https://www.gov.za/news/media-advisories/government-activities/president-jacob-zuma-launches-operation-phakisa-2"
+    }
+   ]
+  },
+  {
+   "id": "history-2014-first-successful-penis-transplant",
+   "date": "2014-12-11",
+   "title": "First Successful Penis Transplant",
+   "detail": "Surgeons from Stellenbosch University and Tygerberg Hospital carried out the operation in Cape Town.",
+   "sources": [
+    {
+     "label": "EurekAlert, Stellenbosch University",
+     "url": "https://www.eurekalert.org/news-releases/827782"
+    }
+   ]
+  },
+  {
+   "id": "history-2015-certificate-of-need-rules-set",
+   "date": "2015-01-27",
+   "title": "Certificate of Need Rules Set Aside",
+   "detail": "The Constitutional Court set aside the start of some sections of the National Health Act, because the regulations they needed did not exist yet.",
+   "sources": [
+    {
+     "label": "Constitutional Court",
+     "url": "https://collections.concourt.org.za/items/f64aba7a-6df5-4629-90c8-7c85f13773eb/full"
+    }
+   ]
+  },
+  {
+   "id": "history-2015-diphtheria-returns-to-kwazulu-natal",
+   "date": "2015-03-15",
+   "title": "Diphtheria Returns to KwaZulu-Natal",
+   "detail": "The first patient in the 2015 outbreak was admitted to hospital in Durban.",
+   "sources": [
+    {
+     "label": "Epidemiology and Infection",
+     "url": "https://www.cambridge.org/core/journals/epidemiology-and-infection/article/an-isolated-outbreak-of-diphtheria-in-south-africa-2015/EACBB77A0B9948E3FC6673D4E34BAB0E"
+    }
+   ]
+  },
+  {
+   "id": "history-2015-high-court-ruling-on-assisted",
+   "date": "2015-04-30",
+   "title": "High Court Ruling on Assisted Dying",
+   "detail": "The court ruled for Robert Stransham-Ford. The Supreme Court of Appeal later overturned the order.",
+   "sources": [
+    {
+     "label": "Wikipedia: Stransham-Ford v Minister of Justice",
+     "url": "https://en.wikipedia.org/wiki/Stransham-Ford_v_Minister_of_Justice"
+    }
+   ]
+  },
+  {
+   "id": "history-2015-oppelt-judgment-on-emergency-care",
+   "date": "2015-10-14",
+   "title": "Oppelt Judgment on Emergency Care",
+   "detail": "The Constitutional Court held the Western Cape health department liable for treating a spinal injury too late.",
+   "sources": [
+    {
+     "label": "Constitutional Court: Oppelt",
+     "url": "https://collections.concourt.org.za/items/45493264-6b74-4ce2-89cc-e53c34fe9090/full"
+    }
+   ]
+  },
+  {
+   "id": "history-2016-silicosis-class-action-allowed",
+   "date": "2016-05-13",
+   "title": "Silicosis Class Action Allowed",
+   "detail": "The High Court let mineworkers with silicosis or TB sue gold mining companies as a group.",
+   "sources": [
+    {
+     "label": "SECTION27",
+     "url": "https://section27.org.za/2016/06/bongani-nkala-others-v-harmony-gold-others/"
+    }
+   ]
+  },
+  {
+   "id": "history-2016-first-health-ombud-takes-office",
+   "date": "2016-06-01",
+   "title": "First Health Ombud Takes Office",
+   "detail": "Professor Malegapuru Makgoba became the first person to hold the post.",
+   "sources": [
+    {
+     "label": "Office of Health Standards Compliance",
+     "url": "https://www.hpcsa-blogs.co.za/new-health-ombud/"
+    }
+   ]
+  },
+  {
+   "id": "history-2016-she-conquers-campaign-launched",
+   "date": "2016-06-24",
+   "title": "She Conquers Campaign Launched",
+   "detail": "The three-year campaign aimed to lower HIV infections among girls and young women.",
+   "sources": [
+    {
+     "label": "Department of Health",
+     "url": "https://www.health.gov.za/wp-content/uploads/2022/06/Speaking-Notes-Launch-of-the-Youth-HIV-Prevention-Strategy-30-June-2022.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-2016-limits-on-salt-in-food",
+   "date": "2016-06-30",
+   "title": "Limits on Salt in Food Start",
+   "detail": "The first legal limits on the sodium in foods such as bread came into force.",
+   "sources": [
+    {
+     "label": "Public Health Nutrition",
+     "url": "https://www.cambridge.org/core/product/identifier/S1368980023000757/type/journal_article"
+    }
+   ]
+  },
+  {
+   "id": "history-2016-international-aids-conference-returns-to",
+   "date": "2016-07-18",
+   "title": "International AIDS Conference Returns to Durban",
+   "detail": "The 21st conference opened in the city that had hosted it in 2000.",
+   "sources": [
+    {
+     "label": "UNAIDS",
+     "url": "https://www.unaids.org/en/resources/presscentre/featurestories/2016/july/20160718_AIDS2016_opening"
+    }
+   ]
+  },
+  {
+   "id": "history-2016-hiv-treatment-for-everyone-who",
+   "date": "2016-09-01",
+   "title": "HIV Treatment for Everyone Who Tests Positive",
+   "detail": "People no longer had to wait for their immune system to weaken before treatment.",
+   "sources": [
+    {
+     "label": "PubMed Central",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7061415"
+    }
+   ]
+  },
+  {
+   "id": "history-2016-large-hiv-vaccine-trial-begins",
+   "date": "2016-11-30",
+   "title": "Large HIV Vaccine Trial Begins",
+   "detail": "The HVTN 702 trial started in South Africa.",
+   "sources": [
+    {
+     "label": "BMJ",
+     "url": "https://www.bmj.com/content/355/bmj.i6501.full.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-2016-nelson-mandela-childrens-hospital-opens",
+   "date": "2016-12-02",
+   "title": "Nelson Mandela Children’s Hospital Opens",
+   "detail": "A trust in Nelson Mandela’s name raised the money for the hospital in Johannesburg.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/mandelas-hospital-dream-comes-true"
+    }
+   ]
+  },
+  {
+   "id": "history-2017-life-esidimeni-report-released",
+   "date": "2017-02-01",
+   "title": "Life Esidimeni Report Released",
+   "detail": "The Health Ombud found that more than 94 people had died after Gauteng moved mental health patients out of Life Esidimeni.",
+   "sources": [
+    {
+     "label": "SECTION27",
+     "url": "https://section27.org.za/campaigns/the-right-to-access-quality-health-care-services/life-esidimeni"
+    }
+   ]
+  },
+  {
+   "id": "history-2017-national-hiv-tb-sti-plan",
+   "date": "2017-03-31",
+   "title": "National HIV, TB & STI Plan Launched",
+   "detail": "The plan covered 2017 to 2022.",
+   "sources": [
+    {
+     "label": "South African Government",
+     "url": "https://www.gov.za/speeches/deputy-president-launches-new-national-strategic-plan-hiv-tb-and-stis-30-mar-2017-0000"
+    }
+   ]
+  },
+  {
+   "id": "history-2017-listeriosis-outbreak-announced",
+   "date": "2017-12-05",
+   "title": "Listeriosis Outbreak Announced",
+   "detail": "The Minister of Health said that 36 people had died.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/listeriosis-outbreak-sa-kills-36"
+    }
+   ]
+  },
+  {
+   "id": "history-2018-source-of-listeriosis-found",
+   "date": "2018-03-04",
+   "title": "Source of Listeriosis Found",
+   "detail": "The outbreak was traced to polony from the Enterprise factory in Polokwane.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/enterprise-polony-fingered-listeriosis-culprit"
+    }
+   ]
+  },
+  {
+   "id": "history-2018-life-esidimeni-families-awarded-damages",
+   "date": "2018-03-19",
+   "title": "Life Esidimeni Families Awarded Damages",
+   "detail": "Retired Deputy Chief Justice Dikgang Moseneke ordered the government to pay R1.2 million to each claimant.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/life-esidimeni-victims-families-awarded-r12m"
+    }
+   ]
+  },
+  {
+   "id": "history-2018-sugar-tax-starts",
+   "date": "2018-04-01",
+   "title": "Sugar Tax Starts",
+   "detail": "The Health Promotion Levy taxes drinks by the sugar in them.",
+   "sources": [
+    {
+     "label": "PubMed Central",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13358265"
+    }
+   ]
+  },
+  {
+   "id": "history-2018-kinder-treatment-for-drug-resistant",
+   "date": "2018-06-18",
+   "title": "Kinder Treatment for Drug-Resistant TB",
+   "detail": "South Africa was the first country to announce a mass roll-out of a medicine that is easier to bear than injections for drug-resistant TB.",
+   "sources": [
+    {
+     "label": "Business Day",
+     "url": "https://www.businessday.co.za/bd/national/health/2018-06-18-sas-mass-roll-out-of-revolutionary-drug-resistant-tb-treatment-a-world-first"
+    }
+   ]
+  },
+  {
+   "id": "history-2018-professor-bongani-mayosi-dies",
+   "date": "2018-07-27",
+   "title": "Professor Bongani Mayosi Dies",
+   "detail": "Mayosi was a heart specialist and the dean of health sciences at the University of Cape Town.",
+   "sources": [
+    {
+     "label": "The Presidency",
+     "url": "https://www.presidency.gov.za/president-ramaphosa-extends-condolences-passing-professor-mayosi"
+    }
+   ]
+  },
+  {
+   "id": "history-2018-listeriosis-outbreak-declared-over",
+   "date": "2018-09-03",
+   "title": "Listeriosis Outbreak Declared Over",
+   "detail": "No case of the outbreak strain had been found since the first week of June.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/listeriosis-outbreak-declared-over"
+    }
+   ]
+  },
+  {
+   "id": "history-2018-private-use-of-cannabis-allowed",
+   "date": "2018-09-18",
+   "title": "Private Use of Cannabis Allowed",
+   "detail": "The Constitutional Court ruled that adults may use and grow cannabis in private.",
+   "sources": [
+    {
+     "label": "Oxford Human Rights Hub",
+     "url": "https://ohrh.law.ox.ac.uk/south-africa-decriminalises-the-private-use-possession-and-cultivation-of-cannabis"
+    }
+   ]
+  },
+  {
+   "id": "history-2018-first-presidential-health-summit",
+   "date": "2018-10-19",
+   "title": "First Presidential Health Summit",
+   "detail": "Government, business, unions and patients met in Boksburg to discuss the health system’s problems.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/health-summit-delegates-urged-deliberate-diligently"
+    }
+   ]
+  },
+  {
+   "id": "history-2019-first-3d-printed-middle-ear",
+   "date": "2019-03-13",
+   "title": "First 3D-Printed Middle Ear Transplant",
+   "detail": "Professor Mashudu Tshifularo led the operation at Steve Biko Academic Hospital in Pretoria.",
+   "sources": [
+    {
+     "label": "South African Government",
+     "url": "https://www.gov.za/news/media-statements/health-first-world-middle-ear-transplant-done-steve-biko-academic-hospital-14"
+    }
+   ]
+  },
+  {
+   "id": "history-2019-first-presidential-health-compact-signed",
+   "date": "2019-07-25",
+   "title": "First Presidential Health Compact Signed",
+   "detail": "Government and its partners agreed on steps to improve the health system.",
+   "sources": [
+    {
+     "label": "World Health Organization",
+     "url": "https://afro.who.int/news/who-supported-presidential-health-compact-launched"
+    }
+   ]
+  },
+  {
+   "id": "history-2019-r5-billion-silicosis-settlement-approved",
+   "date": "2019-07-26",
+   "title": "R5 Billion Silicosis Settlement Approved",
+   "detail": "The High Court approved the agreement between gold mining companies and sick mineworkers.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/silicosis-settlement-welcomed"
+    }
+   ]
+  },
+  {
+   "id": "history-2019-professor-david-sanders-dies",
+   "date": "2019-08-30",
+   "title": "Professor David Sanders Dies",
+   "detail": "Sanders founded the School of Public Health at the University of the Western Cape.",
+   "sources": [
+    {
+     "label": "University of the Western Cape",
+     "url": "https://soph.uwc.ac.za/school-of-public-health/staff/professor-and-director/prof-david-sanders"
+    }
+   ]
+  },
+  {
+   "id": "history-2020-hiv-vaccine-trial-stopped",
+   "date": "2020-02-03",
+   "title": "HIV Vaccine Trial Stopped",
+   "detail": "The HVTN 702 trial ended early because the vaccine did not prevent HIV.",
+   "sources": [
+    {
+     "label": "US National Institutes of Health",
+     "url": "https://www.nih.gov/news-events/news-releases/experimental-hiv-vaccine-regimen-ineffective-preventing-hiv"
+    }
+   ]
+  },
+  {
+   "id": "history-2020-first-covid-19-case",
+   "date": "2020-03-05",
+   "title": "First COVID-19 Case",
+   "detail": "The Minister of Health confirmed South Africa’s first case.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/first-case-coronavirus-reported-sa"
+    }
+   ]
+  },
+  {
+   "id": "history-2020-national-state-of-disaster-declared",
+   "date": "2020-03-15",
+   "title": "National State of Disaster Declared",
+   "detail": "President Ramaphosa announced the first measures against COVID-19.",
+   "sources": [
+    {
+     "label": "The Presidency",
+     "url": "https://www.justice.gov.za/m_speeches/2020/20200315-President-Covid19.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-2020-covid-19-lockdown-begins",
+   "date": "2020-03-27",
+   "title": "COVID-19 Lockdown Begins",
+   "detail": "The first death from the disease in South Africa was reported on the same day.",
+   "sources": [
+    {
+     "label": "Wikipedia: COVID-19 Lockdown in South Africa",
+     "url": "https://en.wikipedia.org/wiki/COVID-19_lockdown_in_South_Africa"
+    }
+   ]
+  },
+  {
+   "id": "history-2020-professor-gita-ramjee-dies",
+   "date": "2020-03-31",
+   "title": "Professor Gita Ramjee Dies",
+   "detail": "The HIV prevention scientist died of complications from COVID-19.",
+   "sources": [
+    {
+     "label": "The Lancet",
+     "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30941-7/abstract"
+    }
+   ]
+  },
+  {
+   "id": "history-2020-lockdown-eases-to-level-4",
+   "date": "2020-05-01",
+   "title": "Lockdown Eases to Level 4",
+   "detail": "Some businesses reopened after five weeks.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/sa-move-level-5-lockdown-level-4"
+    }
+   ]
+  },
+  {
+   "id": "history-2020-alcohol-ban-returns",
+   "date": "2020-07-12",
+   "title": "Alcohol Ban Returns",
+   "detail": "The ban and a night curfew were meant to free hospital beds during the first wave of COVID-19.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/alcohol-ban-and-curfew-reinstated-alleviate-health-burden"
+    }
+   ]
+  },
+  {
+   "id": "history-2020-africa-certified-free-of-wild",
+   "date": "2020-08-25",
+   "title": "Africa Certified Free of Wild Polio",
+   "detail": "The World Health Organization’s African region, South Africa included, was declared free of wild poliovirus.",
+   "sources": [
+    {
+     "label": "World Health Organization",
+     "url": "https://afro.who.int/news/africa-eradicates-wild-poliovirus"
+    }
+   ]
+  },
+  {
+   "id": "history-2020-tobacco-sales-ban-found-unlawful",
+   "date": "2020-12-11",
+   "title": "Tobacco Sales Ban Found Unlawful",
+   "detail": "The Western Cape High Court ruled that the ban during lockdown was not justified.",
+   "sources": [
+    {
+     "label": "Moneyweb",
+     "url": "https://www.moneyweb.co.za/news/south-africa/lockdown-tobacco-ban-declared-unconstitutional-and-invalid"
+    }
+   ]
+  },
+  {
+   "id": "history-2020-beta-variant-announced",
+   "date": "2020-12-18",
+   "title": "Beta Variant Announced",
+   "detail": "South African scientists reported a new variant of the virus that causes COVID-19, then called 501Y.V2.",
+   "sources": [
+    {
+     "label": "World Health Organization",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2020-DON305"
+    }
+   ]
+  },
+  {
+   "id": "history-2021-first-covid-19-vaccines-arrive",
+   "date": "2021-02-01",
+   "title": "First COVID-19 Vaccines Arrive",
+   "detail": "One million doses of the Oxford-AstraZeneca vaccine landed in Johannesburg.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/first-1-million-vaccines-arrive-sa"
+    }
+   ]
+  },
+  {
+   "id": "history-2021-astrazeneca-vaccinations-put-on-hold",
+   "date": "2021-02-07",
+   "title": "AstraZeneca Vaccinations Put on Hold",
+   "detail": "A trial had found that the vaccine gave limited protection against mild and moderate illness from the Beta variant.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2021/2/7/south-africa-suspends-astrazeneca-vaccine-rollout"
+    }
+   ]
+  },
+  {
+   "id": "history-2021-covid-19-vaccinations-begin",
+   "date": "2021-02-17",
+   "title": "COVID-19 Vaccinations Begin",
+   "detail": "A health worker at Khayelitsha District Hospital was the first person to be vaccinated.",
+   "sources": [
+    {
+     "label": "The South African",
+     "url": "https://www.thesouthafrican.com/lifestyle/first-sa-healthcare-worker-to-receive-covid-19-vaccine-delivers-baby"
+    }
+   ]
+  },
+  {
+   "id": "history-2021-pfizer-vaccine-cleared-for-use",
+   "date": "2021-03-16",
+   "title": "Pfizer Vaccine Cleared for Use",
+   "detail": "The medicines regulator, SAHPRA, approved the use of the COVID-19 vaccine.",
+   "sources": [
+    {
+     "label": "SAHPRA",
+     "url": "https://www.sahpra.org.za/wp-content/uploads/2021/03/ICMRA-Statement-Pfizer-Section-21_1603020211.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-2021-johnson-johnson-vaccinations-paused",
+   "date": "2021-04-13",
+   "title": "Johnson & Johnson Vaccinations Paused",
+   "detail": "South Africa waited for a review after rare blood clots were reported in the United States.",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2021/4/13/us-recommends-pause-for-jj-vaccine-over-clot-reports"
+    }
+   ]
+  },
+  {
+   "id": "history-2021-fire-at-charlotte-maxeke-hospital",
+   "date": "2021-04-16",
+   "title": "Fire at Charlotte Maxeke Hospital",
+   "detail": "The fire closed the Johannesburg hospital and patients were moved elsewhere.",
+   "sources": [
+    {
+     "label": "Mail & Guardian",
+     "url": "https://mg.co.za/health/2021-12-20-plea-to-repair-and-reopen-johannesburgs-iconic-charlotte-maxeke-hospital-now"
+    }
+   ]
+  },
+  {
+   "id": "history-2021-vaccinations-open-to-people-over",
+   "date": "2021-05-17",
+   "title": "Vaccinations Open to People Over 60",
+   "detail": "The second phase of COVID-19 vaccinations began.",
+   "sources": [
+    {
+     "label": "The Citizen",
+     "url": "https://www.citizen.co.za/multimedia/2492476/pictures-south-africas-covid-19-phase-2-vaccine-rollout-begins"
+    }
+   ]
+  },
+  {
+   "id": "history-2021-mrna-vaccine-hub-announced",
+   "date": "2021-06-21",
+   "title": "mRNA Vaccine Hub Announced",
+   "detail": "The World Health Organization chose a South African group to set up the first hub for sharing the technology.",
+   "sources": [
+    {
+     "label": "UN News",
+     "url": "https://news.un.org/en/story/2021/06/1094402"
+    }
+   ]
+  },
+  {
+   "id": "history-2021-vaccines-made-in-gqeberha-released",
+   "date": "2021-07-26",
+   "title": "Vaccines Made in Gqeberha Released",
+   "detail": "Aspen confirmed the release of the first COVID-19 vaccines made in Africa by an African company, in Gqeberha.",
+   "sources": [
+    {
+     "label": "BusinessTech",
+     "url": "https://businesstech.co.za/news/trending/508762/aspen-confirms-johnson-johnson-covid-19-vaccines-for-south-africa"
+    }
+   ]
+  },
+  {
+   "id": "history-2021-dr-zweli-mkhize-resigns-as",
+   "date": "2021-08-05",
+   "title": "Dr Zweli Mkhize Resigns as Health Minister",
+   "detail": "Dr Mkhize resigned amid allegations about the health department’s Digital Vibes contract.",
+   "sources": [
+    {
+     "label": "Wikipedia: Zweli Mkhize",
+     "url": "https://en.wikipedia.org/wiki/Zweli_Mkhize"
+    }
+   ]
+  },
+  {
+   "id": "history-2021-vaccinations-open-to-all-adults",
+   "date": "2021-08-20",
+   "title": "Vaccinations Open to All Adults",
+   "detail": "Everyone aged 18 and over could have a COVID-19 vaccine.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/everyone-age-18-can-now-walk-any-vaccine-site"
+    }
+   ]
+  },
+  {
+   "id": "history-2021-babita-deokaran-murdered",
+   "date": "2021-08-23",
+   "title": "Babita Deokaran Murdered",
+   "detail": "The Gauteng health official had reported questionable payments at Tembisa Hospital.",
+   "sources": [
+    {
+     "label": "Wikipedia: Babita Deokaran",
+     "url": "https://en.wikipedia.org/wiki/Babita_Deokaran_(whistleblower)"
+    }
+   ]
+  },
+  {
+   "id": "history-2021-vaccinations-open-to-ages-12",
+   "date": "2021-10-20",
+   "title": "Vaccinations Open to Ages 12 to 17",
+   "detail": "Young people could have one dose of the Pfizer vaccine.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/children-between-12-and-17-get-their-jab-today"
+    }
+   ]
+  },
+  {
+   "id": "history-2021-omicron-variant-reported",
+   "date": "2021-11-24",
+   "title": "Omicron Variant Reported",
+   "detail": "South Africa told the World Health Organization about a new variant of the virus that causes COVID-19.",
+   "sources": [
+    {
+     "label": "World Health Organization",
+     "url": "https://www.who.int/News/Item/26-11-2021-Classification-of-Omicron-(b.1.1.529)-Sars-Cov-2-Variant-of-Concern"
+    }
+   ]
+  },
+  {
+   "id": "history-2022-approval-of-a-ring-to",
+   "date": "2022-03-11",
+   "title": "Approval of a Ring to Prevent HIV Announced",
+   "detail": "Women can use the dapivirine ring for a month at a time.",
+   "sources": [
+    {
+     "label": "Johnson & Johnson",
+     "url": "https://www.jnj.com/media-center/press-releases/south-africa-health-products-regulatory-authority-approves-dapivirine-ring-developed-by-the-international-partnership-for-microbicides"
+    }
+   ]
+  },
+  {
+   "id": "history-2022-covid-19-state-of-disaster",
+   "date": "2022-04-04",
+   "title": "COVID-19 State of Disaster Ends",
+   "detail": "It ended at midnight, 750 days after it was declared.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/sa-exits-national-state-disaster"
+    }
+   ]
+  },
+  {
+   "id": "history-2022-last-covid-19-rules-dropped",
+   "date": "2022-06-22",
+   "title": "Last COVID-19 Rules Dropped",
+   "detail": "Masks indoors, limits on gatherings and checks at borders fell away.",
+   "sources": [
+    {
+     "label": "Polity",
+     "url": "https://www.polity.org.za/article/covid-19-regulations-eased-masks-gatherings-and-border-crossings-see-major-change-in-regulation-2022-06-23"
+    }
+   ]
+  },
+  {
+   "id": "history-2022-first-mpox-case",
+   "date": "2022-06-23",
+   "title": "First Mpox Case",
+   "detail": "The Minister of Health confirmed South Africa’s first case of what was then called monkeypox.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/first-case-monkeypox-identified-sa"
+    }
+   ]
+  },
+  {
+   "id": "history-2022-two-monthly-hiv-prevention-injection",
+   "date": "2022-12-02",
+   "title": "Two-Monthly HIV Prevention Injection Registered",
+   "detail": "SAHPRA registered long-acting cabotegravir.",
+   "sources": [
+    {
+     "label": "SAHPRA",
+     "url": "https://www.sahpra.org.za/press-releases/sahpra-registers-new-long-acting-hiv-pre-exposure-prophylaxis"
+    }
+   ]
+  },
+  {
+   "id": "history-2023-cholera-outbreak-in-hammanskraal-confirmed",
+   "date": "2023-05-21",
+   "title": "Cholera Outbreak in Hammanskraal Confirmed",
+   "detail": "The Gauteng health department reported 19 new cases and 10 deaths.",
+   "sources": [
+    {
+     "label": "Gauteng Department of Health",
+     "url": "https://bhekisisa.org/wp-content/uploads/2023/05/GAUTENG-HEALTH-CONFIRMS-CHOLERA-OUTBREAK-IN-THE-HAMMASKRAAL-AREA.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history-2023-professor-jerry-coovadia-dies",
+   "date": "2023-10-04",
+   "title": "Professor Jerry Coovadia Dies",
+   "detail": "The paediatrician was known for HIV research and for campaigning on health under apartheid.",
+   "sources": [
+    {
+     "label": "The Lancet Infectious Diseases",
+     "url": "https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(23)00696-5/fulltext"
+    }
+   ]
+  },
+  {
+   "id": "history-2024-tb-vaccine-trial-gives-its",
+   "date": "2024-03-19",
+   "title": "TB Vaccine Trial Gives Its First Doses",
+   "detail": "The M72/AS01E trial began in South Africa.",
+   "sources": [
+    {
+     "label": "Wits RHI",
+     "url": "https://wrhi.ac.za/articles/trial-for-tuberculosis-vaccine-begins-in-south-africa"
+    }
+   ]
+  },
+  {
+   "id": "history-2024-first-mpox-death",
+   "date": "2024-06-12",
+   "title": "First Mpox Death",
+   "detail": "The Minister of Health announced that one of five patients with mpox had died.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/one-mpox-patient-passes-away-while-four-are-still-recovery"
+    }
+   ]
+  },
+  {
+   "id": "history-2024-twice-yearly-injection-prevents-hiv",
+   "date": "2024-06-20",
+   "title": "Twice-Yearly Injection Prevents HIV in Trial",
+   "detail": "No woman who received lenacapavir in the trial in South Africa and Uganda became infected.",
+   "sources": [
+    {
+     "label": "Gilead Sciences",
+     "url": "https://investors.gilead.com/news/news-details/2024/Gileads-Twice-Yearly-Lenacapavir-Demonstrated-100-Efficacy-and-Superiority-to-Daily-Truvada-for-HIV-Prevention"
+    }
+   ]
+  },
+  {
+   "id": "history-2024-dr-aaron-motsoaledi-returns-as",
+   "date": "2024-06-30",
+   "title": "Dr Aaron Motsoaledi Returns as Health Minister",
+   "detail": "President Ramaphosa announced the new Cabinet.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/meet-sas-new-cabinet"
+    }
+   ]
+  },
+  {
+   "id": "history-2025-fire-at-tembisa-hospital",
+   "date": "2025-04-19",
+   "title": "Fire at Tembisa Hospital",
+   "detail": "The fire damaged the hospital’s accident and emergency unit.",
+   "sources": [
+    {
+     "label": "Sunday World",
+     "url": "https://sundayworld.co.za/news/new-patients-advised-to-use-clinics-following-tembisa-hospital-fire"
+    }
+   ]
+  },
+  {
+   "id": "history-2025-twice-yearly-hiv-prevention-injection",
+   "date": "2025-10-27",
+   "title": "Twice-Yearly HIV Prevention Injection Registered",
+   "detail": "South Africa became the first country in Africa to register lenacapavir.",
+   "sources": [
+    {
+     "label": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/sa-becomes-first-african-country-register-groundbreaking-anti-hiv-injection"
+    }
+   ]
+  }
+ ],
  "nothing": [
   {
    "kind": "court",
